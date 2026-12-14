@@ -1,16 +1,16 @@
 {
   "date": "2026-12-14",
-  "engine": "rule-based (no AI)",
+  "engine": "Groq (openai/gpt-oss-120b)",
   "stats": {
-    "raw": 196,
-    "unique": 157,
+    "raw": 195,
+    "unique": 156,
     "sources": [
       "Business Recorder",
       "Dawn",
       "Express Tribune",
       "Geo News"
     ],
-    "chosen": 17,
+    "chosen": 13,
     "read_min": 8
   },
   "hadith": {
@@ -28,12 +28,16 @@
     {
       "section": "pakistan",
       "category": "Security",
-      "importance": 8,
-      "headline": "Two polio workers killed in attack on vaccination team in K-P's Bajaur",
-      "summary": "Two polio workers were killed on Monday in Khyber-Pakhtunkhwa's (K-P) Bajaur in the Jannat Shah area of Khar tehsil when assailants opened fire on the team, Khar Assistant Commissioner Amirullah Wazir confirmed. According to Wazir, the slain workers were identified as Waris and Fazl-e-Elahi, and authorities had begun efforts to arrest the assailants. The assistant commissioner noted that the polio workers were visiting households to administer polio drops to children when they were attacked. They sustained multiple critical injuries and were taken to the District Headquarters Hospital in Khar, where they died.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/untitled-design-2026-12-14t125929-2941797235224-0/untitled-design-2026-12-14t125929-2941797235224-0.png",
+      "importance": 9,
+      "headline": "Two polio workers killed in K-P attack, another injured in Bannu drone strike",
+      "summary": "On Monday, two polio workers, Waris and Fazl-e-Elahi, were shot dead while visiting homes in the Jannat Shah area of Bajaur, Khyber-Pakhtunkhwa. Assistant Commissioner Amirullah Wazir said the assailants opened fire and the victims died at the District Headquarters Hospital. Interior Minister Mohsin Naqvi condemned the attack as intolerable and promised no leniency for the shooters. The killing follows a recent incident where police constable Bakht Zada was killed and a child injured during a similar attack on a vaccination team in the same district. The same day, the final national polio vaccination campaign began after a five‑year‑old tested positive in Bannu, raising the 2026 national tally to 12 cases, ten of them in K‑P. Authorities have started investigations and arrests.",
+      "points": [
+        "Two polio workers killed in Bajaur on Monday",
+        "Constable Bakht Zada also killed in same district",
+        "2026 polio cases rise to 12, ten in K‑P"
+      ],
+      "why": "Why it matters: The attacks threaten Pakistan's effort to eradicate polio and highlight security risks for health workers.",
+      "image": "https://i.tribune.com.pk/media/images/untitled-design-2026-12-14t124235-9041797234198-0/untitled-design-2026-12-14t124235-9041797234198-0.png",
       "links": [
         {
           "source": "Dawn",
@@ -42,110 +46,7 @@
         {
           "source": "Express Tribune",
           "url": "https://tribune.com.pk/story/2645526/two-polio-workers-killed-in-attack-on-vaccination-team-in-k-ps-bajaur"
-        }
-      ],
-      "sources": [
-        "Dawn",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "Anwarullah Khan",
-      "published": "2026-12-14T09:27:13+00:00",
-      "time": "2:27 PM",
-      "n": 1
-    },
-    {
-      "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "Iran's IRGC says it targeted US drone communication centre in Kuwait",
-      "summary": "Iran's Revolutionary Guards targeted a communications centre used to guide United States drones at Ali Al Salem air base in Kuwait, state news agency IRNA reported on Monday, in the first reported Iranian attack on Kuwait in weeks. Earlier on Monday, Kuwait's army said its air defences were responding to \"hostile\" drone threats, without providing further details. Video shows a joint offensive strike targeting the communications hub that provides radio guidance for US aggressor drones at Kuwait's Ali Al-Salem Base.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/1111672-dronestrikeafp-1464413366/1111672-dronestrikeafp-1464413366.jpg",
-      "links": [
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2645508/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait"
         },
-        {
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40453526/irans-irgc-says-it-targeted-us-drone-communication-centre-in-kuwait"
-        }
-      ],
-      "sources": [
-        "Business Recorder",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "",
-      "published": "2026-12-14T06:37:08+00:00",
-      "time": "11:37 AM",
-      "n": 2
-    },
-    {
-      "section": "pakistan",
-      "category": "Politics",
-      "importance": 6,
-      "headline": "PPP to challenge non-party-based Punjab LG elections in court, rules out alliance with PML-N, PTI",
-      "summary": "The PPP has decided to challenge in court the holding of upcoming local government elections in Punjab on a non-party basis, while ruling out electoral alliances with both the PML-N and PTI, party leaders announced after a high-level meeting. The Election Commission of Pakistan (ECP) announced earlier this month that polling for the first phase of local government elections in Punjab would be held on Feb 7, 2027, barring authorities from announcing development projects or using state resources to influence the contest. The elections are set to be held after an 11-year hiatus.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2013/12/52bce03f37b73.jpg",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051164/ppp-to-challenge-non-party-based-punjab-lg-elections-in-court-rules-out-alliance-with-pml-n-pti"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Amjad Mahmood, Nasir Iqbal",
-      "published": "2026-12-14T10:02:00+00:00",
-      "time": "3:02 PM",
-      "n": 3
-    },
-    {
-      "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "Two workers killed, one injured in warehouse fire in Karachi's Korangi",
-      "summary": "Two workers were killed, and another sustained severe burn injuries after a fire broke out at a warehouse in Korangi on Monday, with a section of the building collapsing during the blaze, Rescue 1122 said. The fire erupted at around 7:25am at a warehouse near a ghee factory behind Coast Guard Chowrangi in Sector 50-C, within the jurisdiction of Zaman Town police station. The blaze quickly intensified, prompting the deployment of three fire tenders from the Karachi Metropolitan Corporation (KMC), Rescue 1122 personnel, police and volunteers from welfare organisations.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/untitled-design-2026-12-14t122223-6801797232986-0/untitled-design-2026-12-14t122223-6801797232986-0.png",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051152/two-dead-one-injured-in-godown-fire-in-karachis-korangi"
-        },
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2645520/1-two-workers-killed-one-injured-in-warehouse-fire-in-karachis-korangi"
-        }
-      ],
-      "sources": [
-        "Dawn",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "Imtiaz Ali",
-      "published": "2026-12-14T08:21:53+00:00",
-      "time": "1:21 PM",
-      "n": 4
-    },
-    {
-      "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "Police constable among 10 injured in suspected Bannu drone attack",
-      "summary": "Ten people, including a police constable, were injured in a suspected quadcopter drone attack near Spin Tangi Check Post in Domel tehsil of Bannu on Monday morning, while a nearby mosque was also damaged, Rescue 1122 said. Rescue 1122 spokesperson Naveed Khan said the injured were present near the checkpoint when the suspected attack took place. He said Rescue 1122 teams rushed to the scene after receiving information about the incident and provided first aid to the injured before shifting them to Khalifa Gul Nawaz Hospital for further treatment.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/untitled-design-2026-12-14t124235-9041797234198-0/untitled-design-2026-12-14t124235-9041797234198-0.png",
-      "links": [
         {
           "source": "Dawn",
           "url": "https://www.dawn.com/news/2051171/constable-among-10-injured-in-suspected-drone-attack-near-police-checkpost-in-bannu-sources"
@@ -159,21 +60,25 @@
         "Dawn",
         "Express Tribune"
       ],
-      "parts": 2,
-      "writer": "Muhammad Waseem Khan",
-      "published": "2026-12-14T08:20:51+00:00",
-      "time": "1:20 PM",
-      "n": 5
+      "parts": 4,
+      "writer": "Anwarullah Khan",
+      "published": "2026-12-14T09:27:13+00:00",
+      "time": "2:27 PM",
+      "n": 1
     },
     {
       "section": "pakistan",
       "category": "Politics",
       "importance": 8,
-      "headline": "PPP seeks truth, reconciliation commission for political stability",
-      "summary": "The PPP on Sunday proposed setting up a truth and reconciliation commission to strengthen democracy and ensure political stability, while reiterating its resolve to thwart conspiracies against Sindh’s unity. Addressing a press conference and a meeting of the party’s Shaheed Benazirabad division at the Peoples Secretariat, PPP Sindh president Nisar Khuhro demanded an apology from the MQM-P for what he described as its divisive politics, following “low public turnout” at rallies supporting the creation of new provinces. Mr Khuhro said the PPP wanted truth and reconciliation among political parties and believed a commission could help the country move forward by confronting the truth.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2023/02/63f133411e6b4.jpg",
+      "headline": "PPP calls for truth commission, rejects new provinces and court challenge",
+      "summary": "The Pakistan Peoples Party (PPP) proposed a truth and reconciliation commission to strengthen democracy and political stability, saying it would help confront past grievances. PPP Sindh president Nisar Khuhro demanded an apology from MQM-P for its divisive politics and rejected proposals for new provinces, insisting Sindh's resources must stay protected. He accused the federal government of withholding Rs400 billion from Sindh and urged early elections instead of constitutional changes. Khuhro also said the PPP would challenge the non‑party Punjab local government elections in court and ruled out any alliance with PML‑N or PTI, emphasizing that negotiations remain open but division of provinces will not be allowed.",
+      "points": [
+        "PPP proposes truth and reconciliation commission",
+        "Rejects new provinces, protects Sindh resources",
+        "Will contest Punjab LG elections in court"
+      ],
+      "why": "Why it matters: The PPP’s stance could shape upcoming elections and influence debates on provincial boundaries and federal‑provincial finances.",
+      "image": "https://i.dawn.com/large/2013/12/52bce03f37b73.jpg",
       "links": [
         {
           "source": "Dawn",
@@ -182,6 +87,43 @@
         {
           "source": "Express Tribune",
           "url": "https://tribune.com.pk/story/2645484/ppp-pitches-truth-commission-amid-political-turmoil"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051164/ppp-to-challenge-non-party-based-punjab-lg-elections-in-court-rules-out-alliance-with-pml-n-pti"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 3,
+      "writer": "Zulfiqar Memon",
+      "published": "2026-12-14T10:02:00+00:00",
+      "time": "3:02 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Punjab approves 20 inflatable rubber dams for water conservation",
+      "summary": "Punjab's government approved a phased plan to build 20 inflatable rubber dams across four rivers to store water, recharge groundwater and control floods. Chief Minister Maryam Nawaz chaired the meeting where officials said six dams will be placed on the Jhelum, four on the Chenab, and five each on the Ravi and Sutlej. The dams are expected to store over 200,000 acre‑feet of water and recharge more than 150,000 acre‑feet of groundwater. A feasibility report will be prepared, and the project may seek World Bank financing. Rubber dams can be quickly deflated during floods, offering a flexible alternative to concrete structures.",
+      "points": [
+        "20 rubber dams approved on Jhelum, Chenab, Ravi, Sutlej",
+        "Will store 200,000+ acre‑feet and recharge 150,000+ acre‑feet",
+        "Project may seek World Bank funding"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2017/06/5945f17973db0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051114/punjab-govt-approves-20-rubber-dams-on-four-rivers"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645489/punjab-rivers-to-have-20-rubber-dams"
         }
       ],
       "sources": [
@@ -189,124 +131,141 @@
         "Express Tribune"
       ],
       "parts": 2,
-      "writer": "Zulfiqar Memon",
-      "published": "2026-12-14T03:38:01+00:00",
-      "time": "8:38 AM",
-      "n": 6
+      "writer": "Amjad Mahmood",
+      "published": "2026-12-14T03:06:12+00:00",
+      "time": "8:06 AM",
+      "n": 3
     },
     {
       "section": "pakistan",
-      "category": "Politics",
-      "importance": 6,
-      "headline": "Sikh group plans protests during Modi's US visit, urges Trump to exclude Indian PM from G20 summit",
-      "summary": "A Sikh nationalist organisation has announced demonstrations in Florida during Indian Prime Minister Narendra Modi’s visit to the United States for the G20 summit, urging President Donald Trump to exclude the Indian leader from the gathering. Sikhs for Justice (SFJ) has announced a two-day campaign, titled the “Khalistan Accountability Rally”, in Doral and Miami on Dec 14 and 15, coinciding with the 21st G20 leaders summit, being held at Trump National Doral, the US president’s golf resort in Florida. Modi is attending the gathering at Trump’s invitation.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/14120346bbd1092.webp",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Sugar mills threaten shutdown over Sindh cane price",
+      "summary": "The Pakistan Sugar Mills Association warned that all sugar mills in Sindh could stop production within 24 hours unless the provincial government revises the official sugarcane price of Rs500 per maund. The association says this price would raise production costs to Rs160‑165 per kilogram, making operations unviable. It urged the Sindh government to buy surplus sugar, provide tax relief, and asked the federal government to procure one million tonnes and suspend sales tax for a year. The PSMA offered to hand over mill control to the government to avoid a crisis.",
+      "points": [
+        "Rs500 per maund set for sugarcane",
+        "Production cost could reach Rs160‑165 per kg",
+        "PSMA seeks government purchase of surplus sugar",
+        "One million tonnes procurement request"
+      ],
+      "why": "Why it matters: A shutdown would disrupt sugar supply, affect farmers’ income, and impact the national economy.",
+      "image": "https://i.dawn.com/large/2024/11/672d86dbc44c5.jpg",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051161/sikh-group-plans-protests-during-modis-us-visit-urges-trump-to-exclude-indian-pm-from-g20-summit"
+          "url": "https://www.dawn.com/news/2051139/sugar-mills-warn-production-could-halt-if-sindh-govt-does-not-review-sugarcane-price"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051110/sugar-production-shutdown-fears-mount-in-sindh"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "()",
+      "published": "2026-12-14T03:49:32+00:00",
+      "time": "8:49 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "PSX holds gains ahead of MPC rate decision",
+      "summary": "The Pakistan Stock Exchange stayed in positive territory on Monday as investors awaited the Monetary Policy Committee's final interest‑rate decision for 2026. The KSE‑100 index rose between 0.13% and 0.22%, ending the session around 170,777 points, with a trading volume of 45.76 million shares and Rs6.25 billion traded. Market sentiment was cautiously optimistic, driven by speculation on the central bank’s policy move. International oil prices also rose, with Brent at $85.48 a barrel, adding to the overall market mood.",
+      "points": [
+        "KSE‑100 closed near 170,777 points",
+        "Up 0.13‑0.22% during the session",
+        "45.76 million shares traded, Rs6.25 bn value",
+        "Brent crude at $85.48 per barrel"
+      ],
+      "why": "Why it matters: The upcoming MPC decision could influence borrowing costs, affecting businesses and investors across Pakistan.",
+      "image": "https://i.tribune.com.pk/media/images/image-101740345119-0/image-101740345119-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645533/psx-stays-in-positive-territory-ahead-of-mpc-decision"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-14T03:29:45+00:00",
+      "time": "8:29 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "Lahore High Court blocks deportation of Afghan medical students",
+      "summary": "The Lahore High Court allowed writ petitions from more than 30 Afghan medical students challenging the Pakistan Medical and Dental Council's order to expel them. Justice Asim Hafeez issued verbal directives to halt the deportations, while a written order is pending. The court also instructed the federal government not to take adverse action without a personal hearing. This follows earlier stays by the Sindh High Court and Peshawar High Court on similar PMDC directives. The rulings protect the students' right to continue their studies and training in Pakistan.",
+      "points": [
+        "Over 30 Afghan students filed petitions",
+        "LHC halted PMDC deportation order",
+        "Federal government barred from acting without hearing",
+        "Previous stays by Sindh and Peshawar courts"
+      ],
+      "why": "Why it matters: The decision safeguards the education and professional training of foreign students, impacting healthcare workforce and human‑rights standards.",
+      "image": "https://i.dawn.com/large/2025/12/07105322df3c134.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051173/lhc-accepts-afghan-students-pleas-against-deportation-sets-aside-pmdc-orders"
         }
       ],
       "sources": [
         "Dawn"
       ],
       "parts": 1,
-      "writer": "Anwar Iqbal",
-      "published": "2026-12-14T07:46:27+00:00",
-      "time": "12:46 PM",
-      "n": 7
-    },
-    {
-      "section": "pakistan",
-      "category": "Diplomacy",
-      "importance": 6,
-      "headline": "Saudi defence minister to urge US president on Iran",
-      "summary": "Saudi defence minister to urge US president on Iran. President Trump is expected to meet in Miami on Sunday with Saudi Arabia's defence minister, Prince Khalid Bin Salman, who will urge him to ease tensions with Iran, a senior Saudi official told Axios. Meanwhile, Saudi Crown Prince Mohammed bin Salman was expected to attend the G20 summit in Miami on Monday, but canceled his trip due to escalating fighting with the Houthis in Yemen. Prince Khalid, the brother and close confidant of MBS, will deliver a message to Trump from the crown prince, the Saudi official said.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/us-iran-saudi-flags1797218220-0/us-iran-saudi-flags1797218220-0.jpg",
-      "links": [
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2645500/saudi-defence-minister-to-urge-us-president-on-iran"
-        }
-      ],
-      "sources": [
-        "Express Tribune"
-      ],
-      "parts": 1,
-      "writer": "News Desk",
-      "published": "2026-12-13T22:11:17+00:00",
-      "time": "3:11 AM",
-      "n": 8
-    },
-    {
-      "section": "pakistan",
-      "category": "Diplomacy",
-      "importance": 8,
-      "headline": "Meta’s Instagram, Facebook, WhatsApp recover after outage hits thousands of users",
-      "summary": "Meta Platforms’ Instagram, Facebook, WhatsApp and AI agent Muse were recovering on Monday after an outage that hit tens of thousands of users across the globe, according to outage-tracking website Downdetector.com and Meta’s status page. Meta’s status page showed it had resolved issues after reporting “high disruptions” to parts of its WhatsApp Business Platform. This included Marketing Messages API for WhatsApp and Coexistence Messaging — tools businesses use to send marketing messages and chat with customers. The disruptions had also affected Facebook Ads Manager, which advertisers use to run campaigns, and its Marketing API, which lets businesses manage ads through their own software.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/14113144231efed.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051151/metas-instagram-facebook-whatsapp-recover-after-outage-hits-thousands-of-users"
-        },
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2645507/metas-instagram-facebook-whatsapp-down-for-thousands-of-users-downdetector-shows"
-        }
-      ],
-      "sources": [
-        "Dawn",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "AFP, Reuters, News Desk",
-      "published": "2026-12-14T09:47:08+00:00",
-      "time": "2:47 PM",
-      "n": 9
-    },
-    {
-      "section": "pakistan",
-      "category": "Society",
-      "importance": 8,
-      "headline": "Real Madrid thrash Osasuna",
-      "summary": "Real Madrid demolished Osasuna 5-0 on Sunday to avoid losing ground on La Liga leaders Barcelona, who are eight points clear at the top. The champions had stretched that lead to 11 points on Saturday by crushing Malaga 6-0 but Jose Mourinho's side eased to a similar landslide victory with goals from Kylian Mbappé, Bernardo Silva, Arda Guler, Vinicius Junior and Carlos Espi. Earlier on third-place Atletico Madrid were held 2-2 at home by Valencia, extending their winless run to four matches across all competitions.",
-      "points": [],
-      "why": "",
-      "image": "https://i.tribune.com.pk/media/images/whatsapp-image-2026-12-14-at-1-49-03-am1797234567-0/whatsapp-image-2026-12-14-at-1-49-03-am1797234567-0.jpeg",
-      "links": [
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2645527/real-madrid-thrash-osasuna"
-        },
-        {
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40453540/real-madrid-rout-osasuna-as-atletico-stumble"
-        }
-      ],
-      "sources": [
-        "Business Recorder",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "",
-      "published": "2026-12-14T08:02:06+00:00",
-      "time": "1:02 PM",
-      "n": 10
+      "writer": "Wajih Ahmad Sheikh",
+      "published": "2026-12-14T09:35:20+00:00",
+      "time": "2:35 PM",
+      "n": 6
     },
     {
       "section": "world",
       "category": "World",
-      "importance": 7,
-      "headline": "‘Era of globalism is over,’ Vance tells CEOs at G20",
-      "summary": "US Vice President JD Vance proclaimed the end of globalism in an address to US industry executives in Florida ahead of G20 leaders summit, and said companies needed to better reward employees or face revolt. Vance, 42, who has sought to position himself as President Donald Trump’s successor, emphasised the need for a new brand of economic populism, urging companies to offer workers perks such as stock ownership as artificial intelligence encroaches on jobs. “So let me say it loud and clear today: The era of globalism is over,” Vance told the G20 Business Roundtable event on the sidelines of a meeting of leaders from the world’s biggest economies.",
-      "points": [],
+      "importance": 9,
+      "headline": "Israel PM Rejects Planned Iran Attack",
+      "summary": "Israeli Prime Minister Gadi Eisenkot said the government will not carry out a large‑scale military strike on Iran that was reportedly approved by Benjamin Netanyahu’s cabinet. He learned of the plan during cabinet‑formation talks. New foreign minister Yair Lapid said Israel must not use Palestinian suffering as a weapon and warned that any minister who supports starving civilians will be fired. Lapid called the humanitarian crisis in Gaza, where 1.4 million people live in tents without basic services, a tragedy that does not improve Israel’s security. The foreign press group also urged the new government to allow unrestricted journalist access to Gaza. Iranian President Masoud Pezeshkian accused the US and Israel of trying to stir internal divisions in Iran after failed military attempts.",
+      "points": [
+        "Eisenkot rejects large‑scale Iran attack",
+        "Lapid says Gaza suffering is a human tragedy",
+        "Foreign press urged to regain Gaza access"
+      ],
+      "why": "Why it matters: It signals a shift in Israel’s military policy and highlights internal debate over humanitarian concerns and press freedom.",
+      "image": "https://i.dawn.com/large/2026/12/061116585f23f13.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051087/israel-pm-eisenkot-rejects-plan-to-attack-iran"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Agencies",
+      "published": "2026-12-14T03:11:29+00:00",
+      "time": "8:11 AM",
+      "n": 7
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Vance Declares End of Globalism to CEOs",
+      "summary": "U.S. Vice President JD Vance told a gathering of industry leaders in Florida that the era of globalism is over and urged companies to give workers more benefits, such as stock ownership, to avoid social unrest. Speaking before the G20 Business Roundtable, Vance said corporations must share prosperity with employees or risk a turn toward socialism. He linked his message to a populist economic vision and cited past Republican and Democratic leaders who warned against big government. Vance’s remarks aim to position him as a future presidential candidate and to push firms toward more inclusive compensation as AI threatens jobs.",
+      "points": [
+        "Vance says globalism era has ended",
+        "Calls for employee stock ownership",
+        "Warns of socialism if workers aren’t rewarded"
+      ],
       "why": "",
       "image": "https://i.dawn.com/large/2026/12/140903061c68aa5.webp",
       "links": [
@@ -322,69 +281,54 @@
       "writer": "",
       "published": "2026-12-14T04:05:22+00:00",
       "time": "9:05 AM",
-      "n": 11
+      "n": 8
     },
     {
       "section": "world",
       "category": "World",
       "importance": 7,
-      "headline": "Israel PM Eisenkot rejects plan to attack Iran",
-      "summary": "Israeli Prime Minister Gadi Eisenkot has reje­cted a proposed large-scale military attack on Iran that had reportedly been approved at the request of Ben­jamin Netanyahu’s cabinet, Israeli television Channel 14 reported. According to the report, Eise­n­kot’s team had learnt about the proposed military operation during neg­o­tiations over the cabinet formation. Also, Israel’s new foreign minister Yair Lapid promised not to treat Palestinian suffering as a “weapon”. Denouncing Netanyahu for casting all criticism of Israel’s actions in Gaza as antisemitism, Lapid said Israel needed to listen to its foreign critics and repair its standing within the West.",
-      "points": [],
+      "headline": "Trump, Xi Meet to Extend Trade Truce Ahead of 2027",
+      "summary": "President Donald Trump and Chinese President Xi Jinping will meet on the sidelines of the G20 summit to discuss extending their trade truce, which is set to expire on Jan. 10. This will be their fourth encounter in 2026, aimed at keeping tariffs low and stabilising relations before a potentially turbulent 2027. They are also expected to talk about AI risks and arms control. Analysts say the length of any extension will affect US reliance on Chinese minerals and the continuation of lower tariffs. Tensions remain over rare‑earth licensing and US tech‑transfer restrictions, posing a stress test for the bilateral relationship.",
+      "points": [
+        "Fourth Trump‑Xi meeting in 2026",
+        "Truce set to expire Jan 10, extension sought",
+        "Discuss AI, arms control, and rare‑earth issues"
+      ],
       "why": "",
-      "image": "https://i.dawn.com/large/2026/12/061116585f23f13.webp",
+      "image": "https://i.dawn.com/large/2026/12/13122021c7fe0bd.webp",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051087/israel-pm-eisenkot-rejects-plan-to-attack-iran"
+          "url": "https://www.dawn.com/news/2050950/on-g20-sidelines-trump-and-xi-to-seek-stability-ahead-of-rockier-2027"
         }
       ],
       "sources": [
         "Dawn"
       ],
       "parts": 1,
-      "writer": "Agencies",
-      "published": "2026-12-14T03:11:29+00:00",
-      "time": "8:11 AM",
-      "n": 12
-    },
-    {
-      "section": "world",
-      "category": "World",
-      "importance": 7,
-      "headline": "Gaza civil defence says Israeli strikes kill 4, including young girl",
-      "summary": "Israeli strikes killed four people, including a seven-year-old girl, in the Gaza Strip on Sunday, emergency responders said. Asked by AFP, the Israeli military claimed it was “not aware of any incident” in which a child was killed and that it was “checking” the reports of other deaths. Gaza’s civil defence agency, which operates under Hamas’s authority, told AFP that “a girl aged seven was killed by [Israeli] forces to the east of Deir al-Balah”, in the centre of the Palestinian territory.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/082113340d692f6.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2050979/gaza-civil-defence-says-israeli-strikes-kill-4-including-young-girl"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "AFP, News Desk",
-      "published": "2026-12-13T18:08:10+00:00",
-      "time": "11:08 PM",
-      "n": 13
+      "writer": "",
+      "published": "2026-12-13T07:43:22+00:00",
+      "time": "12:43 PM",
+      "n": 9
     },
     {
       "section": "opinion",
       "category": "Opinion",
-      "importance": 6,
-      "headline": "Looking within",
-      "summary": "PPP chairman Bilawal Bhutto-Zardari’s assertion that supporting a referendum on new provinces would be tantamount to “accepting a full-fledged dictatorship” does not seem quite so exaggerated when one considers the political history of the idea. Only military rulers have ever held a referendum — Ayub Khan, Ziaul Haq and Pervez Musharraf — and each one did so to provide a veneer of legitimacy to their regimes. Mr Bhutto-Zardari is also absolutely right in that the Constitution already provides for a mechanism to gauge public opinion: elections. If any party is in favour of reconfiguring Pakistan’s internal map, it may do so by seeking the public’s mandate through the ballot box.",
-      "points": [],
+      "importance": 7,
+      "headline": "Consumer confidence",
+      "summary": "The editorial says that despite officials claiming macro stability, surveys show confidence falling fast. About five‑in‑six people think the country is heading the wrong way, ten percent feel safe buying big items and nine‑in‑ten are uneasy even with everyday shopping. Business surveys also show a sharp drop in future expectations, with inflation named as the main worry. Foreign investors’ confidence fell even more. The editorial argues that while stability is needed, it is not enough for recovery, and policymakers must address the falling confidence because it affects spending, saving and investment.",
+      "points": [
+        "~5 of 6 say direction is wrong",
+        "10% confident in major purchases",
+        "Inflation top concern for 46% of firms",
+        "Foreign investor confidence fell 55 points"
+      ],
       "why": "",
       "image": "https://www.dawn.com/_img/social-default.jpg",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051073/looking-within"
+          "url": "https://www.dawn.com/news/2051072/consumer-confidence"
         }
       ],
       "sources": [
@@ -392,65 +336,51 @@
       ],
       "parts": 1,
       "writer": "Editorial",
-      "published": "2026-12-14T05:52:34+00:00",
-      "time": "10:52 AM",
-      "n": 14
+      "published": "2026-12-14T01:44:28+00:00",
+      "time": "6:44 AM",
+      "n": 10
     },
     {
       "section": "opinion",
       "category": "Opinion",
-      "importance": 6,
-      "headline": "The right structure",
-      "summary": "IN August 2024, Arshad Nadeem won Pakistan’s first individual Olympic gold. Six months later, FIFA suspended the Pakistan Football Federation for the third time in eight years. One was a triumph and the other an embarrassment, but they share a cause: Arshad succeeded in spite of the system, and football failed because of it. Pakistan’s sporting crises are rarely about talent; they come from the lack of an institutional structure to support it. That is why the draft National Sports Policy 2026 deserves a proper welcome, and a proper reading.",
-      "points": [],
+      "importance": 7,
+      "headline": "IMF funds",
+      "summary": "The editorial notes that the IMF approved about $1.2 billion for Pakistan and praised the country’s macro stability, but warned of high risks from geopolitics, energy prices and global finance. It says the IMF sees only 3.5% growth in FY27 and inflation below 8% by year‑end. At the same time, business surveys show most firms think the economy is heading the wrong way and confidence has dropped sharply. The editorial argues that stability alone is not enough; without reforms such as tax improvement, subsidy removal and anti‑corruption steps, the stability will be fragile and may not improve household or business sentiment.",
+      "points": [
+        "IMF disbursed $1.2 bn",
+        "Growth forecast 3.5% FY27",
+        "68% firms see wrong direction",
+        "Confidence fell 36 points"
+      ],
       "why": "",
-      "image": "https://i.dawn.com/large/2026/12/14072037abf9a17.webp",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051074/the-right-structure"
+          "url": "https://www.dawn.com/news/2050872/imf-funds"
         }
       ],
       "sources": [
         "Dawn"
       ],
       "parts": 1,
-      "writer": "Mehreen Haider",
-      "published": "2026-12-14T02:20:47+00:00",
-      "time": "7:20 AM",
-      "n": 15
+      "writer": "Editorial",
+      "published": "2026-12-13T03:22:07+00:00",
+      "time": "8:22 AM",
+      "n": 11
     },
     {
       "section": "opinion",
       "category": "Opinion",
-      "importance": 6,
-      "headline": "The price of family control",
-      "summary": "WOULD you rather own 80 per cent of a business worth Rs10 billion or 20pc of one worth Rs100bn? The arithmetic is straightforward. The first gives you wealth of Rs8bn, the second Rs20bn. Yet I suspect many Pakistani business families would find the choice considerably more difficult than these numbers suggest. For them, ownership is about much more than the financial value of their shares. It is also about control, security, influence, and preserving family wealth across generations. Pakistan has produced many wealthy and successful business families. Some have accumulated substantial assets across multiple industries and generations, but almost none have built large, internationally competitive enterprises.",
-      "points": [],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/140340129354d4d.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2051077/the-price-of-family-control"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Asif Saad",
-      "published": "2026-12-14T02:07:56+00:00",
-      "time": "7:07 AM",
-      "n": 16
-    },
-    {
-      "section": "opinion",
-      "category": "Opinion",
-      "importance": 6,
+      "importance": 7,
       "headline": "Women’s safety policy",
-      "summary": "PRIME Minister Shehbaz Sharif launched the National Policy on Ending Violence Against Women and Girls on International Human Rights Day, which is encouraging. The human rights and law and justice minister also highlighted the administration’s legislative and institutional efforts to honour women’s rights. The development, among other pledges to expand human rights reforms, comes at a time when Islamabad focuses on retaining the GSP Plus trade status that attaches “duty-free access for exports to compliance with human rights standards”. Yet it is a fact that even the best of policies will not succeed unless there is accountability, and those responsible for violence against women are brought to justice.",
-      "points": [],
+      "summary": "The editorial welcomes Prime Minister Shehbaz Sharif’s launch of a national policy to end violence against women, noting it aligns with efforts to keep trade benefits tied to human‑rights standards. However, it warns that without strong enforcement, the policy will not work. Conviction rates are extremely low – 0.5% for rape and honour killings, 0.1% for kidnapping and 1.3% for domestic violence – and many cases go unreported. The piece calls for better policing, courts, victim support, a central database and shelters, and for society to change attitudes so every home becomes safe.",
+      "points": [
+        "Rape conviction rate 0.5%",
+        "Domestic violence conviction 1.3%",
+        "9,799 domestic cases reported 2021‑2024",
+        "Policy launched on International Human Rights Day"
+      ],
       "why": "",
       "image": "https://www.dawn.com/_img/social-default.jpg",
       "links": [
@@ -466,7 +396,35 @@
       "writer": "Editorial",
       "published": "2026-12-14T01:44:28+00:00",
       "time": "6:44 AM",
-      "n": 17
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Family control limits growth",
+      "summary": "The writer argues that Pakistani business families prioritize control and wealth preservation over maximizing enterprise value, which hinders the creation of large, globally competitive firms. He explains that families often keep large ownership stakes to ensure security, influence, and intergenerational wealth distribution, even when this means accommodating many relatives with varying abilities. This focus on control leads them to favor familiar markets and predictable returns, avoiding the risks of new markets, external talent, and diluted ownership needed for international competitiveness. Consequently, the country’s economic potential is reduced because firms stay small and domestically focused.",
+      "points": [
+        "Family firms value control over maximizing value",
+        "Preserving wealth limits risk‑taking and global expansion",
+        "Accommodating many relatives hampers professional management"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/140340129354d4d.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051077/the-price-of-family-control"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Asif Saad",
+      "published": "2026-12-14T02:07:56+00:00",
+      "time": "7:07 AM",
+      "n": 13
     }
   ]
 }
