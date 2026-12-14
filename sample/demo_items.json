@@ -1,0 +1,218 @@
+[
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] Federal cabinet approves relief package to lower electricity bills",
+  "link": "https://example.com/news/0",
+  "raw_body": "<p>ISLAMABAD: The federal cabinet on Monday approved a relief package to reduce electricity bills for households that use up to 200 units a month. (Continued on page 5)</p><p>Officials said around 18 million consumers would benefit. The cost, estimated at Rs50 billion, will be covered through savings in the power sector and lower interest payments on circular debt.</p><p>The relief will apply from the January billing cycle and will remain in place for six months. The energy minister said the government would review the package in June.</p><p>Also read: Circular debt rises to new high.</p><p>Published in Dawn, December 14th, 2026</p>",
+  "image": "img/0.png",
+  "author": ""
+ },
+ {
+  "source": "Express Tribune",
+  "kind": "news",
+  "title": "[SAMPLE] Cabinet approves relief package to lower electricity bills for households",
+  "link": "https://example.com/news/1",
+  "raw_body": "<p>Households using up to 200 units will see lower bills after the cabinet approved a relief package. The opposition welcomed the step but said it was not enough for middle-income families.</p><p>The post Cabinet approves relief appeared first on The Express Tribune.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Geo News",
+  "kind": "news",
+  "title": "[SAMPLE] Electricity bills: cabinet okays relief package",
+  "link": "https://example.com/news/2",
+  "raw_body": "<p>The relief will apply from the next billing cycle, the information ministry said.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Business Recorder",
+  "kind": "news",
+  "title": "[SAMPLE] SBP keeps policy rate unchanged at 11pc",
+  "link": "https://example.com/news/3",
+  "raw_body": "<p>KARACHI: The State Bank of Pakistan kept its key policy rate unchanged at 11 percent on Monday.</p><p>The monetary policy committee said inflation is expected to stay between 5 and 7pc this year, but warned that rising global oil prices and a widening current account deficit were risks.</p><p>Analysts had expected a cut of 50 basis points. The stock market fell slightly after the announcement.</p>",
+  "image": "img/1.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] SBP keeps policy rate unchanged, cites oil price risks",
+  "link": "https://example.com/news/4",
+  "raw_body": "<p>The central bank left the rate unchanged, citing uncertainty about oil prices.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "The News",
+  "kind": "news",
+  "title": "[SAMPLE] Heavy smog forces Lahore schools to move online for three days",
+  "link": "https://example.com/news/5",
+  "raw_body": "<p>LAHORE: The Punjab government ordered all schools in Lahore to shift to online classes from Tuesday to Thursday as air quality reached hazardous levels.</p><p>The air quality index crossed 450 in several areas on Monday night. The environment department also banned outdoor events and ordered brick kilns around the city to close.</p><p>Citizens were advised to wear masks and avoid unnecessary travel. Officials said the situation would be reviewed on Thursday.</p>",
+  "image": "img/2.png",
+  "author": ""
+ },
+ {
+  "source": "Geo News",
+  "kind": "news",
+  "title": "[SAMPLE] Lahore schools go online as smog worsens",
+  "link": "https://example.com/news/6",
+  "raw_body": "<p>Air quality index crossed 400 in several areas.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Express Tribune",
+  "kind": "news",
+  "title": "[SAMPLE] Pakistan, IMF begin talks on next loan tranche",
+  "link": "https://example.com/news/7",
+  "raw_body": "<p>Pakistan and the International Monetary Fund began talks in Islamabad on Monday for the release of the next tranche of about $1 billion under the loan programme.</p><p>The two-week review will examine tax collection, energy sector reforms and the provincial budgets. An IMF team led by its mission chief met the finance minister and senior officials.</p>",
+  "image": "img/3.png",
+  "author": ""
+ },
+ {
+  "source": "Geo News",
+  "kind": "news",
+  "title": "[SAMPLE] Finance minister hopeful of staff-level agreement within two weeks",
+  "link": "https://example.com/news/8",
+  "raw_body": "<p>The finance minister said he expected a staff-level agreement with the IMF within two weeks, adding that all quarterly targets had been met except tax collection, which was short by Rs90 billion.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] PSX crosses 130,000 points for the first time",
+  "link": "https://example.com/news/9",
+  "raw_body": "<p>The benchmark KSE-100 index of the Pakistan Stock Exchange closed above 130,000 points for the first time on Monday, gaining 1.4pc in a single session.</p><p>Brokers said buying was led by banks and energy companies after strong quarterly results. Foreign investors were net buyers for the fifth day in a row.</p>",
+  "image": "img/4.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] Supreme Court reserves verdict in super tax case",
+  "link": "https://example.com/news/10",
+  "raw_body": "<p>A five-member bench of the Supreme Court reserved its verdict on petitions challenging the super tax on large companies, after hearing arguments for three weeks.</p><p>The government says the tax will raise Rs200bn this year. Companies argue it is unfair because it was applied to income already earned.</p>",
+  "image": "img/5.png",
+  "author": ""
+ },
+ {
+  "source": "Express Tribune",
+  "kind": "news",
+  "title": "[SAMPLE] Karachi water shortage: KWSC announces tanker schedule",
+  "link": "https://example.com/news/11",
+  "raw_body": "<p>The Karachi Water and Sewerage Corporation said tankers will run on a fixed schedule in Korangi and Landhi until repairs on a main pipeline are completed by Saturday.</p>",
+  "image": "img/6.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] Pakistan beat South Africa by six wickets to level T20 series",
+  "link": "https://example.com/news/12",
+  "raw_body": "<p>Pakistan chased down 172 with eight balls to spare in Lahore to level the three-match T20 series 1-1. The deciding match will be played in Rawalpindi on Friday.</p>",
+  "image": "img/7.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] Easy chicken karahi recipe for winter nights",
+  "link": "https://example.com/news/13",
+  "raw_body": "<p>A recipe.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "news",
+  "title": "[SAMPLE] Story time: The clever crow",
+  "link": "https://www.dawn.com/news/1/young-world-the-clever-crow",
+  "raw_body": "<p>Kids story.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "The News",
+  "kind": "news",
+  "title": "[SAMPLE] Quote of the day",
+  "link": "https://example.com/news/15",
+  "raw_body": "<p>A quote.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Geo News",
+  "kind": "news",
+  "title": "[SAMPLE] Actress shares wedding photos",
+  "link": "https://example.com/news/16",
+  "raw_body": "<p>Photos.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "world",
+  "title": "[SAMPLE] UN climate talks end with deal on adaptation fund",
+  "link": "https://example.com/world/17",
+  "raw_body": "<p>Nearly 200 countries agreed on Sunday to triple funding to help poor nations adapt to climate change, reaching $120 billion a year by 2035.</p><p>Developing countries, including Pakistan, said the amount was still far below what is needed. The agreement also sets up a new review every two years.</p>",
+  "image": "img/8.png",
+  "author": ""
+ },
+ {
+  "source": "Express Tribune",
+  "kind": "world",
+  "title": "[SAMPLE] Ceasefire talks resume in Cairo with new proposals",
+  "link": "https://example.com/world/18",
+  "raw_body": "<p>Negotiators returned to Cairo on Monday with a new proposal for a 60-day ceasefire and the exchange of prisoners. Mediators said the gaps had narrowed but key issues remained, including security arrangements after the truce.</p>",
+  "image": "img/9.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "world",
+  "title": "[SAMPLE] Oil prices rise 4pc after supply cuts announced",
+  "link": "https://example.com/world/19",
+  "raw_body": "<p>Global oil prices rose about 4pc on Monday after major producers announced new supply cuts of one million barrels a day from January. Analysts said the rise could increase fuel import bills for countries such as Pakistan.</p>",
+  "image": "img/10.png",
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "world",
+  "title": "[SAMPLE] Celebrity chef opens new restaurant in London",
+  "link": "https://example.com/world/20",
+  "raw_body": "<p>Fun news.</p>",
+  "image": null,
+  "author": ""
+ },
+ {
+  "source": "Dawn",
+  "kind": "opinion",
+  "title": "[SAMPLE] Fixing the power sector needs more than relief",
+  "link": "https://example.com/opinion/21",
+  "raw_body": "<p>Relief packages give families short-term help, but they do not solve the deeper problems of the power sector.</p><p>The writer argues that the real issues are high line losses, weak bill recovery and expensive contracts with power producers. Until these are fixed, the circular debt will keep growing and the cost will return to consumers.</p><p>He suggests independent boards for distribution companies, targeted subsidies for poor households only, and renegotiation of old contracts.</p><p>The writer is a former energy secretary. X: @sample</p>",
+  "image": "img/11.png",
+  "author": "Sample Columnist"
+ },
+ {
+  "source": "Dawn",
+  "kind": "opinion",
+  "title": "[SAMPLE] Smog is a policy failure, not a season",
+  "link": "https://example.com/opinion/22",
+  "raw_body": "<p>Every winter, cities like Lahore choke on smog, and every winter the response is the same: close schools and wait.</p><p>The writer argues smog is caused by choices that can be changed: old vehicles, crop burning and unregulated industry. She calls for year-round action, including cleaner fuel standards and support for farmers to stop burning stubble.</p>",
+  "image": "img/12.png",
+  "author": "Sample Writer"
+ },
+ {
+  "source": "Dawn",
+  "kind": "opinion",
+  "title": "[SAMPLE] Editorial: Talks with the IMF",
+  "link": "https://example.com/opinion/23",
+  "raw_body": "<p>The new round of IMF talks is a test of whether the government can widen the tax net. The editorial argues that relying on the same taxpayers is unfair and that retailers and real estate must be brought into the system.</p>",
+  "image": "img/13.png",
+  "author": ""
+ }
+]
