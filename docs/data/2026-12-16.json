@@ -1,0 +1,534 @@
+{
+  "date": "2026-12-16",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 217,
+    "unique": 156,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 16,
+    "read_min": 9
+  },
+  "hadith": {
+    "collection": "Sahih Muslim",
+    "number": "23a",
+    "book": 1,
+    "in_book": 37,
+    "chapter": "The Book of Faith",
+    "text": "It Is narrated on the authority of Abu Malik: I heard the Messenger of Allah (ﷺ) say: He who professed that there is no god but Allah and made a denial of everything which the people worship beside Allah, his property and blood became inviolable, an their affairs rest with Allah.",
+    "url": "https://sunnah.com/muslim:23a",
+    "reference": "Sahih Muslim 23a",
+    "in_book_ref": "Book 1, Hadith 37"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "Soldier and 10 civilians killed as six terrorists slain in Pasni",
+      "summary": "On December 15, 2026, Indian‑backed terrorists from Fitna al Hindustan attacked the Coastal Highway in Pasni, Gwadar district. They opened fire on civilians, killing ten people and injuring three, and also damaged a bank and vehicles. Security forces responded with a clearance operation, killing six attackers, including one woman, and a soldier, 25‑year‑old Sepoy Mushtaq, also died. Four soldiers were injured. President Asif Ali Zardari, Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi condemned the civilian deaths and praised the forces for stopping the attack. The military said it will continue operations to eliminate foreign‑sponsored terrorism.",
+      "points": [
+        "10 civilians killed, 3 injured",
+        "6 terrorists killed, 1 female",
+        "Soldier Sepoy Mushtaq killed",
+        "Attack occurred on Dec 15, 2026"
+      ],
+      "why": "Why it matters: The attack shows foreign‑sponsored terrorism reaching Pakistan’s coastal region, prompting a strong security response and political condemnation.",
+      "image": "https://i.tribune.com.pk/media/images/232321797362301-0/232321797362301-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051451/10-civilians-martyred-6-terrorists-killed-as-clearance-operation-launched-in-balochistans-pasni-ispr"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645739/soldier-and-10-civilians-martyred-6-terrorists-killed-in-pasni-clearance-operation-ispr"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453756/10-civilians-soldier-martyred-six-terrorists-killed-in-gwadar-ispr"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695231-10-civilians-soldier-martyred-six-militants-killed-as-terror-attack-foiled-in-gwadar-ispr"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 4,
+      "writer": "BR Web Desk",
+      "published": "2026-12-15T19:04:13+00:00",
+      "time": "12:04 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Diesel price cut by Rs4 per litre, petrol unchanged",
+      "summary": "Effective December 16, 2026, Pakistan’s Oil and Gas Regulatory Authority announced that high‑speed diesel will be sold at Rs319 per litre, a reduction of Rs4, while petrol will stay at Rs311 per litre. The change follows a recent Rs2 cut in petrol and a Rs5 cut in diesel on December 13, and reflects a global oil price decline to a four‑month low, with Brent at $83.52 a barrel and WTI at $76.43. The government aims to ease fuel costs for consumers amid volatile international markets.",
+      "points": [
+        "Diesel now Rs319 per litre",
+        "Petrol remains Rs311 per litre",
+        "Change effective Dec 16, 2026",
+        "Global oil prices fell to four‑month low"
+      ],
+      "why": "Why it matters: Lower diesel prices provide immediate relief to consumers and businesses as international oil prices drop.",
+      "image": "https://i.tribune.com.pk/media/images/petrol-price-photo-afp-640x4801788804493-0/petrol-price-photo-afp-640x4801788804493-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051441/govt-cuts-diesel-rate-by-rs4-per-litre-petrol-price-unchanged"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051204/govt-cuts-petrol-rate-by-rs2-per-litre-diesel-price-by-rs5-per-litre"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453752/govt-reduces-diesel-price-by-rs4-per-litre-keeps-petrol-rate-unchanged"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645738/petrol-unchanged-high-speed-diesel-goes-down-by-rs4-for-dec-16"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 4,
+      "writer": "BR Web Desk",
+      "published": "2026-12-15T18:28:50+00:00",
+      "time": "11:28 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Fuel subsidy scheme reaches 20 million beneficiaries",
+      "summary": "Prime Minister Shehbaz Sharif reported that Pakistan’s fuel subsidy scheme, launched in September, has directly helped over 20 million people and indirectly benefited more than 100 million. The program recorded over 21 million registrations and distributed Rs72 billion through 141 million tokens, with a 96 percent redemption rate. It targets vulnerable and middle‑income groups, covering motorcycles, rickshaws and vehicles up to 800 cc, and was introduced to offset rising global fuel prices caused by Middle‑East tensions. The prime minister praised the ministries and agencies involved and said the system could be used for future subsidies.",
+      "points": [
+        "20 million people received direct aid",
+        "Rs72 billion distributed via tokens",
+        "96% token redemption rate",
+        "Scheme covers motorcycles, rickshaws, ≤800 cc vehicles"
+      ],
+      "why": "Why it matters: The subsidy provides critical financial relief to millions facing high fuel costs amid global price spikes.",
+      "image": "https://i.dawn.com/large/2026/12/152036284cd2dda.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051434/fuel-subsidy-scheme-provided-direct-relief-to-20m-people-pm-told"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695224-pm-shehbaz-says-fuel-subsidy-scheme-provided-rs72bn-relief-to-public"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453746/fuel-subsidy-scheme-nears-completion-after-benefiting-millions-govt-says"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "BR Web Desk",
+      "published": "2026-12-15T17:40:00+00:00",
+      "time": "10:40 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Senate approves criminal penalty for unpaid petroleum levies",
+      "summary": "On Tuesday the Senate passed the Petroleum Products (Petroleum Levy and Climate Support Levy) (Amendment) Bill, 2026, making non‑payment of the petroleum and climate support levies a criminal offence punishable by up to three years in prison. The bill, moved by Petroleum Minister Ali Pervaiz Malik, also ties levy payment to holding an Oil and Gas Regulatory Authority licence and adds a late‑payment surcharge of at least 12% per year. Refineries must deposit the levy before releasing product, and unpaid levies attract daily interest based on 1.5 times the six‑month KIBOR or 12%, whichever is higher. The amendment updates the 1961 ordinance and strengthens collection and reporting mechanisms.",
+      "points": [
+        "Up to three years jail for unpaid levies",
+        "Late‑payment surcharge minimum 12% annually",
+        "Levy must be paid before product release",
+        "Bill moved by Minister Ali Pervaiz Malik"
+      ],
+      "why": "Why it matters: It strengthens enforcement of fuel taxes, boosts government revenue and links compliance to oil licences.",
+      "image": "https://i.dawn.com/large/2026/07/1908262653305cf.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051444/senate-passes-bill-making-non-payment-of-petroleum-levy-criminal-offence-punishable-by-3-years-in-prison"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Iftikhar A. Khan",
+      "published": "2026-12-15T17:27:37+00:00",
+      "time": "10:27 PM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 7,
+      "headline": "BISP quarterly aid to rise to Rs18,000 from January",
+      "summary": "The Senate was told on Tuesday that the Benazir Income Support Programme (BISP) will increase its quarterly stipend from Rs14,500 to Rs18,000 starting in January. Minister for Poverty Alleviation Syed Imran Ahmad Shah said the programme has a budget of Rs838 billion and aims to help vulnerable families, not eradicate poverty. Around 10.2 million beneficiaries will receive payments through digital wallets, with about 8 million SIM cards already distributed to improve transparency and reduce queues for women. The government also plans skill‑development projects and MoUs to create jobs for youth at home and abroad.",
+      "points": [
+        "Stipend rises to Rs18,000 quarterly",
+        "10.2 million beneficiaries to use digital wallets",
+        "Rs838 billion allocated to BISP",
+        "8 million SIM cards already given out"
+      ],
+      "why": "Why it matters: Higher, digitised payments aim to ease inflation pressure on poor families and curb corruption.",
+      "image": "https://i.dawn.com/large/2026/12/15183459925a077.webp",
+      "links": [
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695204-bisp-assistance-to-increase-to-rs18000-from-next-month-senate-told"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051416/quarterly-bisp-payments-to-rise-to-rs18000-from-january-minister-tells-senate"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "Iftikhar A. Khan",
+      "published": "2026-12-15T15:33:00+00:00",
+      "time": "8:33 PM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistani rupee edges up against the dollar",
+      "summary": "The Pakistani rupee gained 0.01% in the inter‑bank market on Tuesday, closing at 276.22 per US dollar, a slight improvement from 276.25 the day before. The modest rise occurred as the US dollar held a one‑year high globally, driven by expectations of central‑bank rate hikes in Europe, the UK and Japan. The dollar index stayed at 105.93, while oil prices slipped amid concerns of a supply surplus. Analysts anticipate further rate moves that could support other currencies, but the rupee’s movement remained limited amid broader market volatility.",
+      "points": [
+        "Rupee closed at 276.22 per dollar",
+        "Dollar index at 105.93, one‑year high",
+        "Oil prices fell on supply‑surplus outlook",
+        "Central banks expected to raise rates soon"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453733/intra-day-update-rupee-records-gain-against-us-dollar"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "Recorder Report",
+      "published": "2026-12-15T14:00:26+00:00",
+      "time": "7:00 PM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Gold price per tola rises Rs1,800 in Pakistan",
+      "summary": "Gold prices in Pakistan jumped on Tuesday, matching a rise in the global market. The local price per tola increased by Rs1,800 to Rs392,736, while the 10‑gram rate rose by Rs1,543 to Rs336,707, according to the All‑Pakistan Gems and Jewellers Sarafa Association. On Monday, the tola price had fallen by Rs4,600 to Rs390,936. Internationally, gold rose $18 per ounce to $3,702. Silver prices stayed unchanged at Rs4,751 per tola. The higher rates reflect the recent gain in the world market and affect buyers and sellers across the country.",
+      "points": [
+        "Tola gold now Rs392,736, up Rs1,800",
+        "10‑gram gold Rs336,707, up Rs1,543",
+        "International gold $3,702 per ounce, up $18"
+      ],
+      "why": "Why it matters: Higher gold prices increase costs for consumers and affect the jewellery market.",
+      "image": "https://i.brecorder.com/large/2026/12/1515531176b87f7.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453732/gold-price-per-tola-gains-rs1800-in-pakistan"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-15T13:14:43+00:00",
+      "time": "6:14 PM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Finance minister pushes SME credit via NBFCs and data",
+      "summary": "Finance Minister Muhammad Aurangzeb reviewed steps to expand financing for small and medium enterprises on Tuesday. The review focused on strengthening non‑banking finance companies (NBFCs) and using verified business data for credit assessment. The Securities and Exchange Commission of Pakistan presented NBFCs' current portfolio, growth potential, funding costs and lending practices, and discussed wholesale funding, credit guarantees and risk‑sharing. The minister emphasized diversifying financing channels and engaging NBFCs to understand their challenges. A pilot using Pakistan Single Window and FBR digital invoicing data will test digital credit assessment for SME exporters, supported by a Rs300 billion Export Finance Scheme allocation.",
+      "points": [
+        "Minister reviewed SME financing expansion",
+        "NBFCs to receive wholesale funding and credit guarantees",
+        "Pilot to use digital data for SME credit assessment"
+      ],
+      "why": "Why it matters: Better SME financing can boost business growth and formalise more companies in the economy.",
+      "image": "https://i.brecorder.com/large/2026/12/1514114019aa510.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453729/govt-seeks-to-expand-sme-credit-via-nbfcs-data-driven-lending"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-15T09:12:23+00:00",
+      "time": "2:12 PM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "Saudi coalition intercepts six Houthi drones, Aden base attacked",
+      "summary": "The Saudi‑led coalition said its air defenses shot down six drones launched by Yemen’s Houthis on Tuesday, including three aimed at the capital Riyadh and three targeting the kingdom’s western region. The attacks come as the de facto truce between the sides has collapsed, leading to near‑daily Houthi strikes on Saudi Arabia. In Yemen, Houthis targeted a coastguard base in Aden for the second time in days with an explosives‑laden drone, but the strike caused no casualties. Earlier, a drone hit the same base, killing four people. The Houthis have increased pressure on Saudi Arabia and the interim Yemeni government after recent escalations.",
+      "points": [
+        "Six Houthi drones intercepted, three aimed at Riyadh",
+        "Houthis attacked Aden coastguard base, no casualties this time",
+        "Truce collapsed, attacks now near‑daily"
+      ],
+      "why": "Why it matters: The drone interceptions and attacks show rising regional tension and threat to civilian infrastructure.",
+      "image": "https://i.brecorder.com/large/2026/08/21183416e874648.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453738/saudi-led-coalition-says-forces-intercept-6-drones-fired-by-houthis"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40453736/yemens-houthis-target-aden-coastguard-police-source"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 2,
+      "writer": "AFP",
+      "published": "2026-12-15T12:47:32+00:00",
+      "time": "5:47 PM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "UN chief says major powers broke international law",
+      "summary": "Outgoing UN Secretary‑General António Guterres warned that Russia’s invasion of Ukraine and U.S. attacks on Iran have violated the UN Charter and international law. He said these actions by two permanent Security Council members create a climate of impunity, weaken the UN’s authority and encourage other states to ignore the Charter. Guterres described the Security Council as paralysed by deep divisions, limiting his ability to promote diplomacy or stop conflicts. He called the situation the biggest obstacle of his tenure and said the UN lacks power, resources and leverage to force the warring powers to cease hostilities.",
+      "points": [
+        "Russia invaded Ukraine in 2022",
+        "U.S. carried out attacks on Iran in 2024",
+        "Both actions breach the UN Charter",
+        "Security Council is paralysed"
+      ],
+      "why": "Why it matters: The breaches erode global rules, making it harder for the UN to maintain peace and deter future violations.",
+      "image": "https://i.dawn.com/large/2026/03/19215554a442da5.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051324/un-chief-says-ukraine-iran-attacks-broke-international-law"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Anwar Iqbal",
+      "published": "2026-12-15T04:41:37+00:00",
+      "time": "9:41 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Saudi Arabia moves toward $24.3 billion F‑35 purchase",
+      "summary": "Saudi Arabia and the United States have signed a letter of offer and acceptance that clears the final step before contract talks for up to 48 F‑35 fighter jets. The deal, valued at up to $24.3 billion, involves Lockheed Martin and RTX’s Pratt & Whitney for aircraft and engines. It would make Saudi Arabia the first Arab nation to acquire the stealth jet, following Israel. Congressional review ended without a block, though concerns remain about Israel’s military edge and the risk of technology reaching China through Saudi ties. Negotiations are now set to begin.",
+      "points": [
+        "Up to 48 F‑35 jets",
+        "Deal worth up to $24.3 billion",
+        "Letter signed December 14 2026",
+        "Congressional review expired without objection"
+      ],
+      "why": "Why it matters: The sale could shift regional military balance and raises security concerns over advanced technology sharing.",
+      "image": "https://i.tribune.com.pk/media/images/india-41797320589-0/india-41797320589-0.png",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645670/saudi-defence-minister-meets-trump-adviser-to-discuss-regional-security-and-bilateral-ties"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-15T01:42:44+00:00",
+      "time": "6:42 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "Iran says two tankers hit mines near Hormuz, catch fire",
+      "summary": "Iran’s Islamic Revolutionary Guard Corps reported that two oil tankers struck naval mines north of Oman’s Khasab port and east of the Strait of Hormuz, causing explosions and fires. The IRGC did not disclose the vessels’ identities or any casualties. This follows earlier claims that multiple tankers hit mines in the strait, which the U.S. CENTCOM disputes. The incidents add to Iran’s energy challenges, which officials blame on U.S.–Israeli attacks on gas facilities, prompting calls for reduced consumption during a harsh winter.",
+      "points": [
+        "Two tankers hit mines near Hormuz",
+        "Explosions caused fires on both vessels",
+        "Incidents occurred north of Khasab port",
+        "Iran blames U.S.–Israeli attacks for energy shortages"
+      ],
+      "why": "Why it matters: The mine strikes threaten vital oil shipping routes and exacerbate Iran’s energy shortages amid regional tensions.",
+      "image": "https://i.tribune.com.pk/media/images/iran1794964740-0/iran1794964740-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645671/qatar-linked-lng-carrier-hit-by-unidentified-object-in-strait-of-hormuz"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-15T01:43:42+00:00",
+      "time": "6:43 AM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "What’s going on?",
+      "summary": "The writer argues that the PPP, led by Bilawal Bhutto‑Zardari, is trying to stay inside the political system while also supporting harsh measures against the PTI. He says the party is negotiating with the governor’s rule, the imprisonment of PTI leaders and still talking to PTI in parliament, hoping to keep democratic space. The writer compares this to Benazir Bhutto’s past strategy of negotiating with the military and other parties to stay in power, suggesting the PPP is repeating that approach. He notes the tactic may be seen as pragmatic or as betrayal, depending on the observer.",
+      "points": [
+        "Bilawal Bhutto‑Zardari dominates the debate",
+        "PPP supports governor’s rule and PTI talks",
+        "Strategy mirrors Benazir Bhutto’s past negotiations"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2025/10/68f6ece7ad3aa.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051334/whats-going-on"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Arifa Noor",
+      "published": "2026-12-15T04:05:24+00:00",
+      "time": "9:05 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Other polio deaths",
+      "summary": "The writer argues that Pakistan’s fight against polio faces two problems: the virus itself and the violence against vaccination teams. He notes that police and vaccinators are being killed, with 19 security personnel killed this year, up from 15 last year. Despite these attacks, the number of polio cases has fallen to 12 this year from 30 the previous year. The writer says more protection is needed for workers and that the government must improve security to finish the campaign successfully.",
+      "points": [
+        "19 police and vaccinators killed in 2024",
+        "Polio cases dropped to 12 this year",
+        "Security attacks threaten vaccination drive"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051336/other-polio-deaths"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-15T14:13:23+00:00",
+      "time": "7:13 PM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Costly dams",
+      "summary": "The writer argues that Pakistan’s focus on large dams is wasteful because costs keep rising and projects are delayed. He cites the Diamer‑Bhasha dam, whose cost has risen 134% to about Rs1.12 trillion and is only 23% complete, with a 613‑day extension. Similar overruns have hit Tarbela, Neelum‑Jhelum and Dasu dams. The writer says the country needs water storage but should consider smaller run‑of‑the‑river projects that are cheaper, quicker and have less environmental risk, rather than borrowing heavily for huge dams.",
+      "points": [
+        "Diamer‑Bhasha cost up 134% to Rs1.12 trillion",
+        "Only 23% of dam completed, delayed to 2030",
+        "Other dams also faced huge overruns and delays"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051337/costly-dams"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-15T03:48:54+00:00",
+      "time": "8:48 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Looking within",
+      "summary": "The editorial argues that Bilawal Bhutto‑Zardari’s warning about a referendum on new provinces is justified because past referendums were only used by military rulers to legitimize dictatorships. It says the Constitution already allows changes through elections, and that a plebiscite would not solve the deep distrust in the electoral system. The piece blames provincial governments for failing to improve schools, hospitals and services despite the powers granted by the 18th Amendment, suggesting that the push for new provinces is a distraction from their own shortcomings. It calls for honest debate in parliament rather than a rushed vote.",
+      "points": [
+        "Past referendums were held only by military rulers",
+        "Constitution permits province changes via elections",
+        "Provincial governments have failed to deliver basic services"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051073/looking-within"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-14T05:52:34+00:00",
+      "time": "10:52 AM",
+      "n": 16
+    }
+  ]
+}
