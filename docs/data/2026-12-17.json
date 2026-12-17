@@ -1,0 +1,557 @@
+{
+  "date": "2026-12-17",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 224,
+    "unique": 190,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 16,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih Muslim",
+    "number": "199b",
+    "book": 1,
+    "in_book": 398,
+    "chapter": "The Book of Faith",
+    "text": "Abu Huraira said: The Messenger of Allah (ﷺ) said: Every Messenger is endowed with a prayer which is granted and by which he would (pray to his Lord) and it would he granted for him. I have, however, reserved my prayer for the intercession of my Ummab on the Day of Resurrection.",
+    "url": "https://sunnah.com/muslim:199b",
+    "reference": "Sahih Muslim 199b",
+    "in_book_ref": "Book 1, Hadith 398"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 9,
+      "headline": "ECP says no extra certificates needed for Punjab local polls",
+      "summary": "The Election Commission of Pakistan said candidates filing nomination papers for local government elections in 21 Punjab districts do not need to attach police character certificates, FBR tax clearances or any other institutional clearances. Returning officers will accept papers until Dec 18, 2026, and the first phase of voting is set for Feb 7. The ECP clarified that such documents are only required if an officer raises a specific objection during scrutiny. The Islamabad Citizens’ Network condemned earlier blanket demands, calling them a burden on ordinary, women, youth and independent candidates and urging the commission to issue clear, binding instructions.",
+      "points": [
+        "Nomination papers accepted until Dec 18, 2026",
+        "First phase of voting scheduled for Feb 7",
+        "ECP rejects blanket police, tax, utility certificates"
+      ],
+      "why": "Why it matters: It removes unnecessary paperwork, helping more candidates, especially ordinary citizens, to participate in local democracy.",
+      "image": "https://i.dawn.com/large/2026/12/1619202125085ad.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051853/fcc-suspends-ecp-schedule-for-punjab-local-govt-polls"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051704/no-police-fbr-clearance-needed-to-file-papers-for-punjab-local-govt-polls-ecp"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051670/bilawal-pm-shehbaz-discuss-national-political-matters-amid-raging-debate-on-new-provinces"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695327-pm-shehbaz-bilawal-discuss-national-political-affairs-amid-row-over-new-provinces"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695386-ppp-conveyed-it-stance-on-new-provinces-but-given-no-assurance-says-pms-aide"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 6,
+      "writer": "Nasir Iqbal",
+      "published": "2026-12-17T07:16:27+00:00",
+      "time": "12:16 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "IMF and SBP give conflicting views on Pakistan’s economy",
+      "summary": "The IMF Executive Board and the State Bank of Pakistan’s Monetary Policy Committee released statements this week that highlight different economic worries. The IMF repeatedly warned about the exchange‑rate pressure, while the SBP focused on revenue shortfalls and stopped mentioning the currency. Both bodies are key to the IMF programme: the SBP sets interest rates and manages the exchange rate, the IMF monitors fiscal effort. Missed tax targets and reliance on borrowed dollars have strained reserves, and without better revenue or a stable rate, the government may face higher borrowing and a weaker stabilisation effort as 2026 progresses.",
+      "points": [
+        "IMF stresses exchange‑rate risks",
+        "SBP highlights revenue shortfalls",
+        "Tax revenue missed targets eight times by June 2026"
+      ],
+      "why": "Why it matters: Divergent messages reveal gaps in policy coordination that could jeopardise Pakistan’s economic stabilisation and access to future IMF funding.",
+      "image": "https://i.dawn.com/large/2026/02/20145948aca1e3d.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051765/between-sbp-and-imf"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051644/sbp-receives-12bn-disbursement-from-imf"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645958/sbp-receives-12-billion-from-imf"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051814/imf-says-no-talks-with-govt-on-new-provinces"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 4,
+      "writer": "Khurram Husain",
+      "published": "2026-12-17T04:29:52+00:00",
+      "time": "9:29 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Pakistan stock market falls as KSE‑100 drops 1,300 points",
+      "summary": "The Pakistan Stock Exchange saw heavy selling on Thursday, with the KSE‑100 index down 1,322 points (0.78%) to about 168,489 at 10:50 a.m. Losses were led by auto assemblers, cement, banks, oil‑mid‑stream companies and power generators. The government raised Rs485 billion in a PIB auction, above its Rs450 billion goal, while the State Bank received roughly $1.2 billion from the IMF. Globally, markets were mixed as the U.S. dollar hovered near a 21‑month high ahead of central‑bank meetings, adding pressure to emerging‑market equities.",
+      "points": [
+        "KSE‑100 down 1,322 points (‑0.78%)",
+        "Government raised Rs485 billion in PIB auction",
+        "Dollar near 21‑month high, pressuring markets"
+      ],
+      "why": "Why it matters: The sharp market decline reflects investor concerns over currency strength and economic stability, influencing capital flows into Pakistan.",
+      "image": "https://i.brecorder.com/large/2026/12/15074102cd060d0.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454061/psx-selling-at-bourse-kse-100-sheds-over-1300-points"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454054/dollar-holds-near-21-month-high-as-focus-turns-to-ecb-boe-meetings"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454058/iron-ore-struggles-as-restocking-hopes-counter-soft-demand-elevated-stocks"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454057/palm-rises-over-2-as-rally-stretches-to-seventh-session"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 4,
+      "writer": "BR Web Desk",
+      "published": "2026-12-17T05:55:29+00:00",
+      "time": "10:55 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "11 Terrorists Killed in North Waziristan Operation",
+      "summary": "Security forces carried out an intelligence‑based operation on Tuesday in Datta Khel, North Waziristan, killing 11 militants linked to the Indian‑backed Fitna al‑Khawarij, a name used for banned TTP fighters. The ISPR said the raid disrupted the Khawarij network and forced remaining fighters to flee. In Balochistan, Chief Minister Mir Sarfraz Bugti praised Coast Guard personnel for stopping a terrorist attack in Pasni, where a bank robbery yielded Rs1 million and a female militant was among six killed. Nine civilian victims’ bodies were returned to their families. The chief minister condemned labeling terrorists as “disgruntled Baloch.”",
+      "points": [
+        "11 militants killed in Datta Khel",
+        "Operation targeted Indian‑sponsored Fitna al‑Khawarij",
+        "Bugti praised Pasni security forces after bank raid",
+        "Nine civilian bodies sent home"
+      ],
+      "why": "Why it matters: The strikes weaken a cross‑border terror network and show provincial leaders condemning terrorism while protecting civilians.",
+      "image": "https://i.dawn.com/large/2023/08/111031449c54e5a.png",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645959/11-terrorists-killed-in-waziristan-ibo"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695299-11-india-backed-terrorists-killed-in-kps-north-waziristan-ispr"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051801/cm-bugti-praises-forces-as-bodies-of-pasni-attack-victims-sent-home"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051745/security-concerns-no-ground-to-deny-treatment-to-ailing-prisoner-shc-rules"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 4,
+      "writer": "Behram Baloch, Saleem Shahid",
+      "published": "2026-12-17T04:47:16+00:00",
+      "time": "9:47 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Climate & Weather",
+      "importance": 6,
+      "headline": "Climate Change Shifts Indus River Flow, Threatening Pakistan’s Water Security",
+      "summary": "A new report presented at the UN Water Conference warns that climate change will alter the Indus River’s seasonal flow, moving peak floods from August to July and creating water shortages during the critical August period for Kharif crops and reservoir filling. Over the next 25 years, snowmelt contribution could fall from 43% to 22‑32%, while overall water may rise but flood risk will increase. Pakistan already faces near‑equal water supply and demand, with sediment reducing dam capacity. Experts call for reforms in dam and canal management, better drought‑flood preparedness, and continued data sharing with India despite treaty disputes.",
+      "points": [
+        "Peak river flow to shift from August to July",
+        "Snowmelt contribution may drop to 22‑32% by 2100",
+        "Water demand nearly equals supply in Pakistan",
+        "Treaties with India under strain, data sharing urged"
+      ],
+      "why": "Why it matters: Changing river patterns could jeopardize food production, increase flood damage, and strain already fragile water agreements with neighboring countries.",
+      "image": "https://i.dawn.com/large/2025/01/67887cfdadf3a.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051720/climate-change-exposing-pakistan-to-serious-water-shortages-flood-risks"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051838/climate-change-exposing-pakistan-to-serious-water-shortages-flood-risks-report"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051766/water-treaties-under-siege"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 3,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-17T04:08:39+00:00",
+      "time": "9:08 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 6,
+      "headline": "Police Constable Injured in Peshawar Polio Team Attack; SIEHS Marks Five Years",
+      "summary": "A police constable escorting a polio vaccination team was shot and wounded in Peshawar’s Daudzai area on Wednesday; the team was unharmed and police launched a search while keeping security on high alert. Later, Sindh’s emergency service SIEHS‑1122 celebrated five years of free emergency care, highlighting its growth from 66 to over 500 vehicles, handling 44.7 million calls and serving more than 10.5 million people. Officials praised the service’s role in rapid response to accidents, cardiac emergencies, and births, and pledged to expand coverage to all districts.",
+      "points": [
+        "Constable Mustafa injured in Daudzai attack",
+        "Polio team unharmed, police searching attackers",
+        "SIEHS‑1122 now operates 500+ vehicles",
+        "Served 10.5 million lives in five years"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/17025653490725a.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051803/cop-hurt-in-peshawar-polio-team-attack"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051744/siehs-1122-completes-five-years-of-free-emergency-services"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Umer Farooq",
+      "published": "2026-12-17T02:02:33+00:00",
+      "time": "7:02 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Govt to launch IoT traceability for Chaunsa mango exports",
+      "summary": "The Pakistani government will set up an Internet of Things monitoring and QR‑code system for Chaunsa mangoes to improve traceability and boost confidence of overseas buyers. The plan was announced by Rana Ihsaan Afzal Khan, the Prime Minister’s commerce coordinator, at a workshop with the FAO. A pilot IoT ground station will be installed in a Multan orchard to track weather, soil and water, letting buyers verify origin by scanning a QR code. The move supports Pakistan’s goal to raise total exports from about $40 billion to $60 billion by 2028‑29 and $100 billion by 2035, and aims to replicate the system for other Geographical Indication products.",
+      "points": [
+        "IoT and QR‑code system to be piloted in Multan orchard",
+        "Exports target $60 bn by 2028‑29, $100 bn by 2035",
+        "Goal to boost confidence of international mango buyers"
+      ],
+      "why": "Why it matters: Better traceability can open premium markets and help Pakistan meet its export growth targets.",
+      "image": "https://i.brecorder.com/large/2026/12/171104024ed94b7.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454066/govt-plans-digital-traceability-system-to-boost-chaunsa-mango-exports"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-17T06:05:06+00:00",
+      "time": "11:05 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Science & Tech",
+      "importance": 6,
+      "headline": "Ningbo Green Light to run Pakistan Army solar sites in Lahore",
+      "summary": "Ningbo Green Light Energy Limited signed a five‑year contract with the Pakistan Army to operate, maintain and manage more than 5 MW of solar power across 12 sites in Lahore, including the Army Museum and Garrison Golf Club. The deal marks the company’s first major long‑term service agreement after previously focusing on solar equipment supply and EPC projects. NGLEL, a publicly listed renewable‑energy firm, will handle day‑to‑day operations, expanding its role in Pakistan’s solar market. The contract is not a related‑party transaction and shows the Army’s push for renewable energy on its facilities.",
+      "points": [
+        "5 MW solar capacity at 12 Lahore sites",
+        "Five‑year operations and maintenance contract",
+        "NGLEL shifts from EPC to long‑term services"
+      ],
+      "why": "Why it matters: The agreement expands renewable energy use in military facilities and grows NGLEL’s service portfolio.",
+      "image": "https://i.brecorder.com/large/2026/12/17102527130f53e.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454065/ningbo-green-light-inks-5-year-deal-to-run-pakistan-armys-solar-plants-in-lahore"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-17T05:25:46+00:00",
+      "time": "10:25 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Climate & Weather",
+      "importance": 6,
+      "headline": "Khyber Pakhtunkhwa drafts new environment policy 2026‑35",
+      "summary": "Six subcommittees have finished their reports for the Khyber Pakhtunkhwa Environment Policy covering 2026‑2035, which are now being merged into a single draft. The work, overseen by adviser Tariq Mehmood Pasha, includes proposals such as mandatory green‑space standards requiring new housing to set aside at least 10% of land for vegetation, tree planting ratios for streets and parking areas, and a 15‑metre green buffer for industrial estates. For the Galiyat region, 21 protection measures were suggested, including a ban on construction in designated forests. Implementation plans call for a Provincial Urban Forestry Steering Committee, 2‑5% of the annual development budget, and a GIS‑based inventory with an Android app. A consultative workshop was held on Dec 9, and a hearing on Galiyat is set for Jan 19, 2027.",
+      "points": [
+        "Six subcommittees submitted reports for 2026‑35 policy",
+        "New housing must allocate 10% of area to green space",
+        "Galiyat hearing scheduled for Jan 19, 2027"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/17094605e50deaa.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051710/new-khyber-pakhtunkhwa-environment-policy-in-the-works"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Bureau Report",
+      "published": "2026-12-17T04:46:17+00:00",
+      "time": "9:46 AM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Trump G20 summit sees US, China talks and Zelensky offers resignation",
+      "summary": "At the G20 summit in Florida, Brazil, Canada and Mexico announced a trade and climate partnership without the United States, aiming to reduce high U.S. tariffs. President Donald Trump met privately with Chinese President Xi Jinping, discussing artificial‑intelligence safeguards and energy cooperation. A video link with Russian President Vladimir Putin highlighted divisions, as Western leaders pressed him to end the war in Ukraine. Trump criticized Ukrainian President Volodymyr Zelensky over casualties and urged elections. Zelensky said he would step down and not seek re‑election if it could help end the conflict.",
+      "points": [
+        "Brazil, Canada, Mexico launch trade‑mineral‑food‑climate framework",
+        "Trump and Xi discuss AI guardrails and energy",
+        "Zelensky offers to resign to aid peace"
+      ],
+      "why": "Why it matters: The summit shows shifting alliances and the potential impact of leadership changes on the Ukraine war.",
+      "image": "https://i.dawn.com/large/2024/11/16203848b181681.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051835/ukraines-zelensky-says-willing-to-step-down-if-russia-ends-war"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-17T03:28:16+00:00",
+      "time": "8:28 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Israel approves 3,100 new West Bank homes amid settlement debate",
+      "summary": "Israel's government gave the go‑ahead for building 3,100 housing units in the occupied West Bank, according to the watchdog Peace Now. The move is likely to draw international criticism, as most countries view settlements as illegal. About 500,000 Israeli settlers live in the West Bank, home to three million Palestinians. The new administration under Prime Minister Gadi Eisenkot has not stopped the plan, despite foreign minister Yair Lapid’s claim that settlement policy will change from the previous government. The approval raises concerns about the future of a two‑state solution.",
+      "points": [
+        "3,100 new homes approved in West Bank",
+        "500,000 settlers live among three million Palestinians",
+        "New government says policy differs from Netanyahu era"
+      ],
+      "why": "Why it matters: Expanding settlements threatens peace efforts and could strain Israel’s diplomatic relations.",
+      "image": "https://i.dawn.com/large/2026/07/150343409eed325.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051792/israel-okays-plans-for-3100-homes-in-west-bank"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-17T01:59:29+00:00",
+      "time": "6:59 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "EU and India sign historic free‑trade agreement",
+      "summary": "The European Union and India signed a free‑trade agreement, creating a market of nearly two billion people and aiming to lessen reliance on China and the United States. After almost 20 years of negotiations, the deal will cut or eliminate tariffs on about 97% of EU exports, potentially saving up to €4 billion a year. EU exports to India are expected to rise 54% by 2037. India’s commerce secretary said ratification will take three to four months, with the agreement likely in force by mid‑2027. The pact marks a major step in EU‑India strategic partnership.",
+      "points": [
+        "EU‑India deal cuts tariffs on 97% of EU exports",
+        "EU exports to India could rise 54% by 2037",
+        "Agreement expected to be active by mid‑2027"
+      ],
+      "why": "Why it matters: The deal deepens economic ties, reshapes global trade patterns, and reduces dependence on rival powers.",
+      "image": "https://i.tribune.com.pk/media/images/image-2026-12-16t205103-3381797436313-0/image-2026-12-16t205103-3381797436313-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051683/eu-india-formally-sign-mother-of-all-trade-deals"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2645892/eu-and-india-sign-free-trade-agreement"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-16T16:55:34+00:00",
+      "time": "9:55 PM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Too many maps",
+      "summary": "The editorial says the government’s plan for new provinces is chaotic and far from ready. Ministers suggested different ideas: Khawaja Asif mentioned using the existing 36 divisions, the planning minister talked about 160 empowered districts, the information minister wants a public referendum, and MQM-P claims a nine‑page deal on a Karachi province. The PPP opposes splitting Sindh, while the information minister notes its leader once backed a new south‑Punjab province. Although Asif earlier promised new provinces by the New Year, five months later there is no clear plan. The piece urges a national dialogue, a commission with all provinces and opposition, feasibility studies and a deadline to move forward.",
+      "points": [
+        "Asif suggested new provinces could start by New Year",
+        "Ministers propose 36 divisions, 160 districts, referendum, Karachi province",
+        "PPP opposes any division of Sindh"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051759/too-many-maps"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-17T03:49:48+00:00",
+      "time": "8:49 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Crypto oversight",
+      "summary": "The editorial notes Pakistan’s tax authority is beginning to track crypto holdings by amending the 2002 Income Tax Rules to include crypto assets, e‑money products and central bank digital currencies under the Common Reporting Standard. Institutions must report owners’ tax IDs and residence for up to five past periods, except small e‑money accounts under $10,000. Pakistan ranks third in crypto adoption but lacks verified user numbers; estimates of 20‑40 million are unconfirmed. The Virtual Assets Act 2026 created a permanent regulator, PVARA, which issued licensing rules in August 2026, yet many peer‑to‑peer platforms remain unlicensed. The piece argues that without full licensing and supervision, the market stays opaque and risks failing FATF standards.",
+      "points": [
+        "FBR will require reporting of crypto owners under CRS",
+        "Small e‑money accounts under $10,000 are exempt",
+        "PVARA gained licensing power in 2026 but many platforms stay unlicensed"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051758/crypto-oversight"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-17T02:00:41+00:00",
+      "time": "7:00 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Safe call",
+      "summary": "The editorial views the State Bank’s decision to keep the policy rate at 12 percent as cautious but appropriate, noting markets had expected it. The bank cites earlier rate hikes and moderating inflation, yet headline inflation in November stayed near 10 percent, above the 5‑7 percent target. Core inflation is easing, but high wheat and power costs remain risks. The IMF urges readiness for further tightening. Reserves have risen, with targets lifted to $23 billion for December and $25 billion for June, mainly from interbank purchases. However, the current‑account surplus was only $39 million, limiting margin. While growth shows a modest rise, private investment may stay weak at high borrowing costs.",
+      "points": [
+        "Policy rate held at 12% as markets expected",
+        "November headline inflation near 10%, above target",
+        "Reserves targets raised to $23bn (Dec) and $25bn (June)"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051565/safe-call"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-15T23:02:18+00:00",
+      "time": "4:02 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Unraveling of Pakistan's Hybrid Government",
+      "summary": "The writer argues that Pakistan’s civilian government under Shehbaz Sharif is nearing its typical three‑year lifespan and is collapsing due to internal coalition cracks and an authoritarian tilt. He says the controversial February 2024 elections gave the hybrid regime weak legitimacy, and its plan to reset the administrative system has exposed deep divisions, especially with the PPP opposing new provinces. The writer warns that this political turmoil threatens the federation’s stability, especially in Sindh, while other provinces already face terrorism, making the future of the state uncertain.",
+      "points": [
+        "Shehbaz Sharif’s government faces coalition fractures",
+        "February 2024 elections were highly contested",
+        "PPP opposes administrative reset creating new provinces"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2023/04/19085329f4eec05.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051573/an-unravelling-dispensation"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Zahid Hussain",
+      "published": "2026-12-16T03:55:15+00:00",
+      "time": "8:55 AM",
+      "n": 16
+    }
+  ]
+}
