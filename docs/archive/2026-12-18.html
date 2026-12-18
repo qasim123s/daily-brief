@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Friday, 18 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Friday, 18 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>15</b> stories</span>
+      <span class="pill"><b>9</b> min read</span>
+      <span class="pill">from <b>230</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-18.html" selected>Today's edition</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Huraira: The Prophet (ﷺ) said, &#34;Faith (Belief) consists of more than sixty branches (i.e. parts). And Haya (This term &#34;Haya&#34; covers a large number of concepts which are to be taken together; amongst them are self respect, modesty, bashfulness, and scruple, etc.) is a part of faith.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 9 · Book 2, Hadith 2<a href="https://sunnah.com/bukhari:9" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/08/280441323e2ee59.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks</h2>
+          <p class="sum">Oil benchmarks are on track for a weekly gain of more than 5% after Iran attacked at least eight tankers in the Middle East, the biggest single‑day strike since the war began in February. Brent fell 17 cents to $89.49 a barrel and U.S. WTI slipped 21 cents to $81.30, but both had jumped about 4% on Thursday and 3% on Wednesday, recovering from four‑month lows. Analysts say the attacks add a geopolitical risk premium even though flows through the Strait of Hormuz are not yet disrupted. Meanwhile, Russian refineries are operating at about half capacity after Ukrainian drone attacks, processing roughly 450,000 metric tons a day in early December, which also pressures global supply.</p>
+<ul class="pts"><li>Weekly gain over 5% for oil benchmarks</li><li>Brent at $89.49 per barrel, WTI at $81.30</li><li>Iran hit at least eight oil tankers</li><li>Russia refining at roughly 50% of capacity</li></ul>
+<p class="why">Why it matters: heightened supply worries from the attacks could keep oil prices elevated and affect global energy costs.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646172/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.brecorder.com/news/40454197/oil-prices-up-more-than-usd3-as-me-tanker-attacks-fan-supply-concerns" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 10:19 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/pakistan-time-maritime-security1797551852-0/pakistan-time-maritime-security1797551852-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Diplomacy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan and China Expand Maritime Cooperation</h2>
+          <p class="sum">Pakistan and China agreed to deepen cooperation across maritime security, port development, offshore oil and gas, and marine technology during the sixth Pakistan‑China Dialogue on Maritime Cooperation in Islamabad. The Chinese team was led by Hou Yanqi and the Pakistani side by Ambassador Dr Mohammad Faisal. Both sides said the talks were positive and reached consensus on multiple issues, reaffirming maritime cooperation as a pillar of their all‑weather strategic partnership. The agreement comes as the Indian Ocean grows more contested, with both nations seeking greater influence over trade routes and regional stability.</p>
+<ul class="pts"><li>Sixth dialogue held in Islamabad</li><li>Cooperation areas: security, ports, oil &amp; gas, technology</li><li>Both sides call maritime ties a partnership pillar</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646119/pakistan-china-to-expand-maritime-ties" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.brecorder.com/news/40454227/sixth-round-of-pak-china-dialogue-on-maritime-cooperation-held" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 7:30 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/2349196-indigoair-1658043802-126-640x4801658047547-0/2349196-indigoair-1658043802-126-640x4801658047547-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Security
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Extends Ban on Indian Aircraft Until Jan 2027</h2>
+          <p class="sum">Pakistan has extended its ban on Indian‑registered aircraft until 11:59 pm UTC on 24 January 2027, covering both the Karachi and Lahore flight information regions. The new NOTAM (A0712/26) applies to all Indian civil and military flights, forcing Indian airlines to use longer routes that increase fuel use and flight times. The restriction, first imposed on 23 April 2025 after a disputed attack in Indian‑occupied Kashmir, has been renewed monthly, adding to financial losses for Indian carriers and heightening regional tensions.</p>
+<ul class="pts"><li>Ban lasts until 24 Jan 2027</li><li>Applies to Karachi and Lahore FIRs</li><li>First imposed 23 Apr 2025</li></ul>
+<p class="why">Why it matters: the prolonged airspace closure raises airline costs and deepens India‑Pakistan diplomatic strain.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646050/pakistan-extends-airspace-ban-on-indian-aircraft-until-jan-24" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/695447-pakistan-extends-airspace-ban-on-indian-aircraft-by-another-month" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 5:15 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/04/301728308dcd508.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Current account posts $158m deficit in November</h2>
+          <p class="sum">The current account fell into a $158 million deficit in November, reversing a $65 million surplus in October. Over the July‑Nov fiscal year, the deficit narrowed to $982 million from $1.046 billion a year earlier. Exports rose to $14.18 billion but imports jumped to $29.70 billion, widening the trade gap. Remittances grew 14% to $44 billion, helping limit the overall deficit. Foreign direct investment increased 19% to $1.13 billion, with $190 million arriving in November. Foreign‑exchange reserves rose by $231 million to $21.847 billion.</p>
+<ul class="pts"><li>$158 million deficit in November</li><li>Exports $14.18 bn, imports $29.70 bn</li><li>Remittances up 14% to $44 bn</li><li>FDI up 19% to $1.13 bn</li></ul>
+<p class="why">Why it matters: the widening trade gap and current‑account deficit highlight economic vulnerability despite strong remittances and foreign investment.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052091/current-account-turns-red-in-november-posting-158m-deficit" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:06 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Politics">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/311777930909-2/311777930909-2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>FCC halts Punjab local elections scheduled for Feb 7</h2>
+          <p class="sum">Pakistan’s Federal Constitutional Court on Thursday suspended the Election Commission’s notification for the first phase of local government elections in 21 Punjab districts set for February 7. The move follows a petition by citizen Zubair Nawaz Khan challenging the constitutional validity of the Punjab Local Government Act, 2025, and the election schedule. A division bench heard the case and issued notices to the Attorney General and Punjab’s Advocate General. The hearing was adjourned indefinitely, leaving the local elections on hold and raising questions about the law’s compliance with the constitution.</p>
+<ul class="pts"><li>FCC suspended Feb 7 election notification</li><li>Petition filed by Zubair Nawaz Khan</li><li>Challenge to Punjab Local Government Act 2025</li><li>Notices sent to Attorney General and Advocate General</li></ul>
+<p class="why">Why it matters: the suspension delays local elections and puts the legality of Punjab’s local‑government law under scrutiny.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646132/fcc-suspends-punjab-lg-elections" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections" target="_blank" rel="noopener">Geo News</a><a href="https://www.dawn.com/news/2051939/ppp-blames-punjab-govt-for-lg-polls-suspension" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 9:30 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/1810191954605dc.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>IT and telecom exports jump 18% to $2.13bn</h2>
+          <p class="sum">Pakistan’s exports of telecommunications, computer and information services rose 18.1% to $2.127 billion in the July‑November period of FY 2026‑27, up from $1.801 billion a year earlier. November alone saw $428 million in exports, a 20.2% increase over the same month last year, though it fell 5.5% from October. The growth helped lift total services exports to $4.667 billion, compared with $3.815 billion in the previous year. The sector’s expansion signals a strengthening tech‑service industry contributing more to the national economy.</p>
+<ul class="pts"><li>Exports $2.127 bn July‑Nov FY27, up 18.1% YoY</li><li>November exports $428 m, +20.2% YoY</li><li>Total services exports $4.667 bn, up from $3.815 bn</li><li>Month‑on‑month decline 5.5% in November vs October</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40454233/pakistan-it-telecom-services-exports-rise-over-18-to-213bn-in-5mfy27" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 10:20 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/08152436c250fd7.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Cabinet Approves Financial Aid for Terrorism Victims</h2>
+          <p class="sum">The federal cabinet approved a new financial assistance policy for victims of terrorism on Friday. Legal heirs of those killed will receive Rs5 million, seriously injured victims with permanent disabilities Rs3 million, and seriously injured victims without permanent disabilities Rs1 million. All payments must be made within six days. The policy, called the 2026 Financial Assistance Policy Framework, was issued under Prime Minister Shehbaz Sharif’s directives to provide quick, transparent relief to victims and families. It follows a court case in Islamabad where the Ministry of Interior reported the policy’s approval on Dec 12 and its notification on Dec 14, and it requires verified victim details from the Islamabad chief commissioner.</p>
+<ul class="pts"><li>Rs5 million for heirs of martyrs</li><li>Rs3 million for permanently disabled victims</li><li>Rs1 million for other seriously injured victims</li><li>Payments must be completed within six days</li></ul>
+<p class="why">Why it matters: It ensures swift, uniform financial support for families affected by terrorism, reducing hardship and legal delays.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052104/cabinet-approves-new-financial-assistance-policy-for-victims-of-terrorism" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:19 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/04/10234034fad74c4.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Security
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Sindh Extends Rangers Deployment in Karachi for One Year</h2>
+          <p class="sum">The Sindh cabinet approved a one‑year extension of Pakistan Rangers deployment in Karachi on Thursday, covering July 20, 2026 to July 19, 2027 under the Anti‑Terrorism Act. The move aims to help provincial police maintain law and order. The cabinet also approved reforms to seminary registration, exempting 8,933 already‑registered madaris from duplicate provincial registration, and authorized a special court for persons with disabilities in each district. Chief Minister Syed Murad Ali Shah emphasized continued coordination among law‑enforcement agencies to protect citizens and keep peace in the city.</p>
+<ul class="pts"><li>Rangers stay in Karachi until July 19, 2027</li><li>Seminary reforms affect 8,933 madaris</li><li>Special courts for disabled persons in every district</li><li>Extension approved under Anti‑Terrorism Act</li></ul>
+<p class="why">Why it matters: Extending Rangers’ presence aims to improve security in Karachi while new legal reforms address religious institution oversight and disability rights.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052005/sindh-cabinet-extends-rangers-deployment-for-another-year" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:45 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s9" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2021/12/61bcc439eeff9.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>World</div>
+          <h2>UNGA Passes Pakistan‑Led Self‑Determination Resolution</h2>
+          <p class="sum">The United Nations General Assembly adopted by consensus a resolution sponsored by Pakistan reaffirming the inalienable right of peoples to self‑determination, including those under colonial or foreign occupation. Titled “Universal Realisation of the Right of Peoples to Self‑Determination,” the resolution was adopted during the 81st UNGA session in New York. It received co‑sponsorship from 62 countries across all regions and highlighted ongoing occupations such as Indian‑occupied Kashmir and Palestine. Pakistan has led the annual resolution since 1981, emphasizing international solidarity and the relevance of the principle to current conflicts.</p>
+<ul class="pts"><li>Adopted by consensus at 81st UNGA</li><li>Co‑sponsored by 62 countries</li><li>Highlights Kashmir and Palestine occupations</li><li>Pakistan has led resolution since 1981</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2051877/unga-adopts-pakistan-led-resolution-on-peoples-right-to-self-determination-including-those-under-foreign-occupation" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:59 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/02/2822555729cc365.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>World</div>
+          <h2>Zelensky Calls for Peace, Blames Trump for Favoring Russia</h2>
+          <p class="sum">Ukraine President Volodymyr Zelensky said he wants peace in 2027 while meeting EU leaders in Brussels. He accused US President Donald Trump of siding with Russia after Trump claimed Russia wanted to end the war, which Zelensky called nonsense. The EU summit supported Kyiv, moving ahead with Ukraine’s EU membership talks after Hungary and Slovakia dropped objections, and promised to cut Russian tourist visas. Zelensky also met NATO chief Mark Rutte, urging more missiles for air defence. The meeting came after Trump’s controversial remarks at the G20 in Miami, where he suggested Zelensky did not want a deal.</p>
+<ul class="pts"><li>Zelensky wants peace in 2027</li><li>EU to open remaining Ukraine membership talks</li><li>Trump said Russia wants to end war</li><li>Zelensky asked NATO for more air‑defence missiles</li></ul>
+<p class="why">Why it matters: It shows growing tension between the US and EU over support for Ukraine and could affect Ukraine’s path to EU membership and its defence needs.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052061/zelensky-accuses-trump-of-taking-russias-side" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/23232321797520694-0/23232321797520694-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Amnesty Says US Troop Hotel Stays Likely Breached International Law</h2>
+          <p class="sum">Amnesty International reported that the US military moved troops into hotels, rentals and offices in the Gulf during the Iran‑US conflict, putting civilians at risk and likely violating international humanitarian law and the US Law of War Manual. The group said the practice was part of a new US doctrine, not an emergency measure, and that commanders had safer options. Documents showed US Navy Fifth Fleet personnel were placed in densely populated areas, with guidance for multiple hotel stays if attacks occurred. While some relocations to remote deserts were lawful, Amnesty noted Iran’s attacks on Gulf infrastructure and warned that Iran was aware of US troop locations.</p>
+<ul class="pts"><li>Amnesty says US hotel stays likely broke humanitarian law</li><li>Moves were part of new US military doctrine</li><li>US Navy Fifth Fleet placed troops in civilian areas</li><li>Iran attacked Gulf sites after US‑Israel strikes</li></ul>
+<p class="why">Why it matters: It raises legal and safety concerns about US military tactics, potentially affecting international norms and civilian protection in conflict zones.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646062/us-likely-violated-international-law-by-housing-troops-in-gulf-hotels-amnesty-says" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 3:11 PM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s12" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>Opinion</div>
+          <h2>Delayed Devolution Hampers Pakistan’s Governance</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan’s federal government has delayed devolution of powers for 16 years, despite the 18th Amendment’s 2010 mandate. Prime Minister Shehbaz Sharif formed a committee, led by Deputy Prime Minister Ishaq Dar, to decide the fate of federal ministries handling devolved subjects. The delay has cost over Rs5 trillion, and completing devolution could cut federal spending. The piece urges the committee to set a timetable, publish a list of ministries to wind up, and avoid becoming a delaying tactic. It links the devolution delay to broader debates on creating new provinces and improving local governance, noting that true devolution would make provinces accountable for services.</p>
+<ul class="pts"><li>Committee formed to handle devolution after 16‑year delay</li><li>Over Rs5 trillion spent on devolved subjects since 2010</li><li>Calls for timetable and list of ministries to dissolve</li><li>Devolution seen as key to better provincial governance</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052037/delayed-devolution" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s13" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>Opinion</div>
+          <h2>Crypto oversight</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan must tighten crypto oversight to obtain reliable data on holdings and curb unlicensed trading. It notes the FBR will amend the 2002 Income Tax Rules to bring crypto assets, e‑money products and central bank digital currencies under the Common Reporting Standard, requiring institutions to report owners&#39; tax IDs and residence for up to five past periods, with small e‑money accounts exempt. The piece highlights Pakistan’s high crypto adoption, the lack of verified user numbers, and the need for licensed platforms under the Virtual Assets Act 2026. It warns that without enforcement, global exchanges will continue to operate with little supervision, harming anti‑money‑laundering compliance.</p>
+<ul class="pts"><li>FBR to amend 2002 Income Tax Rules for crypto reporting</li><li>Small e‑money accounts under $10,000 for 90 days exempt</li><li>Virtual Assets Act 2026 created permanent regulator</li><li>~70 global exchanges have applied for Pakistani licences</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2051758/crypto-oversight" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:46 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/01/67887cfdadf3a.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Water treaties under siege</h2>
+          <div class="writer ui"><span class="av">A</span>Ali Tauqeer Sheikh</div>
+          <p class="sum">The writer argues that the simultaneous lapse of the Ganges Water Sharing Treaty and the abeyance of the Indus Waters Treaty show a deliberate strategy by India to weaponise water for political aims, leaving Pakistan and Bangladesh vulnerable. He explains that the Ganges treaty expired on Dec 12 without renewal talks, while India paused the Indus treaty in April 2025, both upstream agreements that fix water shares based on historic flows now altered by climate change. The piece cites missed water deliveries to Bangladesh and shrinking snow and ice in the Hindu Kush‑Himalaya, warning that without multilateral renegotiation the downstream nations face severe water and sediment loss.</p>
+<ul class="pts"><li>Ganges treaty expired Dec 12, no renewal talks</li><li>Indus treaty in abeyance since Apr 2025</li><li>Bangladesh missed 35,000 cusecs in 39 of 60 lean‑season periods</li><li>Hindu Kush‑Himalaya snow loss 25% 2001‑2021</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2051766/water-treaties-under-siege" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:08 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/11/022348023763a4e.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Children &amp; society’s moral health</h2>
+          <div class="writer ui"><span class="av">M</span>Murad Moosa Khan</div>
+          <p class="sum">The writer argues that Pakistan’s moral climate directly harms children’s mental health. He says children absorb societal values by observing wealth gaps, unjust law enforcement, and political abuse, shaping a belief that society is unfair. This exposure to inequality and impunity erodes their sense of belonging, agency, and hope, turning moral decay into a mental‑health crisis. The piece calls for a fairer, more just environment to protect children’s psychological well‑being.</p>
+<ul class="pts"><li>Children see stark wealth‑poverty gaps</li><li>Witness arbitrary legal actions and elite impunity</li><li>Moral decay linked to mental‑health issues</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052033/children-amp-societys-moral-health" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks</a><a href="#s2"><b>2</b>Pakistan and China Expand Maritime Cooperation</a><a href="#s3"><b>3</b>Pakistan Extends Ban on Indian Aircraft Until Jan 2027</a><a href="#s4"><b>4</b>Current account posts $158m deficit in November</a><a href="#s5"><b>5</b>FCC halts Punjab local elections scheduled for Feb 7</a><a href="#s6"><b>6</b>IT and telecom exports jump 18% to $2.13bn</a><a href="#s7"><b>7</b>Cabinet Approves Financial Aid for Terrorism Victims</a><a href="#s8"><b>8</b>Sindh Extends Rangers Deployment in Karachi for One Year</a>
+          <div class="grp ui">World</div><a href="#s9"><b>9</b>UNGA Passes Pakistan‑Led Self‑Determination Resolution</a><a href="#s10"><b>10</b>Zelensky Calls for Peace, Blames Trump for Favoring Russia</a><a href="#s11"><b>11</b>Amnesty Says US Troop Hotel Stays Likely Breached International Law</a>
+          <div class="grp ui">Opinion</div><a href="#s12"><b>12</b>Delayed Devolution Hampers Pakistan’s Governance</a><a href="#s13"><b>13</b>Crypto oversight</a><a href="#s14"><b>14</b>Water treaties under siege</a><a href="#s15"><b>15</b>Children &amp; society’s moral health</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>230</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 11:37 AM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>

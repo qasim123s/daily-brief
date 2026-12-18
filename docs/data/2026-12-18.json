@@ -1,0 +1,495 @@
+{
+  "date": "2026-12-18",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 230,
+    "unique": 195,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 15,
+    "read_min": 9
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "9",
+    "book": 2,
+    "in_book": 2,
+    "chapter": "Belief",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Faith (Belief) consists of more than sixty branches (i.e. parts). And Haya (This term \"Haya\" covers a large number of concepts which are to be taken together; amongst them are self respect, modesty, bashfulness, and scruple, etc.) is a part of faith.\"",
+    "url": "https://sunnah.com/bukhari:9",
+    "reference": "Sahih al-Bukhari 9",
+    "in_book_ref": "Book 2, Hadith 2"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 9,
+      "headline": "Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks",
+      "summary": "Oil benchmarks are on track for a weekly gain of more than 5% after Iran attacked at least eight tankers in the Middle East, the biggest single‑day strike since the war began in February. Brent fell 17 cents to $89.49 a barrel and U.S. WTI slipped 21 cents to $81.30, but both had jumped about 4% on Thursday and 3% on Wednesday, recovering from four‑month lows. Analysts say the attacks add a geopolitical risk premium even though flows through the Strait of Hormuz are not yet disrupted. Meanwhile, Russian refineries are operating at about half capacity after Ukrainian drone attacks, processing roughly 450,000 metric tons a day in early December, which also pressures global supply.",
+      "points": [
+        "Weekly gain over 5% for oil benchmarks",
+        "Brent at $89.49 per barrel, WTI at $81.30",
+        "Iran hit at least eight oil tankers",
+        "Russia refining at roughly 50% of capacity"
+      ],
+      "why": "Why it matters: heightened supply worries from the attacks could keep oil prices elevated and affect global energy costs.",
+      "image": "https://i.brecorder.com/large/2026/08/280441323e2ee59.webp",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646172/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454232/oil-heads-for-5-weekly-gain-as-middle-east-tanker-attacks-reboot-risk-premium"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454197/oil-prices-up-more-than-usd3-as-me-tanker-attacks-fan-supply-concerns"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Express Tribune"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2026-12-18T05:19:58+00:00",
+      "time": "10:19 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 8,
+      "headline": "Pakistan and China Expand Maritime Cooperation",
+      "summary": "Pakistan and China agreed to deepen cooperation across maritime security, port development, offshore oil and gas, and marine technology during the sixth Pakistan‑China Dialogue on Maritime Cooperation in Islamabad. The Chinese team was led by Hou Yanqi and the Pakistani side by Ambassador Dr Mohammad Faisal. Both sides said the talks were positive and reached consensus on multiple issues, reaffirming maritime cooperation as a pillar of their all‑weather strategic partnership. The agreement comes as the Indian Ocean grows more contested, with both nations seeking greater influence over trade routes and regional stability.",
+      "points": [
+        "Sixth dialogue held in Islamabad",
+        "Cooperation areas: security, ports, oil & gas, technology",
+        "Both sides call maritime ties a partnership pillar"
+      ],
+      "why": "",
+      "image": "https://i.tribune.com.pk/media/images/pakistan-time-maritime-security1797551852-0/pakistan-time-maritime-security1797551852-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052063/pakistan-china-agree-to-deepen-maritime-cooperation"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646119/pakistan-china-to-expand-maritime-ties"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454227/sixth-round-of-pak-china-dialogue-on-maritime-cooperation-held"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 3,
+      "writer": "Baqir Sajjad Syed",
+      "published": "2026-12-18T02:30:58+00:00",
+      "time": "7:30 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "Pakistan Extends Ban on Indian Aircraft Until Jan 2027",
+      "summary": "Pakistan has extended its ban on Indian‑registered aircraft until 11:59 pm UTC on 24 January 2027, covering both the Karachi and Lahore flight information regions. The new NOTAM (A0712/26) applies to all Indian civil and military flights, forcing Indian airlines to use longer routes that increase fuel use and flight times. The restriction, first imposed on 23 April 2025 after a disputed attack in Indian‑occupied Kashmir, has been renewed monthly, adding to financial losses for Indian carriers and heightening regional tensions.",
+      "points": [
+        "Ban lasts until 24 Jan 2027",
+        "Applies to Karachi and Lahore FIRs",
+        "First imposed 23 Apr 2025"
+      ],
+      "why": "Why it matters: the prolonged airspace closure raises airline costs and deepens India‑Pakistan diplomatic strain.",
+      "image": "https://i.tribune.com.pk/media/images/2349196-indigoair-1658043802-126-640x4801658047547-0/2349196-indigoair-1658043802-126-640x4801658047547-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646050/pakistan-extends-airspace-ban-on-indian-aircraft-until-jan-24"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695447-pakistan-extends-airspace-ban-on-indian-aircraft-by-another-month"
+        }
+      ],
+      "sources": [
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-17T12:15:00+00:00",
+      "time": "5:15 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Current account posts $158m deficit in November",
+      "summary": "The current account fell into a $158 million deficit in November, reversing a $65 million surplus in October. Over the July‑Nov fiscal year, the deficit narrowed to $982 million from $1.046 billion a year earlier. Exports rose to $14.18 billion but imports jumped to $29.70 billion, widening the trade gap. Remittances grew 14% to $44 billion, helping limit the overall deficit. Foreign direct investment increased 19% to $1.13 billion, with $190 million arriving in November. Foreign‑exchange reserves rose by $231 million to $21.847 billion.",
+      "points": [
+        "$158 million deficit in November",
+        "Exports $14.18 bn, imports $29.70 bn",
+        "Remittances up 14% to $44 bn",
+        "FDI up 19% to $1.13 bn"
+      ],
+      "why": "Why it matters: the widening trade gap and current‑account deficit highlight economic vulnerability despite strong remittances and foreign investment.",
+      "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052091/current-account-turns-red-in-november-posting-158m-deficit"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-18T03:06:38+00:00",
+      "time": "8:06 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "FCC halts Punjab local elections scheduled for Feb 7",
+      "summary": "Pakistan’s Federal Constitutional Court on Thursday suspended the Election Commission’s notification for the first phase of local government elections in 21 Punjab districts set for February 7. The move follows a petition by citizen Zubair Nawaz Khan challenging the constitutional validity of the Punjab Local Government Act, 2025, and the election schedule. A division bench heard the case and issued notices to the Attorney General and Punjab’s Advocate General. The hearing was adjourned indefinitely, leaving the local elections on hold and raising questions about the law’s compliance with the constitution.",
+      "points": [
+        "FCC suspended Feb 7 election notification",
+        "Petition filed by Zubair Nawaz Khan",
+        "Challenge to Punjab Local Government Act 2025",
+        "Notices sent to Attorney General and Advocate General"
+      ],
+      "why": "Why it matters: the suspension delays local elections and puts the legality of Punjab’s local‑government law under scrutiny.",
+      "image": "https://i.tribune.com.pk/media/images/311777930909-2/311777930909-2.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646132/fcc-suspends-punjab-lg-elections"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695393-federal-constitutional-court-suspends-schedule-for-punjab-local-govt-elections"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051939/ppp-blames-punjab-govt-for-lg-polls-suspension"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "Hasnaat Malik",
+      "published": "2026-12-18T04:30:57+00:00",
+      "time": "9:30 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "IT and telecom exports jump 18% to $2.13bn",
+      "summary": "Pakistan’s exports of telecommunications, computer and information services rose 18.1% to $2.127 billion in the July‑November period of FY 2026‑27, up from $1.801 billion a year earlier. November alone saw $428 million in exports, a 20.2% increase over the same month last year, though it fell 5.5% from October. The growth helped lift total services exports to $4.667 billion, compared with $3.815 billion in the previous year. The sector’s expansion signals a strengthening tech‑service industry contributing more to the national economy.",
+      "points": [
+        "Exports $2.127 bn July‑Nov FY27, up 18.1% YoY",
+        "November exports $428 m, +20.2% YoY",
+        "Total services exports $4.667 bn, up from $3.815 bn",
+        "Month‑on‑month decline 5.5% in November vs October"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2026/12/1810191954605dc.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454233/pakistan-it-telecom-services-exports-rise-over-18-to-213bn-in-5mfy27"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "Tahir Amin",
+      "published": "2026-12-18T05:20:25+00:00",
+      "time": "10:20 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "Cabinet Approves Financial Aid for Terrorism Victims",
+      "summary": "The federal cabinet approved a new financial assistance policy for victims of terrorism on Friday. Legal heirs of those killed will receive Rs5 million, seriously injured victims with permanent disabilities Rs3 million, and seriously injured victims without permanent disabilities Rs1 million. All payments must be made within six days. The policy, called the 2026 Financial Assistance Policy Framework, was issued under Prime Minister Shehbaz Sharif’s directives to provide quick, transparent relief to victims and families. It follows a court case in Islamabad where the Ministry of Interior reported the policy’s approval on Dec 12 and its notification on Dec 14, and it requires verified victim details from the Islamabad chief commissioner.",
+      "points": [
+        "Rs5 million for heirs of martyrs",
+        "Rs3 million for permanently disabled victims",
+        "Rs1 million for other seriously injured victims",
+        "Payments must be completed within six days"
+      ],
+      "why": "Why it matters: It ensures swift, uniform financial support for families affected by terrorism, reducing hardship and legal delays.",
+      "image": "https://i.dawn.com/large/2026/12/08152436c250fd7.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052104/cabinet-approves-new-financial-assistance-policy-for-victims-of-terrorism"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-18T06:19:55+00:00",
+      "time": "11:19 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "Sindh Extends Rangers Deployment in Karachi for One Year",
+      "summary": "The Sindh cabinet approved a one‑year extension of Pakistan Rangers deployment in Karachi on Thursday, covering July 20, 2026 to July 19, 2027 under the Anti‑Terrorism Act. The move aims to help provincial police maintain law and order. The cabinet also approved reforms to seminary registration, exempting 8,933 already‑registered madaris from duplicate provincial registration, and authorized a special court for persons with disabilities in each district. Chief Minister Syed Murad Ali Shah emphasized continued coordination among law‑enforcement agencies to protect citizens and keep peace in the city.",
+      "points": [
+        "Rangers stay in Karachi until July 19, 2027",
+        "Seminary reforms affect 8,933 madaris",
+        "Special courts for disabled persons in every district",
+        "Extension approved under Anti‑Terrorism Act"
+      ],
+      "why": "Why it matters: Extending Rangers’ presence aims to improve security in Karachi while new legal reforms address religious institution oversight and disability rights.",
+      "image": "https://i.dawn.com/large/2025/04/10234034fad74c4.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052005/sindh-cabinet-extends-rangers-deployment-for-another-year"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Tahir Siddiqui",
+      "published": "2026-12-18T03:45:35+00:00",
+      "time": "8:45 AM",
+      "n": 8
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "UNGA Passes Pakistan‑Led Self‑Determination Resolution",
+      "summary": "The United Nations General Assembly adopted by consensus a resolution sponsored by Pakistan reaffirming the inalienable right of peoples to self‑determination, including those under colonial or foreign occupation. Titled “Universal Realisation of the Right of Peoples to Self‑Determination,” the resolution was adopted during the 81st UNGA session in New York. It received co‑sponsorship from 62 countries across all regions and highlighted ongoing occupations such as Indian‑occupied Kashmir and Palestine. Pakistan has led the annual resolution since 1981, emphasizing international solidarity and the relevance of the principle to current conflicts.",
+      "points": [
+        "Adopted by consensus at 81st UNGA",
+        "Co‑sponsored by 62 countries",
+        "Highlights Kashmir and Palestine occupations",
+        "Pakistan has led resolution since 1981"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2021/12/61bcc439eeff9.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051877/unga-adopts-pakistan-led-resolution-on-peoples-right-to-self-determination-including-those-under-foreign-occupation"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-17T11:59:25+00:00",
+      "time": "4:59 PM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Zelensky Calls for Peace, Blames Trump for Favoring Russia",
+      "summary": "Ukraine President Volodymyr Zelensky said he wants peace in 2027 while meeting EU leaders in Brussels. He accused US President Donald Trump of siding with Russia after Trump claimed Russia wanted to end the war, which Zelensky called nonsense. The EU summit supported Kyiv, moving ahead with Ukraine’s EU membership talks after Hungary and Slovakia dropped objections, and promised to cut Russian tourist visas. Zelensky also met NATO chief Mark Rutte, urging more missiles for air defence. The meeting came after Trump’s controversial remarks at the G20 in Miami, where he suggested Zelensky did not want a deal.",
+      "points": [
+        "Zelensky wants peace in 2027",
+        "EU to open remaining Ukraine membership talks",
+        "Trump said Russia wants to end war",
+        "Zelensky asked NATO for more air‑defence missiles"
+      ],
+      "why": "Why it matters: It shows growing tension between the US and EU over support for Ukraine and could affect Ukraine’s path to EU membership and its defence needs.",
+      "image": "https://i.dawn.com/large/2025/02/2822555729cc365.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052061/zelensky-accuses-trump-of-taking-russias-side"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-18T03:44:03+00:00",
+      "time": "8:44 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Amnesty Says US Troop Hotel Stays Likely Breached International Law",
+      "summary": "Amnesty International reported that the US military moved troops into hotels, rentals and offices in the Gulf during the Iran‑US conflict, putting civilians at risk and likely violating international humanitarian law and the US Law of War Manual. The group said the practice was part of a new US doctrine, not an emergency measure, and that commanders had safer options. Documents showed US Navy Fifth Fleet personnel were placed in densely populated areas, with guidance for multiple hotel stays if attacks occurred. While some relocations to remote deserts were lawful, Amnesty noted Iran’s attacks on Gulf infrastructure and warned that Iran was aware of US troop locations.",
+      "points": [
+        "Amnesty says US hotel stays likely broke humanitarian law",
+        "Moves were part of new US military doctrine",
+        "US Navy Fifth Fleet placed troops in civilian areas",
+        "Iran attacked Gulf sites after US‑Israel strikes"
+      ],
+      "why": "Why it matters: It raises legal and safety concerns about US military tactics, potentially affecting international norms and civilian protection in conflict zones.",
+      "image": "https://i.tribune.com.pk/media/images/23232321797520694-0/23232321797520694-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646062/us-likely-violated-international-law-by-housing-troops-in-gulf-hotels-amnesty-says"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-17T10:11:37+00:00",
+      "time": "3:11 PM",
+      "n": 11
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Delayed Devolution Hampers Pakistan’s Governance",
+      "summary": "The editorial argues that Pakistan’s federal government has delayed devolution of powers for 16 years, despite the 18th Amendment’s 2010 mandate. Prime Minister Shehbaz Sharif formed a committee, led by Deputy Prime Minister Ishaq Dar, to decide the fate of federal ministries handling devolved subjects. The delay has cost over Rs5 trillion, and completing devolution could cut federal spending. The piece urges the committee to set a timetable, publish a list of ministries to wind up, and avoid becoming a delaying tactic. It links the devolution delay to broader debates on creating new provinces and improving local governance, noting that true devolution would make provinces accountable for services.",
+      "points": [
+        "Committee formed to handle devolution after 16‑year delay",
+        "Over Rs5 trillion spent on devolved subjects since 2010",
+        "Calls for timetable and list of ministries to dissolve",
+        "Devolution seen as key to better provincial governance"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052037/delayed-devolution"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-18T00:44:56+00:00",
+      "time": "5:44 AM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Crypto oversight",
+      "summary": "The editorial argues that Pakistan must tighten crypto oversight to obtain reliable data on holdings and curb unlicensed trading. It notes the FBR will amend the 2002 Income Tax Rules to bring crypto assets, e‑money products and central bank digital currencies under the Common Reporting Standard, requiring institutions to report owners' tax IDs and residence for up to five past periods, with small e‑money accounts exempt. The piece highlights Pakistan’s high crypto adoption, the lack of verified user numbers, and the need for licensed platforms under the Virtual Assets Act 2026. It warns that without enforcement, global exchanges will continue to operate with little supervision, harming anti‑money‑laundering compliance.",
+      "points": [
+        "FBR to amend 2002 Income Tax Rules for crypto reporting",
+        "Small e‑money accounts under $10,000 for 90 days exempt",
+        "Virtual Assets Act 2026 created permanent regulator",
+        "~70 global exchanges have applied for Pakistani licences"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051758/crypto-oversight"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-17T14:46:18+00:00",
+      "time": "7:46 PM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Water treaties under siege",
+      "summary": "The writer argues that the simultaneous lapse of the Ganges Water Sharing Treaty and the abeyance of the Indus Waters Treaty show a deliberate strategy by India to weaponise water for political aims, leaving Pakistan and Bangladesh vulnerable. He explains that the Ganges treaty expired on Dec 12 without renewal talks, while India paused the Indus treaty in April 2025, both upstream agreements that fix water shares based on historic flows now altered by climate change. The piece cites missed water deliveries to Bangladesh and shrinking snow and ice in the Hindu Kush‑Himalaya, warning that without multilateral renegotiation the downstream nations face severe water and sediment loss.",
+      "points": [
+        "Ganges treaty expired Dec 12, no renewal talks",
+        "Indus treaty in abeyance since Apr 2025",
+        "Bangladesh missed 35,000 cusecs in 39 of 60 lean‑season periods",
+        "Hindu Kush‑Himalaya snow loss 25% 2001‑2021"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2025/01/67887cfdadf3a.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2051766/water-treaties-under-siege"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ali Tauqeer Sheikh",
+      "published": "2026-12-17T04:08:39+00:00",
+      "time": "9:08 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Children & society’s moral health",
+      "summary": "The writer argues that Pakistan’s moral climate directly harms children’s mental health. He says children absorb societal values by observing wealth gaps, unjust law enforcement, and political abuse, shaping a belief that society is unfair. This exposure to inequality and impunity erodes their sense of belonging, agency, and hope, turning moral decay into a mental‑health crisis. The piece calls for a fairer, more just environment to protect children’s psychological well‑being.",
+      "points": [
+        "Children see stark wealth‑poverty gaps",
+        "Witness arbitrary legal actions and elite impunity",
+        "Moral decay linked to mental‑health issues"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/11/022348023763a4e.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052033/children-amp-societys-moral-health"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Murad Moosa Khan",
+      "published": "2026-12-18T00:44:56+00:00",
+      "time": "5:44 AM",
+      "n": 15
+    }
+  ]
+}
