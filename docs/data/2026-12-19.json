@@ -1,0 +1,531 @@
+{
+  "date": "2026-12-19",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 226,
+    "unique": 187,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6177",
+    "book": 78,
+    "in_book": 201,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated Ibn `Umar: The Prophet (ﷺ) said, \"For every betrayer (perfidious person), a flag will be raised on the Day of Resurrection, and it will be announced (publicly) 'This is the betrayal (perfidy) of so-and-so, the son of so-and-so.\"",
+    "url": "https://sunnah.com/bukhari:6177",
+    "reference": "Sahih al-Bukhari 6177",
+    "in_book_ref": "Book 78, Hadith 201"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 10,
+      "headline": "Pakistan Sets Five New IMF Benchmarks",
+      "summary": "Pakistan has agreed to five new or revised structural benchmarks with the IMF, including extra tax measures if revenue falls short by the end of the month. The plan adds a requirement for full cost recovery on electricity tariffs in January and gas tariffs in February, while targeted subsidies will continue through the Benazir Income Support Programme. The Oil and Gas Regulatory Authority asked the government to keep gas prices unchanged despite saving about Rs82 billion, suggesting the savings be used for past arrears. Health and education spending will rise to 2.8% of GDP, up from 2.5%, and provinces pledged not to undermine federal fiscal commitments. The finance minister said additional tax steps will target exemptions, GST and excise rates if revenues miss targets, and no new tax amnesties will be introduced without offsetting measures.",
+      "points": [
+        "Revenue shortfall around Rs230 bn so far",
+        "Gas price savings about Rs82 bn",
+        "Health and education spending to 2.8% of GDP",
+        "IMF disbursement of $1.2 bn pending"
+      ],
+      "why": "Why it matters: The benchmarks determine whether Pakistan receives the next IMF tranche, affecting the country’s fiscal stability and public services.",
+      "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052305/pakistan-agrees-to-five-new-imf-benchmarks"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khaleeq Kiani",
+      "published": "2026-12-19T03:52:06+00:00",
+      "time": "8:52 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 9,
+      "headline": "Petrol and Diesel Prices Hold Steady",
+      "summary": "The government has kept the ex‑depot price of petrol at Rs301 per litre and high‑speed diesel at Rs314 per litre for three days, starting December 19 and ending December 21. No changes were made to government levies or the fixed profit margins for either fuel. The decision maintains current fuel costs for consumers and businesses for the short period.",
+      "points": [
+        "Petrol price Rs301 per litre",
+        "Diesel price Rs314 per litre",
+        "Prices unchanged until Dec 21"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2024/05/1521575215b9028.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052164/govt-keeps-petrol-diesel-prices-unchanged"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454333/petrol-hsd-prices-kept-unchanged"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Wasim Iqbal",
+      "published": "2026-12-18T22:55:42+00:00",
+      "time": "3:55 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 8,
+      "headline": "Senate Demands Report on JUI‑F Chief’s Detention",
+      "summary": "Senators protested in the Senate on Friday over claims that JUI‑F chief Maulana Fazlur Rehman has been under house arrest in Multan since Nov 30. Party senators asked the government to submit a report on his alleged detention, citing police barricades and the need for permission from the deputy commissioner to visit him. The Parliamentary Affairs Minister said Rehman was at his son’s home voluntarily and free to attend National Assembly sessions. Senators also raised concerns about the eviction of Rehman’s family and the relocation of JUI‑F leader Rashid Soomro, demanding answers from the government.",
+      "points": [
+        "Alleged house arrest since Nov 30",
+        "Senators request government report",
+        "Deputy commissioner required for visits"
+      ],
+      "why": "Why it matters: The dispute highlights tensions between the ruling party and opposition over political freedoms and government transparency.",
+      "image": "https://i.dawn.com/large/2026/12/18211425db7f6c7.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052160/senate-erupts-over-fazls-alleged-detention-as-jui-f-seeks-report-from-govt"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646285/jui-f-demands-govt-report-on-fazl-detention"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Iftikhar A. Khan",
+      "published": "2026-12-18T17:41:20+00:00",
+      "time": "10:41 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 8,
+      "headline": "KP Assembly to Return, PTI Government Stays Out",
+      "summary": "Parliamentary Affairs Minister Tariq Fazal Chaudhry said the Khyber Pakhtunkhwa Assembly will be restored at the end of the governor's rule, but the PTI provincial government will not return. Governor's rule began on Oct 11 after the federal government cited the province's failure to fight terrorism. A joint parliamentary resolution on Dec 8 extended the rule to Feb 11, 2027, with a possible two‑month further extension to the constitutional limit of April 11, 2027. The assembly will regain limited powers, while the emergency continues until terrorism is fully eliminated. Chaudhry noted a 40% drop in terrorist incidents since the rule began.",
+      "points": [
+        "Governor's rule started Oct 11 2026",
+        "Extension passed Dec 8 to Feb 11 2027",
+        "Assembly to return with limited powers",
+        "PTI government will not be restored"
+      ],
+      "why": "Why it matters: It shows the federal government keeping control of KP’s administration while claiming security gains.",
+      "image": "https://i.dawn.com/large/2026/12/18155307c4f5385.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052133/kp-assembly-to-be-restored-after-governors-rule-but-not-pti-government-minister"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695594-kp-assembly-to-be-restored-after-six-months-afridi-govt-not-to-return-minister"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-18T13:21:00+00:00",
+      "time": "6:21 PM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "US Approves $6 B Arms Sale to Israel",
+      "summary": "The White House approved a $6 billion weapons sale to Israel on Saturday, bypassing congressional approval. Democratic Senator Jeanne Shaheen condemned the deal, saying it is premature while Israel continues heavy strikes in Gaza that have killed at least 1,735 Palestinians since the 2025 ceasefire. Shaheen urged Israel to respect the ceasefire, halt West Bank settlement expansion, and avoid escalation with Iran. A State Department spokesman confirmed the sale, noting it helps replenish Israeli stockpiles used against Hamas, Hezbollah and other threats. The approval comes just before the US holiday recess and a planned visit by Israeli Prime Minister Gadi Eisenkot to President Trump.",
+      "points": [
+        "Sale value $6 billion",
+        "Senator Shaheen opposes the deal",
+        "Gaza death toll at least 1,735",
+        "Approval made without congressional vote"
+      ],
+      "why": "Why it matters: It highlights tension between US executive arms sales and congressional oversight amid ongoing Middle‑East conflict.",
+      "image": "https://i.dawn.com/large/2026/12/191030347ab6f90.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-19T05:39:43+00:00",
+      "time": "10:39 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Climate & Weather",
+      "importance": 7,
+      "headline": "Lahore Ranks Among World’s Most Polluted Cities",
+      "summary": "Lahore was recorded as the second most polluted major city worldwide on Dec 19, with an AQI of 368, according to Swiss monitor IQAir. The city’s air quality spiked to 417 in the early morning, placing it in the hazardous range. Diesel generators used during power outages in commercial areas contributed heavily to the smog. AQI readings from various Lahore stations ranged from 352 to over 1,000. A study by environmentalist Hammad Tariq estimated that 50 generators could emit over 900 kg of particulate matter and 13 tonnes of nitrogen oxides in a 90‑day winter period, costing roughly Rs57.4 million in diesel.",
+      "points": [
+        "AQI 368 on Dec 19, second globally",
+        "Peak AQI 417 early morning",
+        "Generators major pollution source",
+        "Estimated diesel cost Rs57.4 million"
+      ],
+      "why": "Why it matters: It underscores severe health risks and the need for stricter control of backup power emissions in Pakistan.",
+      "image": "https://i.dawn.com/large/2025/10/29090144b5cefe1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052327/lahore-once-again-ranks-as-worlds-most-polluted-major-city-as-aqi-crosses-400"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Imran Gabol",
+      "published": "2026-12-19T05:23:40+00:00",
+      "time": "10:23 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Flour Prices Remain High Despite Wheat Imports",
+      "summary": "Pakistan imported 387,299 tonnes of wheat worth $136 million in October‑November, but flour prices have not fallen. Fine flour stays at Rs200 per kg and No 2.5 flour at Rs180 per kg. Branded 5 kg bags sell for about Rs1,050, but buyers say quality is low. Stakeholders blame the late government decision to import wheat through the Trading Corporation, which limited supply. The Sindh government will give 150,000 bags of wheat to small chakki owners, yet delays in releasing the grain raise concerns about quality and price control.",
+      "points": [
+        "387,299 tonnes of wheat imported in Oct‑Nov",
+        "Flour prices stay Rs180‑200 per kg",
+        "Government used Trading Corp. for imports",
+        "Sindh to supply 150,000 wheat bags to chakki owners"
+      ],
+      "why": "Why it matters: High flour prices affect food costs for consumers despite large wheat imports.",
+      "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052311/flour-prices-stay-elevated-despite-wheat-imports"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Aamir Shafaat Khan",
+      "published": "2026-12-19T02:36:44+00:00",
+      "time": "7:36 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Freelance Earnings Near $1 Billion in Five Months",
+      "summary": "Pakistan’s freelancers earned $966 million in the first five months of fiscal year 2027, a 49% rise from $645 million the previous year, according to the State Bank. Non‑IT freelance services grew fastest, up 93% to $372.4 million, while IT services increased 31% to $593.5 million. The Pakistan Freelancers Association says the sector’s foreign‑exchange earnings are strong but needs better coordination and digital‑skill training for students to unlock further growth. Expanding use of global platforms could boost the country’s digital workforce and foreign‑exchange inflows.",
+      "points": [
+        "Freelance earnings $966 million in 5MFY27",
+        "Non‑IT services up 93% to $372 million",
+        "IT services up 31% to $594 million"
+      ],
+      "why": "Why it matters: Growing freelance income brings valuable foreign exchange and job opportunities for Pakistan.",
+      "image": "https://i.dawn.com/large/2025/12/05075401ec72ad7.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052316/pakistans-freelance-economy-brings-in-nearly-1bn-in-five-months"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-19T02:40:40+00:00",
+      "time": "7:40 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "SBP Launches Pakistan Economic Data Matrix",
+      "summary": "The State Bank of Pakistan introduced the Pakistan Economic Data Matrix, a searchable platform that aggregates over 550 datasets from 170 agencies across 14 sectors and 85 sub‑sectors. The tool lets users filter by keywords, sector, agency and JEL classification, and provides metadata, guidelines, and downloadable files. Designed for researchers, policymakers and journalists, the matrix supports AI‑ready data retrieval and aims to improve evidence‑based analysis under the SBP Vision 2028 plan. The launch is part of the bank’s effort to modernise official statistics and broaden data accessibility.",
+      "points": [
+        "Over 550 datasets from 170 agencies",
+        "Covers 14 sectors and 85 sub‑sectors",
+        "Features AI‑ready search and downloadable data"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2024/04/301728308dcd508.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052309/sbp-launches-economic-data-matrix"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-19T01:51:56+00:00",
+      "time": "6:51 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "COAS and CDF Review Security Readiness in Karachi",
+      "summary": "Chief of Army Staff and Chief of Defence Forces Field Marshal Syed Asim Munir visited Karachi Corps Headquarters and Hyderabad Garrison on Thursday and Friday. He was briefed on the current security environment and praised the high state of readiness, morale and professionalism of troops. The Field Marshal highlighted the need for continued combat readiness, close coordination with police and law‑enforcement agencies, and strict training and discipline. He expressed confidence that the armed forces can protect Pakistan’s sovereignty and territorial integrity.",
+      "points": [
+        "Visit took place Thursday‑Friday 2026",
+        "Field Marshal Syed Asim Munir briefed on security",
+        "Emphasised coordination with police and LEAs",
+        "Praised troop morale and readiness"
+      ],
+      "why": "Why it matters: It shows Pakistan’s top military leaders are actively monitoring threats and ensuring forces stay prepared to protect the nation.",
+      "image": "https://i.brecorder.com/large/2025/11/301728385db3e1e.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454334/headquarters-karachi-corps-cdf-briefed-about-prevailing-security-environment"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "Nuzhat Nazar",
+      "published": "2026-12-18T22:55:42+00:00",
+      "time": "3:55 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Pakistan Says West Bank Settlements Threaten Two‑State Solution",
+      "summary": "At a UN Security Council meeting on Thursday, Pakistan’s ambassador Syed Haider Shah warned that Israeli settlement expansion and the displacement of Palestinians in the occupied West Bank are making a two‑state solution a “geographical impossibility.” He cited the highest settler violence recorded since 2006, the recent E1 plan, and the largest displacement since 1967 as evidence of accelerating de‑facto annexation. Shah called for an immediate halt to all settlement activity as required by UN Resolution 2334 and urged sustained action to protect civilians, noting over 1,780 Palestinian deaths in Gaza since the October 2025 ceasefire.",
+      "points": [
+        "UN meeting Thursday 2026",
+        "Settler violence highest since 2006",
+        "1,780 Palestinians killed in Gaza since Oct 2025",
+        "Resolution 2334 demands settlement halt"
+      ],
+      "why": "Why it matters: Continued settlement growth could eliminate the possibility of a viable Palestinian state, undermining decades of peace efforts.",
+      "image": "https://i.dawn.com/large/2026/12/181208150afac87.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052110/at-unsc-pakistan-warns-israeli-settlements-in-west-bank-are-making-two-state-solution-a-geographical-impossibility"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Anwar Iqbal",
+      "published": "2026-12-18T09:42:25+00:00",
+      "time": "2:42 PM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Iran’s Economy Holds Despite Sanctions and Blockade",
+      "summary": "Iran’s economy has endured harsh sanctions, nearly ten months of war, and a U.S. naval blockade that has nearly stopped oil exports. Shops stay stocked, factories keep running, and public salaries are still paid, but runaway inflation erodes wages and savings, and foreign‑currency sources are shrinking. The government relies on delayed payments from oil sold months earlier, a cushion that will fade early next year. The U.S. Treasury predicts a 25% contraction by March, while the IMF forecasts a 7.6% drop in 2026 followed by modest growth in 2027. Despite pressures, Iran’s clerical leadership remains defiant.",
+      "points": [
+        "Oil export revenues cover ~1/3 of budget",
+        "Payments for past oil shipments run out early 2027",
+        "US Treasury sees 25% contraction by March 2027",
+        "IMF projects 7.6% contraction in 2026"
+      ],
+      "why": "",
+      "image": "https://i.tribune.com.pk/media/images/iran1787291261-0/iran1787291261-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646225/irans-economy-is-under-siege-but-resisting-collapse"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-18T07:58:46+00:00",
+      "time": "12:58 PM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Saudi towers hit as Vision 2030 faces security shock",
+      "summary": "Since November, Yemen's Houthi rebels have struck Riyadh's iconic Faisaliah Tower, Kingdom Centre and buildings of Aramco and the Public Investment Fund in the King Abdullah Financial District. The attacks undermine Saudi Arabia's Vision 2030 plan to diversify the economy away from oil by casting doubt on the kingdom's stability for investors. Real GDP is expected to fall 2.1% this year before a 10.9% rebound in 2027, according to the finance ministry. The security crisis also delayed airline services and raised questions about the regional‑headquarters programme that encourages multinationals to locate in the damaged towers.",
+      "points": [
+        "Houthi attacks began in November 2023",
+        "GDP to contract 2.1% in 2026",
+        "Vision 2030 aims to cut oil reliance",
+        "RHQ programme encourages multinationals in Riyadh"
+      ],
+      "why": "Why it matters: The strikes threaten foreign investment and the success of Saudi Arabia's economic diversification plan.",
+      "image": "https://i.tribune.com.pk/media/images/saudi-oil-refinery1795445254-0/saudi-oil-refinery1795445254-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646224/saudi-economy-reckons-with-impact-of-war-as-houthis-attack-landmark-towers"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-18T07:41:58+00:00",
+      "time": "12:41 PM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Pakistan needs a hard reset of governance reforms",
+      "summary": "The writer argues that Pakistan's repeated attempts at sweeping reforms, such as creating new provinces, repeat a pattern of short‑lived changes that fail because they do not address deeper power structures. He cites the 2001 devolution plan, which transferred authority to local elected officials but left the federal centre dominant, leading to financial dependence and bureaucratic friction. The central lesson, he says, is that reforms must be driven by citizens and built on broad consensus, not engineered for powerful interests. He proposes four principles, including citizen‑led design and parliamentary ownership, as the basis for any lasting governance overhaul.",
+      "points": [
+        "2001 devolution gave power to local elected officials",
+        "Reforms often serve powerful interests, not citizens",
+        "Citizen‑driven, consensus‑based changes are more durable"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/11/1216320966c1951.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052248/hard-reset"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Farooq Arby",
+      "published": "2026-12-19T01:53:23+00:00",
+      "time": "6:53 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Journalists jailed worldwide, many in Pakistan",
+      "summary": "The writer highlights that 341 journalists are imprisoned globally, with China holding the most at 45. In Pakistan, journalists face frequent threats, abductions and murders, and the legal system is used to intimidate them without securing convictions. A recent report documented 97 attacks on Pakistani media between October 2025 and August 2026, showing a pattern of impunity. The piece argues that silencing reporters deprives citizens of vital information about state abuses and corruption, undermining public accountability.",
+      "points": [
+        "341 journalists jailed worldwide",
+        "45 journalists imprisoned in China",
+        "97 attacks on Pakistani media reported"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052245/journalists-imprisoned"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-19T01:53:16+00:00",
+      "time": "6:53 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Lawmakers Missing After KP Emergency",
+      "summary": "The editorial argues that more than two months after the federal government imposed emergency and governor’s rule in Khyber Pakhtunkhwa, the whereabouts of the province’s chief minister and several elected lawmakers remain unknown. PTI has asked the National Assembly for proof of life for Speaker Babar Saleem Swati, MP Sohail Afridi and others, saying nine MPAs and six MNAs are in state custody. The writer says the authorities have failed to locate them despite claims of preventive custody, violating the lawmakers' constitutional right to due process and denying citizens information about their representatives.",
+      "points": [
+        "Emergency declared in KP over two months ago",
+        "PTI says nine MPAs and six MNAs are detained",
+        "Speaker Babar Saleem Swati and MP Sohail Afridi missing",
+        "Court asked police about whereabouts, they claim no trace"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052246/produce-them"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-19T01:53:16+00:00",
+      "time": "6:53 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Millions Face Hunger Crisis in Rural Pakistan",
+      "summary": "The editorial contends that 1.6 million rural Pakistanis are in an emergency food shortage, part of 14.7 million facing crisis‑level hunger across the country. Balochistan has the highest share, with 25 % of its rural residents in crisis, while Sindh, Khyber Pakhtunkhwa and Punjab also see millions in acute food insecurity. The writer criticises the federal and provincial governments for not acting on earlier warnings, noting that emergency‑level hunger doubled in the latest assessments. He calls for detailed district‑by‑district data on families lacking food, assistance provided, and how spending on social protection translates into lives saved.",
+      "points": [
+        "1.6 million rural people in emergency food shortage",
+        "Balochistan: 25 % of rural residents in crisis",
+        "KP: 4.8 million facing hunger crisis",
+        "Emergency hunger doubled from 2 % to 4 %"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052036/going-hungry"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-18T03:06:37+00:00",
+      "time": "8:06 AM",
+      "n": 17
+    }
+  ]
+}
