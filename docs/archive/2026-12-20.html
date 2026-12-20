@@ -1,0 +1,514 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Sunday, 20 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Sunday, 20 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>15</b> stories</span>
+      <span class="pill"><b>9</b> min read</span>
+      <span class="pill">from <b>215</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-20.html" selected>Today's edition</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Abu Huraira reported: The Messenger of Allah (ﷺ) said to me: they (the people) till constantly ask you, Abu Huraira, (about different things pertaining to religion) the they would say: Well, there is Allah, but after all who created Allah? He (Abu Huraira) narrated: Once we were in the mosque that some of the Bedouins came there and said: Well, there is Allah, but who created Allah? He (the narrator) said: I took hold of the pebbles in my fist and flung at them and remarked: Stand up, stand up (go away) my friend (the Holy Prophet) told the truth.</blockquote>
+    <div class="ref">Sahih Muslim 135c · Book 1, Hadith 256<a href="https://sunnah.com/muslim:135c" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button><button class="chip" data-cat="Security">Security</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Economy">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/11796935645-0/11796935645-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Pakistan Secures $6.3bn in Loans in First Five Months</h2>
+          <p class="sum">Pakistan received $6.3 billion in foreign loans and grants from July to November 2026, a 108% rise from the same period last year. The Economic Affairs Division said the aid equals Rs1,752 billion, Rs894 billion more than a year earlier. The funds came from $2.94 billion in international bonds, $1.2 billion in bilateral and multilateral loans, and $2.6 billion in Naya Pakistan Certificates. China provided $305.5 million in guaranteed loans, while multilateral institutions disbursed $1.12 billion in November, with the World Bank Group contributing $445.6 million, its largest share.</p>
+<ul class="pts"><li>$6.3bn received July‑Nov 2026</li><li>108% increase over last year</li><li>$2.94bn from bond issuances</li><li>World Bank gave $445.6m</li></ul>
+<p class="why">Why it matters: The surge in external financing gives Pakistan more resources to address fiscal gaps and fund development projects.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052316/pakistans-freelance-economy-brings-in-nearly-1bn-in-five-months" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646439/pakistan-receives-63b-in-loans-in-five-months" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:46 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20041053b7b550e.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Fuel Subsidy Ends, Rs80bn Relief Provided to Millions</h2>
+          <p class="sum">Pakistan’s fuel relief scheme ends today after a Dec 14 decision that oil markets have stabilised. Launched on Sept 13 by Prime Minister Shehbaz Sharif, the program cost about Rs80 billion, higher than the initial Rs50 billion estimate, and helped roughly 20 million families (about 100 million people). It distributed 140 million fuel tokens, giving Rs500 weekly to motorcycle, rickshaw and Qingqi owners and Rs100 per litre to vehicles up to 800 cc. Petrol prices fell from Rs411 to Rs301 per litre during the scheme. Officials say the withdrawal is not due to IMF pressure.</p>
+<ul class="pts"><li>Program ran Sep 13‑Dec 14</li><li>Rs80bn relief to 20 million families</li><li>140 million fuel tokens issued</li><li>Petrol fell from Rs411 to Rs301 per litre</li></ul>
+<p class="why">Why it matters: Ending the subsidy frees funds for future economic shocks while still having helped many low‑income commuters.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052509/fuel-subsidy-ends-today-funds-held-for-future-shocks" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2052524/imf-pressure-not-behind-end-of-fuel-relief-scheme-funds-held-for-future-shocks-official" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:08 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20041112d7cd4d2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Diplomacy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Plans Business Roundtable in Kazan to Boost Trade with Russia</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif announced plans to deepen trade with Russia and the Russian republic of Tatarstan. A Pakistani business delegation will visit Kazan from Dec 22‑24, with a roundtable on Dec 23 involving about 20 Pakistani firms and 28 Russian and Tatarstan companies. The meeting aims to expand exports in sectors such as dairy, meat, fisheries, leather, plastics, AI, IT, pharma, energy, textiles, packaging and education. The PM urged authorities to support the delegation and called Tatarstan’s President Rustam Minnikhanov a friend of Pakistan, expecting the visit to open new markets and investment opportunities.</p>
+<ul class="pts"><li>Delegation visits Kazan Dec 22‑24</li><li>~20 Pakistani and 28 Russian/Tatarstan firms</li><li>Focus on 12 key industry sectors</li><li>PM calls Minnikhanov a friend of Pakistan</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052503/pakistan-eyes-stronger-trade-ties-with-russia-tatarstan" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:58 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2023/06/04083210db45a79.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Islamic Development Bank approves $92.7m grid loan</h2>
+          <p class="sum">The Islamic Development Bank approved a $92.7 million loan for Pakistan&#39;s Grid Stability Enhancement Project, the first phase of the World Bank&#39;s 10‑year Boosting Energy Security through Transmission programme. The loan was approved by the IsDB board in Jeddah and adds to $375.9 million from the World Bank and a proposed $92.5 million from the AIIB, bringing total financing to about $694.8 million. Implemented by the National Grid Pakistan Company, the project will install reactive power equipment at key substations, improve transmission reliability, reduce outages, and enable more renewable energy. It aims to add 6,570 GWh of south‑to‑central transfer, 595 GWh of wind use and cut about 20.8 million tonnes of CO₂ over 25 years, benefiting electricity consumers across the country.</p>
+<ul class="pts"><li>$92.7 m IsDB loan approved</li><li>Total project financing about $694.8 m</li><li>Adds 6,570 GWh/year transfer capacity</li><li>Reduces CO₂ by ~20.8 million tonnes over 25 years</li></ul>
+<p class="why">Why it matters: stronger grid reliability and more renewable energy will lower outages and help Pakistan meet growing power demand while cutting emissions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052510/islamic-development-bank-approves-927m-grid-loan" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:35 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20073104f94bb03.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistani courts limit swift action against loan defaulters</h2>
+          <p class="sum">Pakistan&#39;s banks face a surge in bad loans as a Lahore High Court division bench in Multan ruled that the Federal Investigation Agency cannot prosecute borrowers for wilful default until a banking court first decides the civil case. The decision blocks the last fast criminal remedy under the Financial Institutions (Recovery of Finances) Ordinance 2001, leaving banks to rely on lengthy civil proceedings to recover collateral. Pakistan Banks Association chief Muneer Kamal said the association is discussing the ruling with banks and the government, arguing that theft of pledged assets is a criminal matter that should not require a prior civil finding. The ruling follows a July 9 Federal Constitutional Court judgment that also delayed criminal action until civil liability is established.</p>
+<ul class="pts"><li>LHC Multan bench blocks FIA prosecutions</li><li>Banks lose fast criminal remedy under FIO 2001</li><li>PBA chief Muneer Kamal raises concerns</li></ul>
+<p class="why">Why it matters: without swift legal tools, banks may struggle to recover bad loans, worsening financial stability.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052507/situationer-banks-lose-swift-remedy-against-defaulters" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:32 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20073104f94bb03.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>LHC decision curtails FIA action in wilful default cases</h2>
+          <p class="sum">A Lahore High Court division bench in Multan has ruled that the Federal Investigation Agency cannot bring criminal charges for wilful default until a banking court first determines the civil liability of the borrower. This decision removes the last quick criminal avenue for Pakistan&#39;s banks, which already lack effective foreclosure laws and face long civil court battles to recover bad loans. Pakistan Banks Association chief Muneer Kamal said the banks are discussing the ruling with the government, emphasizing that theft of pledged collateral is a criminal offense that should not require a prior civil finding. The ruling aligns with a July 9 Federal Constitutional Court decision that also delayed criminal proceedings.</p>
+<ul class="pts"><li>LHC ruling stops FIA from prosecuting before civil ruling</li><li>Banks already face long foreclosure delays</li><li>PBA plans to lobby government over the decision</li></ul>
+<p class="why">Why it matters: the loss of rapid criminal recourse may increase loan losses and weaken the banking sector&#39;s ability to enforce collateral claims.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052519/banks-face-recovery-hurdles-as-lhc-curtails-direct-fia-action-in-wilful-default-cases" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:08 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/04/02144922dd7e4cf.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan aviation reform roadmap proposed</h2>
+          <p class="sum">The Competition Commission of Pakistan released a draft study calling for a National Civil Aviation Roadmap to 2035. It says coordinated reforms, better financing, modern infrastructure and phased liberalisation can make the sector resilient, competitive and globally linked. Key steps include tax and foreign‑exchange reforms, fleet financing, upgrades to secondary airports, expanded capacity, cargo logistics, maintenance services and greener aviation. The study highlights privatising Pakistan International Airlines as a chance to attract investment and boost competition. It also urges coordination among aviation, tax and finance authorities, lower the 18% fuel tax, provide credit guarantees, hedging tools and public‑private partnerships. CCP Chairman Farid Ahmad Tarar led consultations with government, regulators, airlines and financial groups.</p>
+<ul class="pts"><li>Roadmap targets aviation improvements by 2035</li><li>PIA privatisation seen as investment opportunity</li><li>Domestic borrowing costs 13‑14% vs 2‑3% abroad</li><li>18% sales tax on aviation fuel to be rationalised</li></ul>
+<p class="why">Why it matters: reforms could modernise Pakistan’s airlines, lower costs and improve global connectivity.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052498/competition-commission-of-pakistan-proposes-aviation-reform-roadmap" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:12 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/Sarfraz-Bugti1735767178-0/Sarfraz-Bugti1735767178-0.jpeg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Security
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Balochistan chief links security drop to 2018 check‑post removal</h2>
+          <p class="sum">Balochistan Chief Minister Mir Sarfraz Bugti told the provincial assembly that the removal of security‑force check posts in 2018 partly caused the recent rise in lawlessness. He called for a review of past policies and stronger security around schools and public buildings. Bugti also said the government will not tolerate threats to state authority. In the same session, lawmakers unanimously passed a resolution to create a climate fund for the province and seek UN Climate Justice Fund aid, citing droughts, floods and water shortages that hurt farmers and herders. The resolution urges a climate policy with forest conservation, large‑scale tree planting, water management and a declaration of Balochistan as climate‑vulnerable.</p>
+<ul class="pts"><li>Check‑post removal in 2018 linked to security decline</li><li>Resolution passed for provincial climate fund</li><li>Droughts and floods threaten agriculture</li></ul>
+<p class="why">Why it matters: addressing security gaps and climate risks is crucial for stability and livelihoods in Balochistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646487/bugti-links-security-slide-to-check-post-removal" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 3:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s9" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/191030347ab6f90.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>World</div>
+          <h2>US approves $6 billion arms sale to Israel</h2>
+          <p class="sum">The White House approved a $6 billion weapons sale to Israel, bypassing the usual congressional review, according to Senator Jeanne Shaheen, who criticized the move. Shaheen warned the timing is premature as Israel continues heavy strikes in Gaza, which have killed at least 1,735 Palestinians since the October 2025 ceasefire, while seven Israeli soldiers have died. The State Department confirmed the sale without detailing the weapons or recipients, noting the Trump administration had notified Congress of 13 arms deals totaling $7.75 billion to four countries. Shaheen said the deal disregards Congress’s role and urged Israel to respect the ceasefire and halt settlement expansion.</p>
+<ul class="pts"><li>Sale value: $6 billion to Israel</li><li>Gaza conflict has killed 1,735 Palestinians since Oct 2025</li><li>Congressary review bypassed by White House</li></ul>
+<p class="why">Why it matters: the large arms deal could intensify the Gaza conflict and raises concerns about executive bypass of legislative oversight.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052328/us-approves-6bn-in-arms-sales-to-israel" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646387/us-approves-6b-arms-sale-to-israel-bypasses-congress" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 1:01 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/04/22102046cf4c11f.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>World</div>
+          <h2>Houthis say Saudi strikes kill seven in Sanaa</h2>
+          <p class="sum">Houthi media reported that Saudi aircraft struck a main road and a gas station north of Sanaa on Saturday, killing seven people, including two women, and wounding 20. The Houthis blamed Saudi Arabia and said the toll was preliminary. In response, the Houthi military spokesman said they hit three power stations in Saudi Arabia&#39;s Jazan region, causing significant damage and a power outage. The attacks are part of an escalating exchange of strikes that resumed after a four‑year truce collapsed in July, as the civil war that began in 2015 continues to fuel humanitarian suffering.</p>
+<ul class="pts"><li>Seven killed, two women, 20 wounded in Sanaa</li><li>Three Saudi power stations damaged in Jazan</li><li>Truce collapsed in July, fighting escalated</li></ul>
+<p class="why">Why it matters: The violence shows the war’s worsening and threatens civilian lives and regional stability.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052470/houthis-say-saudi-strikes-kill-seven-in-sanaa" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20082740a70efbd.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Iran urges BRICS to act against US sanctions</h2>
+          <p class="sum">Iran’s deputy foreign minister Kazem Gharibabadi told a meeting of BRICS national coordinators in Jaipur that the bloc should move beyond statements and use its political, economic, financial and legal tools to counter US unilateral sanctions. He outlined five proposals, including a dedicated BRICS mechanism on sanctions, expanded banking cooperation using national currencies, increased intra‑bloc trade and stronger coordination in international organisations. The call follows new US sanctions on Iranian petroleum and petrochemical trade that target companies and individuals in India, Pakistan and Turkey, aiming to cut Iran’s revenue. Iran has protested the measures as illegal and seeks their removal.</p>
+<ul class="pts"><li>Gharibabadi proposed five BRICS anti‑sanctions measures</li><li>US added new sanctions on Iranian oil trade</li><li>Sanctioned entities include Indian, Pakistani, Turkish firms</li></ul>
+<p class="why">Why it matters: Effective BRICS action could lessen US pressure on Iran and reshape global sanction dynamics.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052487/iran-urges-brics-to-act-against-us-sanctions" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:28 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s12" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/07/6689c97573b94.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>Opinion</div>
+          <h2>Economic agenda ’27</h2>
+          <div class="writer ui"><span class="av">A</span>Aizaz Ahmad Chaudhry</div>
+          <p class="sum">The writer argues that fractured global governance and retreating multilateralism are destabilising the world economy. He notes that energy price volatility, US unilateral tariffs, rising borrowing costs, and challenges to the US dollar are driving inflation, debt burdens and trade realignments. He points to BRICS initiatives like local‑currency lending and alternative payment systems as responses, while highlighting the lack of a new international economic order. The writer concludes that countries, including Pakistan, must either boost defence capabilities or join like‑minded coalitions, leading to new regional blocs and economic realignments in 2027.</p>
+<ul class="pts"><li>Energy volatility and US tariffs fuel inflation</li><li>Rising borrowing costs create a bond glut</li><li>BRICS seeks alternatives to the US dollar</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052466/economic-agenda-27" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s13" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/09/68d0ad88b3c24.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>Opinion</div>
+          <h2>Winning creditors, losing trust</h2>
+          <div class="writer ui"><span class="av">E</span>Ehsan Malik</div>
+          <p class="sum">The writer argues that Pakistan’s government can more easily reassure international lenders than its own people. The IMF praised the country’s handling of Middle‑East shocks and approved $1.2 billion in disbursements, and sovereign credit ratings have improved. Yet households and businesses feel the pain of higher taxes, electricity tariffs and reduced purchasing power. Growth per capita remains low, jobs are scarce and poverty persists, especially for young workers. The author says the government’s stabilisation measures address symptoms, not the deeper causes of the economy’s weakness, creating a gap between external confidence and domestic hardship.</p>
+<ul class="pts"><li>IMF approved $1.2 billion disbursement</li><li>Credit ratings improved but household confidence low</li><li>Taxes and tariffs rose, hurting purchasing power</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052250/winning-creditors-losing-trust" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:41 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Washington’s choice</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The writer argues that regional and European leaders want diplomatic solutions to the Iran war and safe passage through the Strait of Hormuz and Bab al‑Mandab, but the United States’ actions could undermine that goal. After a Berlin meeting, eight states endorsed maritime security initiatives and condemned Houthi attacks. The writer questions whether warships can protect shipping if the US and Israel launch a new assault on Iran, and suggests the US should lift its naval blockade of Iranian ports. Pakistan’s offer to host talks could help, but credible assurances are needed that Washington and Tehran will not resume hostilities, as renewed war would devastate the region.</p>
+<ul class="pts"><li>Berlin meeting of eight states endorsed maritime security</li><li>Writer urges US to lift blockade of Iranian ports</li><li>Pakistan offers to host peace talks</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052464/washingtons-choice" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/11/1216320966c1951.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Hard reset</h2>
+          <div class="writer ui"><span class="av">F</span>Farooq Arby</div>
+          <p class="sum">The writer argues that Pakistan’s repeated attempts at administrative reform have failed because they do not change the underlying power structures. Past efforts, such as the 2001 local‑government plan under Musharraf, shifted authority to elected officials but kept the federal centre dominant, leading to financial dependence and bureaucratic friction. The author says true reform must be citizen‑driven, built on broad consensus, and emerge from parliament with professional input. Whether Pakistan creates new provinces or strengthens local bodies, the blueprint must avoid serving powerful interests and instead reset the system’s incentives and governance framework.</p>
+<ul class="pts"><li>2001 local‑government reform collapsed due to federal dominance</li><li>Reforms must be citizen‑driven, not power‑centered</li><li>New provinces or stronger local bodies need parliamentary consensus</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052248/hard-reset" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Pakistan Secures $6.3bn in Loans in First Five Months</a><a href="#s2"><b>2</b>Fuel Subsidy Ends, Rs80bn Relief Provided to Millions</a><a href="#s3"><b>3</b>Pakistan Plans Business Roundtable in Kazan to Boost Trade with Russia</a><a href="#s4"><b>4</b>Islamic Development Bank approves $92.7m grid loan</a><a href="#s5"><b>5</b>Pakistani courts limit swift action against loan defaulters</a><a href="#s6"><b>6</b>LHC decision curtails FIA action in wilful default cases</a><a href="#s7"><b>7</b>Pakistan aviation reform roadmap proposed</a><a href="#s8"><b>8</b>Balochistan chief links security drop to 2018 check‑post removal</a>
+          <div class="grp ui">World</div><a href="#s9"><b>9</b>US approves $6 billion arms sale to Israel</a><a href="#s10"><b>10</b>Houthis say Saudi strikes kill seven in Sanaa</a><a href="#s11"><b>11</b>Iran urges BRICS to act against US sanctions</a>
+          <div class="grp ui">Opinion</div><a href="#s12"><b>12</b>Economic agenda ’27</a><a href="#s13"><b>13</b>Winning creditors, losing trust</a><a href="#s14"><b>14</b>Washington’s choice</a><a href="#s15"><b>15</b>Hard reset</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>215</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 11:21 AM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
