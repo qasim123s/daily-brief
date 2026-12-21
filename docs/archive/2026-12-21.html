@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Monday, 21 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Monday, 21 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>211</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-21.html" selected>Today's edition</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>It is narrated on the authority of Mu&#39;adh b. Jabal that the Messenger of Allah (ﷺ) said: Mu&#39;adh, do you know the right of Allah over His bondsmen? He (Mu&#39;adh) said: Allah and His Apostle know best. He (the Messenger of Allah) said: That Allah alone should be worshipped and nothing should be associated with Him. He (the Holy Prophet) said: What right have they (bondsmen) upon Him in case they do it? He (Mu&#39;adh) said: Allah and His Apostle know best. He (the Holy Prophet) said: That He would not punish them.</blockquote>
+    <div class="ref">Sahih Muslim 30c · Book 1, Hadith 52<a href="https://sunnah.com/muslim:30c" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Health">Health</button><button class="chip" data-cat="Education">Education</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/09/26190103c858b22.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Diplomacy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>PM Shehbaz Sharif visits Oman for business forum</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif left Pakistan on Monday for a two‑day official trip to Oman at the invitation of Sultan Haitham bin Tariq. He travelled with ministers Chaudhry Salik Hussain, Attaullah Tarar and adviser Tariq Fatemi. The visit coincides with the 55th anniversary of Pakistan‑Oman diplomatic ties and aims to deepen cooperation in trade, investment, agriculture, textiles and IT. Several memorandums of understanding are expected to be signed, and the prime minister will open the Pakistan‑Oman Business Forum, where a delegation of 170 Pakistani companies will seek new export markets and investment opportunities. The talks will also cover regional and international issues and aim to boost bilateral friendship.</p>
+<ul class="pts"><li>Visit lasts two days, starting Monday</li><li>170 Pakistani firms in business delegation</li><li>MoUs to cover trade, investment, agriculture, textiles, IT</li><li>Trip marks 55th anniversary of diplomatic relations</li></ul>
+<p class="why">Why it matters: Strengthening economic ties could increase Pakistan’s exports and attract Omani investment, supporting both economies.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052759/pm-shehbaz-departs-for-oman-on-2-day-official-visit" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646649/pm-shehbaz-departs-for-two-day-oman-visit-to-strengthen-bilateral-ties" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/695846-pm-shehbaz-to-visit-oman-on-dec-21-22-inaugurate-business-forum" target="_blank" rel="noopener">Geo News</a><a href="https://www.brecorder.com/news/40454599/pm-shehbaz-departs-for-two-day-official-visit-to-oman" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.dawn.com/news/2052709/shehbaz-takes-170-firms-to-oman-for-business-forum" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">5 reports combined</span>
+  <span>· 12:00 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/05/140947274e4036e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>IMF urges Pakistan to broaden tax reforms</h2>
+          <p class="sum">The International Monetary Fund told Pakistan it must widen tax reforms after the Tajir Dost scheme failed to meet revenue goals. The IMF recommends ending tax breaks for solar panels and fertiliser, creating a uniform GST system across federal and provincial levels, and removing the split between salaried and non‑salaried income‑tax rates. It also suggests raising rates for higher earners and lowering the income threshold, while weighing administrative costs. The fund praised the rise in tax revenue from 10.6% to 12.6% of GDP in FY24 and said the advice is part of its Article IV review, not a programme condition. The government said it will act on the measures if revenue falls short by the end of the fiscal year ending Dec 31 2026.</p>
+<ul class="pts"><li>Tax revenue rose to 12.6% of GDP in FY24</li><li>IMF calls for ending solar panel and fertiliser exemptions</li><li>Uniform GST across centre and provinces recommended</li><li>Higher rates for top income brackets proposed</li></ul>
+<p class="why">Why it matters: Broader tax reforms could boost government revenue, helping Pakistan meet IMF program targets and fund public services.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:40 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/09/23074917357c51e.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Oil prices rise amid Middle East attacks</h2>
+          <p class="sum">Oil prices climbed on Monday as attacks on Saudi oil facilities by Yemen’s Houthis and recent tanker assaults in the Middle East revived fears of supply disruptions. Brent futures rose 0.6% to $90.53 a barrel and U.S. WTI gained 0.6% to $81.74. Analysts said the uncertainty over oil movement, not a shortage of barrels, is driving the price increase. Recent Houthi missile and drone strikes on Saudi infrastructure and heightened tensions in the Strait of Hormuz have added to the risk premium. The market expects higher shipping costs to persist until the regional conflicts are resolved.</p>
+<ul class="pts"><li>Brent at $90.53 per barrel, up 0.6%</li><li>WTI at $81.74 per barrel, up 0.6%</li><li>Attacks on Saudi facilities and tanker threats cited</li><li>Risk premium linked to shipping disruptions</li></ul>
+<p class="why">Why it matters: Continued geopolitical tension could keep oil prices volatile, affecting global energy costs and economic stability.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2646656/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.brecorder.com/news/40454580/oil-prices-up-as-middle-east-attacks-stoke-supply-uncertainty" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 11:41 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/08/13143338d5ab760.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Security
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Terrorists Blow Up Gas Pipeline in Lakki Marwat</h2>
+          <p class="sum">Unknown terrorists detonated explosives on a gas pipeline near Faqir Kallay in Lakki Marwat district on Saturday night. Police said the blast occurred between Paharkhel Pakka and Sherikhel, damaging the pipeline and being heard in nearby villages. A large police force arrived and began searching for the attackers. In a separate action, two police officers – Assistant Sub‑Inspector Shafqat and Head Constable Rizwan – were dismissed for disciplinary breaches, including boycotting the polio immunisation drive, inciting colleagues and posting anti‑state videos. The district police chief issued dismissal orders after the officers ignored show‑cause notices and refused a hearing.</p>
+<ul class="pts"><li>Explosion occurred Saturday night near Faqir Kallay</li><li>Two police officers dismissed for misconduct</li><li>Police launched search for perpetrators</li></ul>
+<p class="why">Why it matters: The attack threatens energy supply and highlights internal security and police discipline issues.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052629/terrorists-blow-up-gas-pipeline-in-lakki-marwat" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:45 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2103482729a2c79.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Politics
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>JI Chief Demands Mega City Status for Karachi</h2>
+          <p class="sum">Jamaat‑i‑Islami leader Hafiz Naeemur Rehman warned the Sindh PPP government on Sunday that Karachi must be granted mega metropolitan city status with full administrative and financial powers, or face a public movement demanding a separate province. Speaking at a large gathering in Bagh‑i‑Jinnah, he said the city’s diverse residents are deprived of rights despite its economic importance. He called for policing powers to shift to the mayor and for the commissioner system to be abolished. Naeem urged PPP leaders not to hide behind &#34;Sindhudesh&#34; slogans and argued that administrative restructuring can occur without dividing communities, citing past provincial boundary changes.</p>
+<ul class="pts"><li>Karachi seeks full administrative, financial powers</li><li>Mayor to gain policing authority, commissioner system removed</li><li>Threat of separate province movement if demands denied</li></ul>
+<p class="why">Why it matters: Granting or denying the status could reshape Karachi’s governance and affect national political stability.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052623/give-karachi-mega-city-status-or-face-separate-province-movement-ji-chief-warns-ppp" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646622/empower-karachi-or-face-province-demand" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/02/0308413388541a2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Hafizabad Wheat Storage Scam Estimated Over Rs15 billion</h2>
+          <p class="sum">A joint investigation team report sent to the Prime Minister’s Office says the Hafizabad Passco wheat storage scam has risen to more than Rs15 billion, double the earlier estimate of Rs7 billion. The JIT inspected 21 storage centres, finding that 60,300 metric tonnes of wheat worth about Rs7.9 billion were stolen, while another 56,678 tonnes were of poor quality. A case filed on Nov 25 listed 53,129 tonnes stolen from five sites. The investigation now names 77 suspects, with 35 arrested, including senior Passco officials and bank managers. Recently, FIA recovered 3,932 bags of wheat in Sheikhupura that were linked to the theft.</p>
+<ul class="pts"><li>Scam value now exceeds Rs15 billion</li><li>77 suspects identified, 35 arrested</li><li>3,932 bags of wheat recovered in Sheikhupura</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052760/hafizabad-passco-wheat-storage-scam-volume-doubles-to-over-rs15b-jit-report" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/21102206023443f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan seeks Omani investment in food processing</h2>
+          <p class="sum">Pakistan&#39;s commerce minister Jam Kamal Khan met Omani business leaders during a visit to Oman to boost trade. He asked Omani traders to buy more Pakistani rice, meat and produce and invited them to invest in food‑processing and value‑addition projects in Pakistan. The minister said the government is improving farmer support, product quality and logistics to ensure steady exports to Oman and the Gulf. The talks also covered ways to remove trade barriers. Prime Minister Shehbaz Sharif will visit Oman on Dec 21‑22 with a high‑level team to deepen ties and explore cooperation.</p>
+<ul class="pts"><li>Jam Kamal Khan met Omani business community in Oman</li><li>Invitation for Omani investment in Pakistan food‑processing sector</li><li>PM Shehbaz Sharif to visit Oman Dec 21‑22 2026</li></ul>
+<p class="why">Why it matters: Increased Omani investment could raise Pakistan&#39;s agricultural exports and create jobs in food processing.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40454589/pakistan-eyes-omani-investment-in-food-processing-to-boost-exports" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 10:22 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Health">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/01/220826083483a69.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Health</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Health
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Polio cases in Khyber Pakhtunkhwa halve in 2026</h2>
+          <p class="sum">Khyber Pakhtunkhwa reported 12 polio cases in 2026, down 50% from 2025, despite ongoing attacks on vaccination teams. Eight workers, including six police officers, were killed and 11 injured during door‑to‑door campaigns. The virus spread was limited to four districts, with Hazara reporting none. Success was noted in Lakki Marwat, Tank and reduced cases in North Waziristan. However, kidnappings of vaccinators and cross‑border movement remain challenges. Health officials aim to reach all children with high‑quality immunisation to finish the year’s campaign.</p>
+<ul class="pts"><li>12 polio cases reported in 2026, half of 2025</li><li>8 vaccination staff killed, 11 injured in attacks</li><li>Cases fell to four districts from six in 2025</li></ul>
+<p class="why">Why it matters: Reducing polio cases moves Pakistan closer to eradicating the disease that still affects the region.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052627/polio-cases-in-kp-dropped-by-50pc-in-2026-despite-violence" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:01 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Education">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/04/011659386984641.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Education</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Education
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Teachers boycott classes over new education authority plan</h2>
+          <p class="sum">Public‑sector teachers and staff in Islamabad began a boycott on Monday, halting classes, exams and other duties. The action follows a meeting of the Joint Action Committee, which opposes the government&#39;s proposal to replace the Federal Directorate of Education with an Islamabad Capital Territory Education Authority. Workers fear the new board will sell school land, delay salaries and undermine free education services. They demand the proposal be withdrawn and the existing FDE retained. Protesters will wear black armbands as they continue the strike.</p>
+<ul class="pts"><li>Teachers and staff started boycott on Monday</li><li>Oppose replacing FDE with Islamabad Education Authority</li><li>Fear land sales and salary delays under new authority</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052683/teachers-to-boycott-classes-against-proposed-education-authority-in-islamabad-from-today" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:28 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Climate &amp; Weather">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/211010447be280e.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Climate &amp; Weather
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>AJK Prime Minister Launches Green Bus Service in Mirpur</h2>
+          <p class="sum">Azad Jammu and Kashmir Prime Minister Iftikhar Gilani opened the Kashmir Express electric bus service in Mirpur on Sunday, starting at Quaid-i-Azam Stadium and traveling to New City. He said the fleet will later cover the whole region, offering modern, eco‑friendly transport. In an open court, Gilani heard complaints about health, education, roads, electricity, land disputes and overseas‑Kashmiri issues, ordering officials to respond. He created a high‑powered committee, including legislators, to settle thousands of land cases within two to two‑and‑a‑half months. Gilani also met the Mirpur Chamber of Commerce, promising support for industry and investment, and praised overseas Kashmiris for their contributions.</p>
+<ul class="pts"><li>Electric bus service launched Sunday in Mirpur</li><li>Committee to resolve land disputes within 2‑2.5 months</li><li>Prime minister pledged industrial support and investment</li></ul>
+<p class="why">Why it matters: It introduces clean public transport and aims to solve long‑standing land disputes, improving daily life and economic prospects in AJK.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052669/ajk-prime-minister-launches-green-electric-bus-service-in-mirpur" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:33 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/130431054ad4c5b.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>US Says Russia Likely Behind Serbia Factory Blast</h2>
+          <p class="sum">U.S. intelligence agencies told the New York Times that Russia’s military spy service probably caused the deadly explosion at the Prva Iskra explosives factory in Baric, Serbia, on Dec. 12. The blast killed at least 16 people and injured more than 1,800. Serbian officials have opened a joint investigation with the military and police, seizing CCTV footage, and have asked for international help. Eurojust will send three magistrates and two experts on Monday, while the UK and U.S. also offered assistance. EU leader Ursula von der Leyen announced a $64 million aid package for reconstruction. Russia denied speculation, calling it political blather.</p>
+<ul class="pts"><li>Explosion killed 16, injured 1,800+ on Dec 12</li><li>Eurojust team arriving Monday for investigation</li><li>EU pledged $64 million reconstruction aid</li></ul>
+<p class="why">Why it matters: If proven Russian sabotage, it would be an attack on a NATO‑partner and could heighten tensions in the Balkans.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052702/us-believes-russia-was-behind-serbia-explosives-factory-blast" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:14 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/20173912991f900.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Israel&#39;s New PM Vows No Surrender After Violent Protests</h2>
+          <p class="sum">Israeli Prime Minister Gadi Eisenkot said he will not surrender after right‑wing protests in Tel Aviv turned violent on Saturday night. Police reported 45 arrests and 43 officers injured, including 13 hospitalized. Magen David Adom treated 34 injured people, among them a 25‑year‑old with head trauma and two 17‑year‑old teenagers. Eisenkot urged the opposition to act responsibly, while Security Minister Yair Golan blamed former premier Benjamin Netanyahu for inciting the unrest. Netanyahu, recently ousted, has called the new government illegitimate and urged his supporters to protest. The clashes involved stone‑throwing, fire‑crackers and burning police vehicles at a central junction.</p>
+<ul class="pts"><li>45 arrests, 43 police injured in Tel Aviv protests</li><li>PM Eisenkot vows not to surrender to violence</li><li>Golan blames Netanyahu for inciting the unrest</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052543/israels-new-pm-vows-no-surrender-after-violent-anti-government-protests" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:57 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/bangladeshsss1797778823-0/bangladeshsss1797778823-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Death toll rises to eight in Bangladesh clashes</h2>
+          <p class="sum">Eight people died in clashes in south‑central Bangladesh as supporters of ousted leader Sheikh Hasina kept road blockades on Sunday. Home Minister Salahuddin Ahmed said six victims were from Gopalganj district and two from Madaripur, with dozens more injured. The supporters have been confronting police in Gopalganj, Hasina&#39;s hometown, since she announced her return in December after fleeing to India on Aug. 5, 2024. The minister claimed they were armed and attacking police stations and vehicles, prompting security forces to act in self‑defence. Bangladesh has asked India to extradite Hasina under a bilateral treaty, but India says it is reviewing the request.</p>
+<ul class="pts"><li>Eight dead, six from Gopalganj, two from Madaripur</li><li>Dozens injured in the clashes</li><li>Hasina fled to India on Aug. 5, 2024</li><li>Bangladesh seeks Hasina&#39;s extradition from India</li></ul>
+<p class="why">Why it matters: The violence shows rising instability in Bangladesh and strains relations with India over the former prime minister’s return.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052483/lampedusa-shipwreck-death-toll-rises-to-19" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646539/death-toll-rises-to-8-in-bangladesh-clashes-as-hasina-supporters-continue-blockades" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 2:54 PM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/05/140947274e4036e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Pakistan’s IMF benchmarks lag behind promises</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial notes that Pakistan has accepted five new IMF benchmarks to unlock a $1.2 billion tranche, but many promises remain unmet. Tax collection targets are about Rs 230 billion short, and the sovereign wealth fund law is delayed nearly a year. No spending has been recorded on any of the 105 development projects approved before FY27, costing Rs 3.4 trillion. Energy tariffs are set to rise in winter as electricity and gas move to full cost recovery, with targeted support through a socio‑economic registry that may miss families. The piece argues these gaps risk public hardship and question the effectiveness of the reforms.</p>
+<ul class="pts"><li>Tax collections Rs 230 bn below target</li><li>No spending on Rs 3.4 tr development projects</li><li>Energy tariffs to rise in winter</li><li>Sovereign Wealth Fund law delayed a year</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052660/imf-benchmarks" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:40 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>UNIFIL withdrawal raises security concerns in Lebanon</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial warns that the winding down of the UNIFIL mission in Lebanon could create a security vacuum. A UN Security Council vote backed a French‑led resolution to slow UNIFIL’s exit, but the mission, created after Israel’s 1978 invasion, has long been a stabilising force. Israel and the US pressure Lebanon to let its own armed forces take over, despite the Lebanese military’s limited capacity and ongoing internal divisions. The writer argues that Lebanon must first heal internal rifts, including with Hezbollah, to effectively manage its sovereignty and resist external pressures.</p>
+<ul class="pts"><li>UNIFIL exit slowed by UN Security Council vote</li><li>Israel and US push Lebanese forces to replace UNIFIL</li><li>Lebanese military seen as ill‑equipped</li><li>Healing internal divisions key to stability</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052657/after-unifil" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:46 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/09/090645311323ced.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Not free</h2>
+          <div class="writer ui"><span class="av">S</span>Sajjad Hussain Changezi</div>
+          <p class="sum">The writer argues that Pakistan’s free‑education promise is misleading because families pay hidden costs to keep daughters in public schools. A survey of 1,000 households found a family spends about Rs5,899 each month, or 12.5% of average income, on one girl’s schooling, not counting extra tuition. With poverty rising to 28.9% and food insecurity increasing, many parents sacrifice basic needs to afford school fees such as transport, meals, uniforms and books. The writer says the state should stop shifting these costs to parents, noting that education spending is largely funded by households, the highest in South Asia after Bangladesh.</p>
+<ul class="pts"><li>Survey of 1,000 households shows Rs5,899 monthly cost per girl</li><li>Hidden costs equal 12.5% of average household income</li><li>Poverty rose from 21.9% to 28.9% between 2018‑19 and 2024‑25</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052661/not-free" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:46 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/210150099354d4d.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>Dry abundance</h2>
+          <div class="writer ui"><span class="av">F</span>Farrukh Shad</div>
+          <p class="sum">The writer argues that Pakistan’s water problems are not solved by big projects but by better use of existing water. He notes frequent tap outages in Karachi and the habit of relying on generators and tankers. At the UN Water Conference he heard calls for investment, yet he believes the focus should be on managing water efficiently, especially in agriculture, which consumes most of the country’s supply. He suggests using simple technology, like AI alerts in local languages, to help farmers decide when to irrigate, reducing waste and adapting to unpredictable climate patterns.</p>
+<ul class="pts"><li>Karachi often experiences tap water outages</li><li>Agriculture uses the largest share of Pakistan’s water</li><li>AI alerts could guide farmers on irrigation timing</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052662/dry-abundance" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:46 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>PM Shehbaz Sharif visits Oman for business forum</a><a href="#s2"><b>2</b>IMF urges Pakistan to broaden tax reforms</a><a href="#s3"><b>3</b>Oil prices rise amid Middle East attacks</a><a href="#s4"><b>4</b>Terrorists Blow Up Gas Pipeline in Lakki Marwat</a><a href="#s5"><b>5</b>JI Chief Demands Mega City Status for Karachi</a><a href="#s6"><b>6</b>Hafizabad Wheat Storage Scam Estimated Over Rs15 billion</a><a href="#s7"><b>7</b>Pakistan seeks Omani investment in food processing</a><a href="#s8"><b>8</b>Polio cases in Khyber Pakhtunkhwa halve in 2026</a><a href="#s9"><b>9</b>Teachers boycott classes over new education authority plan</a><a href="#s10"><b>10</b>AJK Prime Minister Launches Green Bus Service in Mirpur</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>US Says Russia Likely Behind Serbia Factory Blast</a><a href="#s12"><b>12</b>Israel&#39;s New PM Vows No Surrender After Violent Protests</a><a href="#s13"><b>13</b>Death toll rises to eight in Bangladesh clashes</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Pakistan’s IMF benchmarks lag behind promises</a><a href="#s15"><b>15</b>UNIFIL withdrawal raises security concerns in Lebanon</a><a href="#s16"><b>16</b>Not free</a><a href="#s17"><b>17</b>Dry abundance</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>211</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:17 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
