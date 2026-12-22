@@ -1,0 +1,539 @@
+{
+  "date": "2026-12-22",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 228,
+    "unique": 183,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6137",
+    "book": 78,
+    "in_book": 164,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated `Uqba bin 'Amir: We said, \"O Allah's Messenger (ﷺ)! You send us out and it happens that we have to stay with such people as do not entertain us. What do you think about it?\" Allah's Messenger (ﷺ) said to us, \"If you stay with some people and they entertain you as they should for a guest, accept is; but if they do not do then you should take from them the right of the guest, which they ought to give.\"",
+    "url": "https://sunnah.com/bukhari:6137",
+    "reference": "Sahih al-Bukhari 6137",
+    "in_book_ref": "Book 78, Hadith 164"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 9,
+      "headline": "Oman delegation to visit Pakistan in January for trade talks",
+      "summary": "Prime Minister Shehbaz Sharif announced that an Omani delegation will travel to Pakistan in January 2027 to discuss trade and investment projects. During the visit, both sides plan to sign several memoranda of understanding, including a bilateral trade agreement. The talks follow a two‑day visit by Sharif to Muscat, where he met Sultan Haitham bin Tariq for about four hours and praised the Pakistani diaspora in Oman, which sends about $1.3 billion in remittances each year. Sharif also welcomed the new Oman‑Pakistan Friendship Association as a platform for further economic and cultural cooperation.",
+      "points": [
+        "Delegation visits Pakistan in January 2027",
+        "MoUs and trade pact to be signed",
+        "Pakistani diaspora sends $1.3 billion remittances",
+        "Oman‑Pakistan Friendship Association launched"
+      ],
+      "why": "Why it matters: The agreement could boost trade, investment and remittance flows between the two neighboring countries.",
+      "image": "https://i.brecorder.com/large/2026/12/22121645e6d2616.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053003/pm-says-delegation-from-oman-to-visit-pakistan-next-month-to-discuss-trade-investment-projects"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454788/pm-shehbaz-urges-pakistani-community-in-oman-to-promote-bilateral-trade-investment-ties"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "BR Web Desk",
+      "published": "2026-12-22T07:27:14+00:00",
+      "time": "12:27 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "IMF urges Pakistan to broaden tax reforms",
+      "summary": "The International Monetary Fund told Pakistan to carry out sweeping tax reforms after the Tajir Dost scheme fell short of revenue goals. The IMF recommends ending tax exemptions for solar panels and fertiliser, creating a uniform GST system across federal and provincial levels, and merging income‑tax schedules for salaried and non‑salaried workers while raising rates for higher earners. It also suggests lowering the minimum taxable income after weighing administrative costs. The fund praised the rise in tax revenue from 10.6% to 12.6% of GDP in FY24 and said the government will act on these measures if revenues lag in the second quarter of FY27.",
+      "points": [
+        "Tajir Dost scheme missed targets",
+        "IMF calls to end solar panel, fertiliser exemptions",
+        "Uniform GST across centre and provinces",
+        "Higher rates for high‑income earners"
+      ],
+      "why": "Why it matters: Implementing the reforms could increase government revenue and improve fiscal stability.",
+      "image": "https://i.dawn.com/large/2024/05/140947274e4036e.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052963/broad-tax-reforms"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Editorial",
+      "published": "2026-12-22T03:48:23+00:00",
+      "time": "8:48 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Government extends austerity measures to March 2027",
+      "summary": "Pakistan’s federal cabinet extended the austerity rules first reintroduced in September for another three months, now lasting until March 2027. The measures cut fuel for official vehicles by 50%, except for armed forces, essential services and development projects. A total ban on foreign travel remains, with limited exceptions for scholarships and training. Market closing times stay unchanged, with shops closing at 9 pm, marriage halls at 10 pm and eateries at 11 pm, while take‑away services are exempt. Additional rules, such as serving a single dish at weddings, also continue as part of the cost‑saving effort amid rising global oil prices.",
+      "points": [
+        "Fuel for official vehicles cut by 50%",
+        "Foreign travel ban stays, limited exceptions",
+        "Market closing times unchanged",
+        "Austerity extended to March 2027"
+      ],
+      "why": "Why it matters: The extensions aim to curb government spending as oil prices rise and fiscal pressures mount.",
+      "image": "https://i.dawn.com/large/2020/06/5ed5e2c98a4c5.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "Khaleeq Kiani",
+      "published": "2026-12-21T13:58:15+00:00",
+      "time": "6:58 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Barrick invokes force majeure at Reko Diq after attack",
+      "summary": "Barrick Mining announced on Dec 18 that it has invoked force majeure at the Reko Diq copper‑gold project in Pakistan after a terrorist attack on Dec 4 killed three foreigners. The clause releases parties from liability when events beyond their control stop work. The joint venture, half owned by Pakistani state entities and half by Barrick, has suspended all operations and evacuated remaining staff. Production had not yet started at the world‑large undeveloped deposit, which Pakistan hopes will boost future export earnings. Barrick says it is still talking with its partners and government authorities about next steps.",
+      "points": [
+        "Attack on Dec 4 killed three foreigners",
+        "Force majeure notice issued Dec 18",
+        "Project ownership split 50/50 between Pakistan and Barrick"
+      ],
+      "why": "Why it matters: The suspension delays a major future source of export earnings for Pakistan and raises security concerns for foreign investors.",
+      "image": "https://i.dawn.com/large/2026/12/220751208d6464d.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052978/barrick-invokes-force-majeure-at-reko-diq-following-terrorist-attack"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "()",
+      "published": "2026-12-22T02:53:14+00:00",
+      "time": "7:53 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 7,
+      "headline": "PPP and JUI-F block defence production bill in Pakistan Assembly",
+      "summary": "On Monday the Pakistan Peoples Party (PPP) stopped two bills in the National Assembly, including the Defence Industrial Production and Regulatory Authority of Pakistan Bill, 2026, which would create a new authority to manage defence industry matters. JUI‑F members also opposed the bill, urging referral to a standing committee. Deputy Speaker Syed Ghulam Mustafa Shah postponed the vote to Wednesday, the session’s second‑last day. The second blocked bill was the Pakistan General Cosmetics Bill, 2026. In the same session, officials reported a 29.54% rise in Pakistan Railways revenue to Rs115 billion and gave updates on the $6.678 billion ML‑1 railway upgrade project.",
+      "points": [
+        "PPP blocked defence production bill",
+        "JUI‑F also opposed the bill",
+        "Railways revenue rose 29.54% to Rs115 bn"
+      ],
+      "why": "Why it matters: Delaying the defence authority bill stalls reforms to Pakistan’s defence industry and reflects political disagreement over oversight.",
+      "image": "https://i.dawn.com/large/2026/12/22095245ed4c9f1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Syed Irfan Raza",
+      "published": "2026-12-22T02:34:32+00:00",
+      "time": "7:34 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "Supreme Court declares TRG share purchase illegal",
+      "summary": "Pakistan’s Supreme Court ruled on Monday that Greentree Holdings’ purchase of TRG Pakistan Limited shares, funded entirely by Resource Group International, broke Section 86(2) of the Companies Act, 2017, which bars a company from giving financial assistance for its own share buy‑backs. The 123‑page judgment found indirect assistance was provided through a special purpose vehicle, even though no cash left TRG’s accounts. The court dismissed three appeals against a June 20, 2025 Sindh High Court order, ordered the appellants to share costs, and affirmed that the shares held by Greentree belong to TRG.",
+      "points": [
+        "SC ruled share purchase violated Companies Act"
+      ],
+      "why": "Why it matters: The decision reinforces corporate governance rules and could affect future share‑buy‑back structures in Pakistan.",
+      "image": "https://i.dawn.com/large/2026/06/300806515fc49a4.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Nasir Iqbal",
+      "published": "2026-12-22T03:50:39+00:00",
+      "time": "8:50 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Science & Tech",
+      "importance": 6,
+      "headline": "Pakistan Railways completes 1,700km fibre network on Main Line 1",
+      "summary": "Pakistan Railways finished Phase 1 of its Automated Information Network, laying a 1,700‑kilometre optical fibre line along the Main Line 1 corridor. The project, presented by Minister Hanif Abbasi and the Frontier Works Organisation, met its deadline and adds a digital control centre in Lahore, seven divisional offices, GPS tracking for all locomotives, and digital systems for freight wagons, weighbridges, OCR and fuel monitoring. The new infrastructure supports real‑time train monitoring, improves safety and cuts operating costs, aligning the railways with Prime Minister Shehbaz Sharif’s Digital Pakistan vision.",
+      "points": [
+        "1,700 km fibre installed along ML‑1",
+        "Phase 1 completed on schedule",
+        "Digital control hub opened in Lahore"
+      ],
+      "why": "Why it matters: The network modernises Pakistan Railways, making train operations faster, safer and more transparent.",
+      "image": "https://i.dawn.com/large/2025/05/281107514b96e89.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052871/pakistan-railways-completes-1700km-optical-fibre-network-along-ml-1"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Aamir Yasin",
+      "published": "2026-12-22T05:13:48+00:00",
+      "time": "10:13 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 6,
+      "headline": "Sehat Card Plus services in Khyber Pakhtunkhwa face cuts over funding shortfall",
+      "summary": "The Khyber Pakhtunkhwa health department warned that free care under the Sehat Card Plus scheme may be limited because the province released only Rs3.5 billion for October‑November, far below the Rs8.4 billion needed. The 58 % budget cut has left hospitals unpaid, with one Peshawar hospital owed Rs3 billion and others waiting for millions to billions of rupees. Officials plan to brief health adviser Lt Gen Dr Nigar Johar and urge the government to release the remaining Rs4.9 billion, or else expensive treatments and transplants could be stopped.",
+      "points": [
+        "Funding received: Rs3.5 bn vs needed Rs8.4 bn",
+        "Budget cut: 58 %",
+        "Hospitals owe up to Rs3 bn"
+      ],
+      "why": "Why it matters: Without full funding, thousands of patients could lose access to free medical care.",
+      "image": "https://i.dawn.com/large/2026/01/160903167d4989b.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052863/sehat-card-plus-services-in-kp-likely-to-be-restricted-over-funding-issue"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ashfaq Yusufzai",
+      "published": "2026-12-22T04:44:43+00:00",
+      "time": "9:44 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "NAB hands Rs6 billion recovered cheque to Khyber Pakhtunkhwa government",
+      "summary": "Governor Faisal Karim Kundi met NAB Chairman Nazir Ahmed at the Governor House and received a Rs6 billion cheque recovered from the Kohistan scandal and health‑department corruption cases. The governor praised the bureau’s anti‑corruption work and pledged full provincial support for ongoing investigations. Senior officials, including the finance adviser and chief secretary, attended the handover, which underscores the province’s commitment to transparent and accountable governance.",
+      "points": [
+        "Rs6 billion recovered and handed over",
+        "Recovered from Kohistan scandal and health cases",
+        "Governor pledged full support to NAB"
+      ],
+      "why": "Why it matters: The funds recovered signal stronger anti‑corruption efforts and aim to restore public trust in provincial finances.",
+      "image": "https://i.dawn.com/large/2021/11/618c85c18204e.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052856/national-accountability-bureau-hands-over-rs6-billion-cheque-to-kp-govt"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-22T04:56:09+00:00",
+      "time": "9:56 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistan proposes direct Karachi-Malé shipping line",
+      "summary": "Pakistan's maritime minister Muhammad Junaid Anwar Chaudhry announced a direct shipping service between Karachi and Malé to boost trade with the Maldives. The service aims to cut freight costs and transit times, helping both countries reach $200 million in bilateral trade within two years, up from about $13 million now. Chaudhry led a 21‑member delegation of 16 companies from construction, pharma, agriculture, banking and IT for a business forum on Dec 21‑22. Pakistan also pledged to build a cricket stadium in the Maldives, share digital port‑management expertise, and expand cooperation in fisheries and the blue economy.",
+      "points": [
+        "Target trade $200 million in two years",
+        "21‑member delegation representing 16 firms",
+        "Direct ship route cuts costs and time",
+        "Cricket stadium and digital port platform planned"
+      ],
+      "why": "Why it matters: stronger maritime links could dramatically increase trade and economic ties between Pakistan and the Maldives.",
+      "image": "https://i.dawn.com/large/2026/12/22082612482fb65.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-22T03:34:21+00:00",
+      "time": "8:34 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Israeli strikes kill at least 11 Palestinians in Gaza",
+      "summary": "Israeli air strikes, tank shelling and gunfire killed at least 11 Palestinians in Gaza over the weekend, including a family of three in Al‑Maghazi refugee camp. The Israeli military said it targeted Hamas positions in central Gaza. A senior Hamas official accused new Israeli Prime Minister Gadi Eisenkot of ignoring the cease‑fire by signalling a long‑term deployment in the territory. Hamas spokesman Bassem Naim called Eisenkot's comments a blatant breach of the Trump‑brokered truce. The deaths occurred in Al‑Maghazi, Deir el‑Balah, Khan Yunis and Beit Lahia, with injuries reported in several sites.",
+      "points": [
+        "11 Palestinians killed in weekend strikes",
+        "Family of three killed in Al‑Maghazi camp",
+        "Hamas accuses PM Eisenkot of cease‑fire breach",
+        "Strikes hit Al‑Maghazi, Deir el‑Balah, Khan Yunis"
+      ],
+      "why": "Why it matters: the attacks raise tensions over the fragile cease‑fire and could hinder diplomatic efforts to end the Gaza conflict.",
+      "image": "https://i.dawn.com/large/2026/12/21031650360c318.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-21T03:15:51+00:00",
+      "time": "8:15 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Partial train service resumes on Crimea bridge after attack",
+      "summary": "Suburban train traffic over the 19‑km Crimean bridge was partially restored on Monday, more than 24 hours after a Ukrainian attack damaged the structure. The attack collapsed one of the bridge's white arches and cut the road section, halting vehicle crossings. Moscow‑appointed Crimea head Sergei Aksyonov confirmed suburban trains are running, while long‑distance services remain suspended. Ferries are being used to move travelers across the Kerch Strait. Ukraine says it will continue targeting the bridge as retaliation for Russian strikes on Ukrainian cities.",
+      "points": [
+        "Suburban trains resumed on Crimean bridge",
+        "Road section remains closed after arch collapse",
+        "Long‑distance trains still suspended",
+        "Ferries deployed for Kerch Strait crossing"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/22043154f90602d.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052953/trains-return-to-key-crimea-bridge-after-ukraine-attack-russia"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "AFP",
+      "published": "2026-12-22T00:42:29+00:00",
+      "time": "5:42 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "French minister briefly enters Gaza with aid trucks",
+      "summary": "French foreign minister Jean-Nol Barrot said he entered Gaza for a short time on Monday to accompany seven French aid trucks, the first foreign minister to do so since Israel’s offensive began. He described the entry as symbolic but important, urging that the door for humanitarian aid, journalists and diplomats stay open. Barrot announced that France will send 90 tonnes of aid, tents for families and ambulances, and expects more convoys in the coming days. He said floods and winter rains have worsened the humanitarian crisis, and he has asked Israel to open more crossing points.",
+      "points": [
+        "Barrot entered Gaza for a few minutes on Monday",
+        "Seven French trucks with tents entered via Kerem Shalom",
+        "France will send 90 tonnes of aid and ambulances"
+      ],
+      "why": "Why it matters: The visit highlights growing international pressure to keep aid flowing into Gaza amid worsening humanitarian conditions.",
+      "image": "https://i.dawn.com/large/2026/12/21145949dee3736.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052794/frances-barrot-says-he-entered-gaza-briefly-first-foreign-minister-since-israels-offensive"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646776/frances-barrot-enters-gaza-briefly-first-fm-since-war"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-21T19:53:49+00:00",
+      "time": "12:53 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "EU‑India trade deal raises fairness concerns",
+      "summary": "The editorial argues that the new EU‑India free trade agreement, praised as a major economic win, exposes unequal standards in the EU’s trade policy. While the deal gives India duty‑free access to Europe, it includes a Trade and Sustainable Development chapter that offers India leeway on labour and environmental commitments, unlike the stricter conditions imposed on Pakistan’s GSP‑Plus scheme. The writer contends this double standard undermines fairness and questions whether the EU should overlook India’s human‑rights record for market size, urging a balanced approach that enforces rights, governance and environmental protections in all deals.",
+      "points": [
+        "EU‑India deal grants duty‑free access to Indian exports",
+        "India’s trade pact lacks strict human‑rights enforcement unlike Pakistan’s",
+        "Critics say the EU is applying double standards"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052961/unequal-standards"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-22T00:42:14+00:00",
+      "time": "5:42 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Privatising ZTBL could harm Pakistan’s farmers",
+      "summary": "The opinion piece warns that selling the Zarai Taraqiati Bank Limited to private owners would damage Pakistan’s agricultural sector. The author says a private ZTBL would chase profit, abandoning its mission to support poor farmers, who would then face higher loan costs or turn to costly money‑lenders. The bank has recently posted strong profits and recovered bad loans, making a sale seem ill‑timed. With farmer incomes already low, rising poverty and hunger, the writer argues that privatisation would increase credit costs, reduce crop production and deepen the existing crisis.",
+      "points": [
+        "ZTBL has posted a profit before tax of Rs 83.22 billion",
+        "Privatisation could push farmers to expensive private lenders",
+        "Farmers’ poverty rose from 22% to 29%"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/22045806e675028.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052958/ztbl-privatisation-would-hurt-farmers"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-22T00:42:14+00:00",
+      "time": "5:42 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "All is not well",
+      "summary": "The writer argues that Pakistan, meant to be a democratic welfare state, has become a haven for unethical real estate developers, especially in Lahore. He recalls his grandfather Malik Barkat Ali, a 1930s-40s legislator, and describes Lahore’s past green gardens versus today’s endless vacant plots, luxury farmhouses, and golf courses replacing farms and sports fields. This rapid, profit‑driven development has reduced air quality, shortened life expectancy, and compromised future generations. While the government claims everything is fine, the writer says the reality is far worse, with farmers still burning crops and environmental damage persisting.",
+      "points": [
+        "Lahore now filled with vacant plots and luxury farms",
+        "Green pastures replaced by golf courses",
+        "Life expectancy of residents has decreased",
+        "Government claims all is well despite evidence"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052957/all-is-not-well"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-22T00:42:14+00:00",
+      "time": "5:42 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "The fertility divide",
+      "summary": "The editorial argues that Pakistan’s high fertility rates are linked to lack of girls’ secondary education and poverty, especially in rural areas. A Population Council study shows rural fertility at 4.1 children per woman versus three in cities, and 5.4 for the poorest fifth versus 2.3 for the wealthiest. The writer says limited schooling leads to early marriage, and insecurity about child survival encourages larger families. He urges provincial planners to create joint education‑health‑population plans, improve school transport, expand immunisation, ensure contraceptive access, involve men, and publish district‑level data to address the gaps.",
+      "points": [
+        "Rural fertility 4.1, urban 3 children per woman",
+        "Poorest fifth fertility 5.4, richest fifth 2.3",
+        "Education, health, and contraception plans needed",
+        "Publish district data on schooling, child survival, contraception"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2052962/the-fertility-divide"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-22T00:42:14+00:00",
+      "time": "5:42 AM",
+      "n": 17
+    }
+  ]
+}

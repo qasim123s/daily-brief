@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Tuesday, 22 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Tuesday, 22 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>228</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-22.html" selected>Today's edition</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated `Uqba bin &#39;Amir: We said, &#34;O Allah&#39;s Messenger (ﷺ)! You send us out and it happens that we have to stay with such people as do not entertain us. What do you think about it?&#34; Allah&#39;s Messenger (ﷺ) said to us, &#34;If you stay with some people and they entertain you as they should for a guest, accept is; but if they do not do then you should take from them the right of the guest, which they ought to give.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6137 · Book 78, Hadith 164<a href="https://sunnah.com/bukhari:6137" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button><button class="chip" data-cat="Science &amp; Tech">Science &amp; Tech</button><button class="chip" data-cat="Health">Health</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/22121645e6d2616.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Oman delegation to visit Pakistan in January for trade talks</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif announced that an Omani delegation will travel to Pakistan in January 2027 to discuss trade and investment projects. During the visit, both sides plan to sign several memoranda of understanding, including a bilateral trade agreement. The talks follow a two‑day visit by Sharif to Muscat, where he met Sultan Haitham bin Tariq for about four hours and praised the Pakistani diaspora in Oman, which sends about $1.3 billion in remittances each year. Sharif also welcomed the new Oman‑Pakistan Friendship Association as a platform for further economic and cultural cooperation.</p>
+<ul class="pts"><li>Delegation visits Pakistan in January 2027</li><li>MoUs and trade pact to be signed</li><li>Pakistani diaspora sends $1.3 billion remittances</li><li>Oman‑Pakistan Friendship Association launched</li></ul>
+<p class="why">Why it matters: The agreement could boost trade, investment and remittance flows between the two neighboring countries.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053003/pm-says-delegation-from-oman-to-visit-pakistan-next-month-to-discuss-trade-investment-projects" target="_blank" rel="noopener">Dawn</a><a href="https://www.brecorder.com/news/40454788/pm-shehbaz-urges-pakistani-community-in-oman-to-promote-bilateral-trade-investment-ties" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.geo.tv/latest/696063-pakistan-making-all-out-efforts-for-ceasefire-in-hormuz-bab-el-mandeb-says-pm-shehbaz-in-oman" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 12:27 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/05/140947274e4036e.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>IMF urges Pakistan to broaden tax reforms</h2>
+          <p class="sum">The International Monetary Fund told Pakistan to carry out sweeping tax reforms after the Tajir Dost scheme fell short of revenue goals. The IMF recommends ending tax exemptions for solar panels and fertiliser, creating a uniform GST system across federal and provincial levels, and merging income‑tax schedules for salaried and non‑salaried workers while raising rates for higher earners. It also suggests lowering the minimum taxable income after weighing administrative costs. The fund praised the rise in tax revenue from 10.6% to 12.6% of GDP in FY24 and said the government will act on these measures if revenues lag in the second quarter of FY27.</p>
+<ul class="pts"><li>Tajir Dost scheme missed targets</li><li>IMF calls to end solar panel, fertiliser exemptions</li><li>Uniform GST across centre and provinces</li><li>Higher rates for high‑income earners</li></ul>
+<p class="why">Why it matters: Implementing the reforms could increase government revenue and improve fiscal stability.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052963/broad-tax-reforms" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2052711/imf-pushes-govt-for-sweeping-tax-reforms" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:48 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2020/06/5ed5e2c98a4c5.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Government extends austerity measures to March 2027</h2>
+          <p class="sum">Pakistan’s federal cabinet extended the austerity rules first reintroduced in September for another three months, now lasting until March 2027. The measures cut fuel for official vehicles by 50%, except for armed forces, essential services and development projects. A total ban on foreign travel remains, with limited exceptions for scholarships and training. Market closing times stay unchanged, with shops closing at 9 pm, marriage halls at 10 pm and eateries at 11 pm, while take‑away services are exempt. Additional rules, such as serving a single dish at weddings, also continue as part of the cost‑saving effort amid rising global oil prices.</p>
+<ul class="pts"><li>Fuel for official vehicles cut by 50%</li><li>Foreign travel ban stays, limited exceptions</li><li>Market closing times unchanged</li><li>Austerity extended to March 2027</li></ul>
+<p class="why">Why it matters: The extensions aim to curb government spending as oil prices rise and fiscal pressures mount.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052811/govt-extends-austerity-measures-until-march-2027" target="_blank" rel="noopener">Dawn</a><a href="https://www.geo.tv/latest/695946-govt-extends-austerity-measures-until-march-2027" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 6:58 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/220751208d6464d.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Barrick invokes force majeure at Reko Diq after attack</h2>
+          <p class="sum">Barrick Mining announced on Dec 18 that it has invoked force majeure at the Reko Diq copper‑gold project in Pakistan after a terrorist attack on Dec 4 killed three foreigners. The clause releases parties from liability when events beyond their control stop work. The joint venture, half owned by Pakistani state entities and half by Barrick, has suspended all operations and evacuated remaining staff. Production had not yet started at the world‑large undeveloped deposit, which Pakistan hopes will boost future export earnings. Barrick says it is still talking with its partners and government authorities about next steps.</p>
+<ul class="pts"><li>Attack on Dec 4 killed three foreigners</li><li>Force majeure notice issued Dec 18</li><li>Project ownership split 50/50 between Pakistan and Barrick</li></ul>
+<p class="why">Why it matters: The suspension delays a major future source of export earnings for Pakistan and raises security concerns for foreign investors.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052970/barrick-invokes-force-majeure-at-reko-diq" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2052978/barrick-invokes-force-majeure-at-reko-diq-following-terrorist-attack" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 7:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/22095245ed4c9f1.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Politics
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>PPP and JUI-F block defence production bill in Pakistan Assembly</h2>
+          <p class="sum">On Monday the Pakistan Peoples Party (PPP) stopped two bills in the National Assembly, including the Defence Industrial Production and Regulatory Authority of Pakistan Bill, 2026, which would create a new authority to manage defence industry matters. JUI‑F members also opposed the bill, urging referral to a standing committee. Deputy Speaker Syed Ghulam Mustafa Shah postponed the vote to Wednesday, the session’s second‑last day. The second blocked bill was the Pakistan General Cosmetics Bill, 2026. In the same session, officials reported a 29.54% rise in Pakistan Railways revenue to Rs115 billion and gave updates on the $6.678 billion ML‑1 railway upgrade project.</p>
+<ul class="pts"><li>PPP blocked defence production bill</li><li>JUI‑F also opposed the bill</li><li>Railways revenue rose 29.54% to Rs115 bn</li></ul>
+<p class="why">Why it matters: Delaying the defence authority bill stalls reforms to Pakistan’s defence industry and reflects political disagreement over oversight.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052973/ppp-jui-f-oppose-defence-production-authority-bill-in-national-assembly" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:34 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/06/300806515fc49a4.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Supreme Court declares TRG share purchase illegal</h2>
+          <p class="sum">Pakistan’s Supreme Court ruled on Monday that Greentree Holdings’ purchase of TRG Pakistan Limited shares, funded entirely by Resource Group International, broke Section 86(2) of the Companies Act, 2017, which bars a company from giving financial assistance for its own share buy‑backs. The 123‑page judgment found indirect assistance was provided through a special purpose vehicle, even though no cash left TRG’s accounts. The court dismissed three appeals against a June 20, 2025 Sindh High Court order, ordered the appellants to share costs, and affirmed that the shares held by Greentree belong to TRG.</p>
+<ul class="pts"><li>SC ruled share purchase violated Companies Act</li></ul>
+<p class="why">Why it matters: The decision reinforces corporate governance rules and could affect future share‑buy‑back structures in Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052938/supreme-court-rules-trg-share-purchase-unlawful" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:50 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Science &amp; Tech">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/05/281107514b96e89.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Science &amp; Tech</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Science &amp; Tech
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan Railways completes 1,700km fibre network on Main Line 1</h2>
+          <p class="sum">Pakistan Railways finished Phase 1 of its Automated Information Network, laying a 1,700‑kilometre optical fibre line along the Main Line 1 corridor. The project, presented by Minister Hanif Abbasi and the Frontier Works Organisation, met its deadline and adds a digital control centre in Lahore, seven divisional offices, GPS tracking for all locomotives, and digital systems for freight wagons, weighbridges, OCR and fuel monitoring. The new infrastructure supports real‑time train monitoring, improves safety and cuts operating costs, aligning the railways with Prime Minister Shehbaz Sharif’s Digital Pakistan vision.</p>
+<ul class="pts"><li>1,700 km fibre installed along ML‑1</li><li>Phase 1 completed on schedule</li><li>Digital control hub opened in Lahore</li></ul>
+<p class="why">Why it matters: The network modernises Pakistan Railways, making train operations faster, safer and more transparent.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052871/pakistan-railways-completes-1700km-optical-fibre-network-along-ml-1" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:13 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Health">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/01/160903167d4989b.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Health</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Health
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Sehat Card Plus services in Khyber Pakhtunkhwa face cuts over funding shortfall</h2>
+          <p class="sum">The Khyber Pakhtunkhwa health department warned that free care under the Sehat Card Plus scheme may be limited because the province released only Rs3.5 billion for October‑November, far below the Rs8.4 billion needed. The 58 % budget cut has left hospitals unpaid, with one Peshawar hospital owed Rs3 billion and others waiting for millions to billions of rupees. Officials plan to brief health adviser Lt Gen Dr Nigar Johar and urge the government to release the remaining Rs4.9 billion, or else expensive treatments and transplants could be stopped.</p>
+<ul class="pts"><li>Funding received: Rs3.5 bn vs needed Rs8.4 bn</li><li>Budget cut: 58 %</li><li>Hospitals owe up to Rs3 bn</li></ul>
+<p class="why">Why it matters: Without full funding, thousands of patients could lose access to free medical care.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052863/sehat-card-plus-services-in-kp-likely-to-be-restricted-over-funding-issue" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2021/11/618c85c18204e.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>NAB hands Rs6 billion recovered cheque to Khyber Pakhtunkhwa government</h2>
+          <p class="sum">Governor Faisal Karim Kundi met NAB Chairman Nazir Ahmed at the Governor House and received a Rs6 billion cheque recovered from the Kohistan scandal and health‑department corruption cases. The governor praised the bureau’s anti‑corruption work and pledged full provincial support for ongoing investigations. Senior officials, including the finance adviser and chief secretary, attended the handover, which underscores the province’s commitment to transparent and accountable governance.</p>
+<ul class="pts"><li>Rs6 billion recovered and handed over</li><li>Recovered from Kohistan scandal and health cases</li><li>Governor pledged full support to NAB</li></ul>
+<p class="why">Why it matters: The funds recovered signal stronger anti‑corruption efforts and aim to restore public trust in provincial finances.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052856/national-accountability-bureau-hands-over-rs6-billion-cheque-to-kp-govt" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/22082612482fb65.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan proposes direct Karachi-Malé shipping line</h2>
+          <p class="sum">Pakistan&#39;s maritime minister Muhammad Junaid Anwar Chaudhry announced a direct shipping service between Karachi and Malé to boost trade with the Maldives. The service aims to cut freight costs and transit times, helping both countries reach $200 million in bilateral trade within two years, up from about $13 million now. Chaudhry led a 21‑member delegation of 16 companies from construction, pharma, agriculture, banking and IT for a business forum on Dec 21‑22. Pakistan also pledged to build a cricket stadium in the Maldives, share digital port‑management expertise, and expand cooperation in fisheries and the blue economy.</p>
+<ul class="pts"><li>Target trade $200 million in two years</li><li>21‑member delegation representing 16 firms</li><li>Direct ship route cuts costs and time</li><li>Cricket stadium and digital port platform planned</li></ul>
+<p class="why">Why it matters: stronger maritime links could dramatically increase trade and economic ties between Pakistan and the Maldives.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052983/pakistan-proposes-karachi-male-direct-shipping" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:34 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/21031650360c318.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Israeli strikes kill at least 11 Palestinians in Gaza</h2>
+          <p class="sum">Israeli air strikes, tank shelling and gunfire killed at least 11 Palestinians in Gaza over the weekend, including a family of three in Al‑Maghazi refugee camp. The Israeli military said it targeted Hamas positions in central Gaza. A senior Hamas official accused new Israeli Prime Minister Gadi Eisenkot of ignoring the cease‑fire by signalling a long‑term deployment in the territory. Hamas spokesman Bassem Naim called Eisenkot&#39;s comments a blatant breach of the Trump‑brokered truce. The deaths occurred in Al‑Maghazi, Deir el‑Balah, Khan Yunis and Beit Lahia, with injuries reported in several sites.</p>
+<ul class="pts"><li>11 Palestinians killed in weekend strikes</li><li>Family of three killed in Al‑Maghazi camp</li><li>Hamas accuses PM Eisenkot of cease‑fire breach</li><li>Strikes hit Al‑Maghazi, Deir el‑Balah, Khan Yunis</li></ul>
+<p class="why">Why it matters: the attacks raise tensions over the fragile cease‑fire and could hinder diplomatic efforts to end the Gaza conflict.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052685/israeli-forces-resume-air-strikes-tank-shelling-in-gaza" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:15 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/22043154f90602d.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Partial train service resumes on Crimea bridge after attack</h2>
+          <p class="sum">Suburban train traffic over the 19‑km Crimean bridge was partially restored on Monday, more than 24 hours after a Ukrainian attack damaged the structure. The attack collapsed one of the bridge&#39;s white arches and cut the road section, halting vehicle crossings. Moscow‑appointed Crimea head Sergei Aksyonov confirmed suburban trains are running, while long‑distance services remain suspended. Ferries are being used to move travelers across the Kerch Strait. Ukraine says it will continue targeting the bridge as retaliation for Russian strikes on Ukrainian cities.</p>
+<ul class="pts"><li>Suburban trains resumed on Crimean bridge</li><li>Road section remains closed after arch collapse</li><li>Long‑distance trains still suspended</li><li>Ferries deployed for Kerch Strait crossing</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052953/trains-return-to-key-crimea-bridge-after-ukraine-attack-russia" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/21145949dee3736.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>French minister briefly enters Gaza with aid trucks</h2>
+          <p class="sum">French foreign minister Jean-Nol Barrot said he entered Gaza for a short time on Monday to accompany seven French aid trucks, the first foreign minister to do so since Israel’s offensive began. He described the entry as symbolic but important, urging that the door for humanitarian aid, journalists and diplomats stay open. Barrot announced that France will send 90 tonnes of aid, tents for families and ambulances, and expects more convoys in the coming days. He said floods and winter rains have worsened the humanitarian crisis, and he has asked Israel to open more crossing points.</p>
+<ul class="pts"><li>Barrot entered Gaza for a few minutes on Monday</li><li>Seven French trucks with tents entered via Kerem Shalom</li><li>France will send 90 tonnes of aid and ambulances</li></ul>
+<p class="why">Why it matters: The visit highlights growing international pressure to keep aid flowing into Gaza amid worsening humanitarian conditions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052794/frances-barrot-says-he-entered-gaza-briefly-first-foreign-minister-since-israels-offensive" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646776/frances-barrot-enters-gaza-briefly-first-fm-since-war" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 12:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>EU‑India trade deal raises fairness concerns</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that the new EU‑India free trade agreement, praised as a major economic win, exposes unequal standards in the EU’s trade policy. While the deal gives India duty‑free access to Europe, it includes a Trade and Sustainable Development chapter that offers India leeway on labour and environmental commitments, unlike the stricter conditions imposed on Pakistan’s GSP‑Plus scheme. The writer contends this double standard undermines fairness and questions whether the EU should overlook India’s human‑rights record for market size, urging a balanced approach that enforces rights, governance and environmental protections in all deals.</p>
+<ul class="pts"><li>EU‑India deal grants duty‑free access to Indian exports</li><li>India’s trade pact lacks strict human‑rights enforcement unlike Pakistan’s</li><li>Critics say the EU is applying double standards</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052961/unequal-standards" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/22045806e675028.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Privatising ZTBL could harm Pakistan’s farmers</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The opinion piece warns that selling the Zarai Taraqiati Bank Limited to private owners would damage Pakistan’s agricultural sector. The author says a private ZTBL would chase profit, abandoning its mission to support poor farmers, who would then face higher loan costs or turn to costly money‑lenders. The bank has recently posted strong profits and recovered bad loans, making a sale seem ill‑timed. With farmer incomes already low, rising poverty and hunger, the writer argues that privatisation would increase credit costs, reduce crop production and deepen the existing crisis.</p>
+<ul class="pts"><li>ZTBL has posted a profit before tax of Rs 83.22 billion</li><li>Privatisation could push farmers to expensive private lenders</li><li>Farmers’ poverty rose from 22% to 29%</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052958/ztbl-privatisation-would-hurt-farmers" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>All is not well</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that Pakistan, meant to be a democratic welfare state, has become a haven for unethical real estate developers, especially in Lahore. He recalls his grandfather Malik Barkat Ali, a 1930s-40s legislator, and describes Lahore’s past green gardens versus today’s endless vacant plots, luxury farmhouses, and golf courses replacing farms and sports fields. This rapid, profit‑driven development has reduced air quality, shortened life expectancy, and compromised future generations. While the government claims everything is fine, the writer says the reality is far worse, with farmers still burning crops and environmental damage persisting.</p>
+<ul class="pts"><li>Lahore now filled with vacant plots and luxury farms</li><li>Green pastures replaced by golf courses</li><li>Life expectancy of residents has decreased</li><li>Government claims all is well despite evidence</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052957/all-is-not-well" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>The fertility divide</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan’s high fertility rates are linked to lack of girls’ secondary education and poverty, especially in rural areas. A Population Council study shows rural fertility at 4.1 children per woman versus three in cities, and 5.4 for the poorest fifth versus 2.3 for the wealthiest. The writer says limited schooling leads to early marriage, and insecurity about child survival encourages larger families. He urges provincial planners to create joint education‑health‑population plans, improve school transport, expand immunisation, ensure contraceptive access, involve men, and publish district‑level data to address the gaps.</p>
+<ul class="pts"><li>Rural fertility 4.1, urban 3 children per woman</li><li>Poorest fifth fertility 5.4, richest fifth 2.3</li><li>Education, health, and contraception plans needed</li><li>Publish district data on schooling, child survival, contraception</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2052962/the-fertility-divide" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Oman delegation to visit Pakistan in January for trade talks</a><a href="#s2"><b>2</b>IMF urges Pakistan to broaden tax reforms</a><a href="#s3"><b>3</b>Government extends austerity measures to March 2027</a><a href="#s4"><b>4</b>Barrick invokes force majeure at Reko Diq after attack</a><a href="#s5"><b>5</b>PPP and JUI-F block defence production bill in Pakistan Assembly</a><a href="#s6"><b>6</b>Supreme Court declares TRG share purchase illegal</a><a href="#s7"><b>7</b>Pakistan Railways completes 1,700km fibre network on Main Line 1</a><a href="#s8"><b>8</b>Sehat Card Plus services in Khyber Pakhtunkhwa face cuts over funding shortfall</a><a href="#s9"><b>9</b>NAB hands Rs6 billion recovered cheque to Khyber Pakhtunkhwa government</a><a href="#s10"><b>10</b>Pakistan proposes direct Karachi-Malé shipping line</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>Israeli strikes kill at least 11 Palestinians in Gaza</a><a href="#s12"><b>12</b>Partial train service resumes on Crimea bridge after attack</a><a href="#s13"><b>13</b>French minister briefly enters Gaza with aid trucks</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>EU‑India trade deal raises fairness concerns</a><a href="#s15"><b>15</b>Privatising ZTBL could harm Pakistan’s farmers</a><a href="#s16"><b>16</b>All is not well</a><a href="#s17"><b>17</b>The fertility divide</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>228</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:35 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
