@@ -1,0 +1,544 @@
+{
+  "date": "2026-12-23",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 226,
+    "unique": 183,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6570",
+    "book": 81,
+    "in_book": 158,
+    "chapter": "To make the Heart Tender (Ar-Riqaq)",
+    "text": "Narrated Abu Huraira: I said, \"O Allah's Messenger (ﷺ)! Who will be the luckiest person who will gain your intercession on the Day of Resurrection?\" The Prophet (ﷺ) said, \"O Abu Huraira! I have thought that none will ask me about this Hadith before you, as I know your longing for the (learning of) Hadiths. The luckiest person who will have my intercession on the Day of Resurrection will be the one who said, 'None has the right to be worshipped but Allah,' sincerely from the bottom of his heart.\"",
+    "url": "https://sunnah.com/bukhari:6570",
+    "reference": "Sahih al-Bukhari 6570",
+    "in_book_ref": "Book 81, Hadith 158"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 9,
+      "headline": "Pakistan rejects India's unilateral changes to Kashmir delimitation",
+      "summary": "Pakistan's Foreign Office on Tuesday said it completely rejects three new Indian laws that change electoral boundaries and increase seats in Jammu and Kashmir. The bills – the 132nd constitutional amendment, the Delimitation Bill 2026 and the Union Territories Laws Amendment 2026 – were signed by India’s president on Dec 12 after passing parliament on Dec 1 and Dec 3. Pakistan argues that Kashmir is an internationally disputed territory under UN resolutions and that no unilateral Indian action can alter its status or the Kashmiri right to self‑determination. Islamabad warned India not to take further steps and pledged continued diplomatic support for the Kashmiri people.",
+      "points": [
+        "Three Indian bills signed Dec 12 2024",
+        "Pakistan says Kashmir is UN‑disputed territory",
+        "Bills would redraw constituencies after 20 years"
+      ],
+      "why": "Why it matters: The rejection highlights ongoing tension over Kashmir’s status and could affect regional diplomatic relations.",
+      "image": "https://i.dawn.com/large/2026/09/180731003ccad1f.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646982/pakistan-rejects-indias-iiojk-delimitation-law"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696162-pakistan-rejects-indias-unilateral-legislative-amendments-concerning-iiojk"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2026-12-22T20:10:53+00:00",
+      "time": "1:10 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "Pakistan says it may respond militarily or diplomatically to Reko Diq attack",
+      "summary": "Defence Minister Khawaja Asif told reporters on Tuesday that Pakistan reserves the right to answer the Dec 4‑5 terrorist attack on the Reko Diq copper‑gold mine, using either military force or diplomatic channels. He said evidence presented by the military and foreign secretary links India and Afghanistan to the attack, which killed eight people and led to a day‑long operation that killed seven terrorists and a soldier. Pakistan already carried out a precision airstrike in Afghanistan’s Nimroz province, killing 37 suspects tied to the attack. Asif said Islamabad will also raise the issue of state‑sponsored terrorism before the international community.",
+      "points": [
+        "Attack killed 8, including 5 Pakistanis",
+        "Pakistan claims India, Afghanistan involvement",
+        "Airstrike in Nimroz killed 37 suspects"
+      ],
+      "why": "Why it matters: The statement signals possible escalation and international lobbying over cross‑border terrorism.",
+      "image": "https://i.dawn.com/large/2026/12/2216342268a243f.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646980/asif-says-military-diplomatic-options-open-over-reko-diq-attack"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053181/reko-diq-questions"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 4,
+      "writer": "Editorial",
+      "published": "2026-12-23T03:51:10+00:00",
+      "time": "8:51 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 8,
+      "headline": "Pakistan strikes terrorist hideouts in Afghanistan's Paktika province",
+      "summary": "Information Minister Attaullah Tarar announced on Thursday that Pakistan conducted precision strikes against terrorist camps in Afghanistan’s Paktika province, killing about 19 militants from the banned Tehreek‑i‑Taliban Pakistan, which the state calls Fitna al Khwarij. The operation, part of the ongoing “Ghazab lil Haq” campaign, also destroyed large caches of weapons and ammunition. Tarar said the attacks were based on credible intelligence, targeted only the militants, and aimed to prevent the use of Afghan soil for cross‑border terrorism while minimizing civilian casualties. He pledged further updates as the operation continues.",
+      "points": [
+        "19 militants killed in Paktika",
+        "Targets linked to Fitna al Khwarij",
+        "Weapons caches destroyed"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/09/250015393f696b4.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-23T07:10:01+00:00",
+      "time": "12:10 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Pakistan Could Lose $2.8bn in EU Trade Without GSP+",
+      "summary": "FPCCI President Atif Ikram Sheikh warned that Pakistan may lose about $2.8 billion a year in exports to the EU if its GSP+ status ends and the standard GSP regime starts on Jan 1 2027. The country must reapply for GSP+ by Dec 31 2028 and meet 32 conventions instead of 27. Currently 85% of Pakistan’s $9 billion EU exports are duty‑free; under standard GSP tariffs would rise from 1.3% to 8.5%, adding $644 million in duties. Textiles and clothing, which make up 95% of the loss, could see sales fall dramatically, with Germany, Spain and France accounting for over half of the lost market. The EU‑India free‑trade deal and Bangladesh’s duty‑free status increase competition, while China, Bangladesh and Turkey could each capture about 13% of the displaced sales. The Federal Board of Revenue will begin upgrading its faceless customs system in January to improve trade processing.",
+      "points": [
+        "$2.8 bn annual export loss if GSP+ ends",
+        "Standard GSP tariffs rise to 8.5% from 1.3%",
+        "Textiles/clothing account for 95% of loss",
+        "FBR customs upgrade starts Jan"
+      ],
+      "why": "Why it matters: Losing GSP+ could sharply cut Pakistan’s EU trade, hurting the textile sector and overall export earnings.",
+      "image": "https://i.dawn.com/large/2026/08/0607280213994aa.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-23T04:03:50+00:00",
+      "time": "9:03 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "IMF Says Governance Reform Could Boost Pakistan GDP",
+      "summary": "The International Monetary Fund urged Pakistan to adopt three key reforms—better governance, trade openness, and reduced regulatory burdens—to raise its per‑capita GDP growth from the 1.6% average of the past 25 years toward the 3‑5% range of peers like Bangladesh, India and Vietnam. The IMF report notes that investment has fallen from 14.8% to 12.6% of GDP and potential output growth slowed to 3.1% in 2021‑25. It estimates that combined reforms could lift investment by 7‑11% and real exports by 5‑6%, helping the economy reach about 4.5% potential growth in the next decade. Strengthening governance is highlighted as the most critical step to unlock higher growth and living standards.",
+      "points": [
+        "Governance, trade, regulation reforms needed",
+        "Investment could rise 7‑11%, exports 5‑6%",
+        "Potential growth may reach 4.5% in decade"
+      ],
+      "why": "Why it matters: Implementing these reforms could significantly improve Pakistan’s economic performance and living standards.",
+      "image": "https://i.dawn.com/large/2026/10/01073946c7b4952.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Khaleeq Kiani",
+      "published": "2026-12-23T04:56:08+00:00",
+      "time": "9:56 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 7,
+      "headline": "Pakistan and Russia Expand Security and Economic Cooperation",
+      "summary": "Russia and Pakistan deepened ties by signing an intergovernmental readmission agreement and memorandums on transnational crime and emergency response during Prime Minister Shehbaz Sharif’s visit to Moscow. The deals are part of 16 bilateral documents and aim to improve law‑enforcement coordination. Economic cooperation also grew, with projects such as restoring Pakistan Steel Mills, launching freight rail services, and creating a joint insulin plant. Russia highlighted its role as a major wheat supplier, pledging continued shipments to Pakistan and other Global South nations. The ambassador reiterated Moscow’s support for a diplomatic solution to the Ukraine conflict and invited Pakistan to join a Eurasian charter promoting diversity and multipolarity.",
+      "points": [
+        "New agreements on crime, readmission, emergencies",
+        "Projects: steel mill, rail freight, insulin plant",
+        "Russia to keep supplying wheat to Pakistan"
+      ],
+      "why": "Why it matters: Strengthened security and economic links with Russia could boost Pakistan’s infrastructure, health sector and food security.",
+      "image": "https://i.dawn.com/large/2026/12/23112241cdb6224.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053155/pakistan-russia-deepen-security-and-economic-ties"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Jamal Shahid",
+      "published": "2026-12-23T06:23:22+00:00",
+      "time": "11:23 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Sindh CM Approves Rs310m for Tharparkar RO Plants",
+      "summary": "Chief Minister Syed Murad Ali Shah approved Rs310 million to restore, rehabilitate and maintain reverse osmosis plants in Tharparkar. Rs240 million will fund two major RO plants, while Rs70 million will cover upkeep of 300 smaller plants. He ordered the public health engineering department to fully operate the 2‑million‑gallon‑per‑day Mithi mega plant, hand the Islamkot plant to the Thar Foundation, and seek a partner for 50 other plants. The goal is to ensure safe drinking water for the desert district’s 650,000 residents.",
+      "points": [
+        "Rs310m approved for RO plant work",
+        "Rs240m for two major plants, Rs70m for 300 plants",
+        "Mithi plant needs 12 bores restored to meet 1.4m gallons daily"
+      ],
+      "why": "Why it matters: Reliable water supply is essential for health and daily life in Tharparkar's arid region.",
+      "image": "https://i.dawn.com/large/2026/10/11083638671d61f.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053074/sindh-cm-murad-approves-rs310m-for-restoring-maintaining-ro-plants-in-tharparkar"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647000/rs310m-allocated-for-tharparkar-ro-plants"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Tahir Siddiqui",
+      "published": "2026-12-23T04:48:37+00:00",
+      "time": "9:48 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 6,
+      "headline": "Pakistan, Oman Seek Industrial Partnerships and Trade Boost",
+      "summary": "Pakistan’s commerce minister Jam Kamal Khan and Oman’s OPAZ chairman Qais bin Mohammed Al Yousef met in Muscat to discuss industrial cooperation. They reviewed Oman’s special economic zones, where about 78‑80% of manufacturing occurs, and identified six priority clusters such as agriculture, mining, logistics, green energy, food security and automotive. Both sides agreed to improve port and dry‑port links, explore joint projects, and attract investment to strengthen manufacturing and increase bilateral trade. The talks aim to turn long‑standing diplomatic ties into concrete economic outcomes.",
+      "points": [
+        "Oman’s SEZs host 78‑80% of its manufacturing",
+        "Six priority clusters highlighted for cooperation",
+        "Goal: better port links and joint industrial projects"
+      ],
+      "why": "Why it matters: Enhanced cooperation could boost trade, create jobs and diversify both economies.",
+      "image": "https://i.brecorder.com/large/2026/12/231028358238f60.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40454939/pakistan-oman-to-explore-industrial-partnerships-and-boost-manufacturing"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-23T05:29:52+00:00",
+      "time": "10:29 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "WAPDA Workers Warn Privatization May Worsen Power Crisis",
+      "summary": "The All Pakistan WAPDA Hydro Electric Workers Union, led by General Secretary Khurshid Ahmad, opposed plans to privatize profitable electricity firms. The union warned that privatization could raise tariffs, hurt industry and cause job losses, arguing the public sector remains a vital national asset. Ahmad claimed private firms receive about Rs2,500 billion yearly in capacity payments without delivering power. He urged the prime minister and Energy Ministry to keep the sector public and improve management instead, stressing workers’ safety and consumer interests.",
+      "points": [
+        "Union says private firms get Rs2,500bn in payments",
+        "Privatization could raise electricity prices",
+        "Calls for better public‑sector management"
+      ],
+      "why": "Why it matters: Power sector changes could affect electricity costs and reliability for businesses and households.",
+      "image": "https://i.dawn.com/large/2026/01/695d763cdbd24.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053130/privatisation-to-aggravate-power-crisis-warn-wapda-workers"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "The Newspaper's Staff Reporter",
+      "published": "2026-12-23T04:47:13+00:00",
+      "time": "9:47 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Punjab assembly debate on sugarcane crisis ends without quorum",
+      "summary": "On Tuesday the Punjab assembly held a debate on the sugarcane growers' crisis after the opposition requisitioned the session. Opposition leader Moeen Riaz Qureshi accused the government of ignoring farmers, noting blocked roads in south Punjab districts and the province’s role in food security. Treasury member Rao Kashif said the current support price of Rs425 per maund was too low and called for an increase. The speaker warned the opposition also failed to bring its 34 members, costing Rs60 million, and adjourned the meeting after quorum could not be met. Both sides were asked to submit proposals to resolve the growers' problems.",
+      "points": [
+        "Rs425 per maund support price deemed inadequate",
+        "34 opposition members absent",
+        "Session cost Rs60 million"
+      ],
+      "why": "Why it matters: The deadlock leaves sugarcane farmers without immediate relief and highlights political gridlock affecting Punjab’s food security.",
+      "image": "https://i.dawn.com/large/2026/06/22214442de6bb17.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053212/punjab-assembly-debate-on-sugarcane-crisis-remains-inconclusive-amid-quorum-blues"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-23T04:42:24+00:00",
+      "time": "9:42 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "UN Security Council backs Catherine Pollard as interim Secretary‑General",
+      "summary": "The UN Security Council on Monday adopted Resolution 2846 by acclamation, recommending that the General Assembly appoint Catherine Pollard of Guyana as caretaker Secretary‑General for two months, from 1 January to 28 February 2027. Pollard, a longtime UN official who currently serves as Under‑Secretary‑General for Management Strategy, Policy and Compliance, will lead the organization during the transition while the council continues its search for a permanent successor to António Guterres, whose term ends 31 December 2026. The caretaker role excludes her from future consideration for the permanent post. The recommendation now goes to the 193‑member General Assembly for approval.",
+      "points": [
+        "Pollard’s interim term: 1 Jan–28 Feb 2027",
+        "Guterres’ term ends 31 Dec 2026",
+        "Resolution 2846 adopted by acclamation"
+      ],
+      "why": "Why it matters: The appointment ensures continuous UN leadership during a critical transition and signals ongoing deadlock over a permanent successor.",
+      "image": "https://i.tribune.com.pk/media/images/image-2026-12-22t224437-7381797961529-0/image-2026-12-22t224437-7381797961529-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053169/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2646902/un-security-council-picks-top-official-pollard-as-interim-un-chief"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Anwar Iqbal",
+      "published": "2026-12-23T04:33:33+00:00",
+      "time": "9:33 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "China warns of countermeasures after US chip export restrictions",
+      "summary": "China accused the United States on Tuesday of breaching international trade rules and warned it will take \"countermeasures\" after US lawmakers passed a package of bills tightening export controls on AI‑critical chips. The legislation, including the CHIP Security Act, would require exporters to verify chip locations and report diversions, and comes after a scandal involving Nvidia’s CEO and a suspected Chinese spy. China’s commerce ministry called the measures \"egregious\" and said they undermine the global trade order. The bills now await President Donald Trump’s signature or veto, while a fragile US‑China trade truce set to expire on 10 January remains at risk.",
+      "points": [
+        "CHIP Security Act requires export location verification",
+        "Legislation pending Trump’s signature or veto",
+        "US‑China trade truce expires 10 Jan"
+      ],
+      "why": "Why it matters: The new restrictions could spark a trade escalation, affecting global chip supply chains and the already tense US‑China relationship.",
+      "image": "https://i.dawn.com/large/2025/08/101313374b9df21.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053176/china-warns-us-of-countermeasures-over-new-chip-restrictions"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-23T04:20:36+00:00",
+      "time": "9:20 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "Israeli Raid Hits Balata Camp, Dismantles Settler Outpost",
+      "summary": "On Tuesday Israeli forces launched a pre‑dawn raid on the Balata refugee camp near Nablus, arresting dozens of residents and searching homes. The military said the operation targeted terrorism. Two men, aged 61 and 51, were beaten and taken to hospital. The raid was described as the largest in years by camp officials. In the same night security forces dismantled an unauthorised settler outpost in Area A, arresting eight settlers, seizing two vehicles and removing the structures. Angry settlers later burned tyres and blocked a highway near Sinjil before police cleared them.",
+      "points": [
+        "Dozens arrested in Balata camp pre‑dawn raid",
+        "Eight settlers arrested and two vehicles seized",
+        "Operation called largest in years by camp officials",
+        "Settlers burned tyres and blocked highway near Sinjil"
+      ],
+      "why": "Why it matters: Shows Israel’s simultaneous crackdown on Palestinian militants and extremist settlers, heightening tensions in the West Bank.",
+      "image": "https://i.dawn.com/large/2026/12/22192222606df0e.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053047/israeli-forces-arrest-dozens-in-raid-at-west-bank-refugee-camp-dismantle-settler-outpost"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-22T14:35:43+00:00",
+      "time": "7:35 PM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Pakistan’s Brain Drain Needs More Than a Retention Policy",
+      "summary": "The Senate resolution warned that 1.87 million Pakistanis have registered for work abroad in three years, a number larger than the population of 47 countries. Most are labourers, but tens of thousands of professionals, including doctors, are leaving, threatening health, technology and economic growth. While remittances reached $41.6 billion last fiscal year, the editorial argues that a National Talent Retention and Engagement Policy cannot succeed while the state erodes legal protections and ignores why citizens flee. Better pay, career prospects and a trustworthy judiciary are needed to keep talent at home.",
+      "points": [
+        "Emigration of 1.87 million workers in three years",
+        "Remittances $41.6 bn but talent loss harms health and tech",
+        "Retention policy alone cannot work without rule of law"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053180/exodus"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-23T02:03:48+00:00",
+      "time": "7:03 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Lahore’s Smog Threatens Health Beyond Lungs",
+      "summary": "Eight volunteers walked 80 minutes along Lahore’s Mall Road and showed more dark specks on their red blood cells afterward, especially those without masks, though the particles were not identified. The WHO notes that outdoor air pollution causes most heart disease and stroke deaths worldwide. Lahore’s average fine‑particle concentration last year was nearly 18 times the WHO guideline, and the province’s 2024 smog mitigation plan remains largely unimplemented. The editorial calls for better monitoring, functional health facilities, employer‑provided masks, shorter outdoor shifts and strict enforcement of emission standards to protect residents.",
+      "points": [
+        "Volunteers showed more blood cell specks after 80‑minute walk",
+        "Lahore PM2.5 18× WHO limit last year",
+        "State’s smog plan largely unimplemented"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053179/smogs-imprint"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-23T02:03:48+00:00",
+      "time": "7:03 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Pak-Iran trade amid a host of problems",
+      "summary": "The writer argues that Pakistan’s suspension of trade with Iran highlights a long‑standing gap between diplomatic promises and real commerce. Despite recent meetings pledging a $10 billion trade target and a free‑trade agreement, trade has stayed below $1 billion for two decades, with Pakistan importing far more than it exports. Past agreements—including the 2004 preferential deal, the 2021 barter pact, and the 2023 barter framework—have been poorly implemented, and border markets have yielded little benefit. The writer says both nations should focus on opening new land, sea and air routes and expanding barter transactions rather than repeating unproductive talks.",
+      "points": [
+        "Trade under $1 billion for 20 years",
+        "2024 suspension despite $10 billion target",
+        "Multiple agreements remain largely unused"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/230307037c05cbe.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053189/pak-iran-trade-amid-a-host-of-problems"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-23T02:03:39+00:00",
+      "time": "7:03 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "The peace of the weak",
+      "summary": "The writer argues that former President Donald Trump’s suggestion to reshape Ukraine’s borders as part of a peace deal mirrors Eqbal Ahmad’s warning about “peace of the weak,” where weaker parties accept vague agreements that sacrifice true sovereignty. Ahmad said the Oslo Accords left the Palestinians with only limited authority. Applying this view, the writer warns that a deal forced on Ukraine would not guarantee lasting peace and that the United States should strengthen Kyiv’s bargaining power instead of seeking a quick settlement that serves U.S. political aims.",
+      "points": [
+        "Trump’s border idea risks weak‑state sovereignty",
+        "Ahmad warned such deals limit real independence",
+        "US should boost Ukraine’s leverage, not dictate terms"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053187/the-peace-of-the-weak"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-23T02:03:39+00:00",
+      "time": "7:03 AM",
+      "n": 17
+    }
+  ]
+}

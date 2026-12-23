@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Wednesday, 23 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Wednesday, 23 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>226</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-23.html" selected>Today's edition</option><option value="../archive/2026-12-22.html" >2026-12-22</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Huraira: I said, &#34;O Allah&#39;s Messenger (ﷺ)! Who will be the luckiest person who will gain your intercession on the Day of Resurrection?&#34; The Prophet (ﷺ) said, &#34;O Abu Huraira! I have thought that none will ask me about this Hadith before you, as I know your longing for the (learning of) Hadiths. The luckiest person who will have my intercession on the Day of Resurrection will be the one who said, &#39;None has the right to be worshipped but Allah,&#39; sincerely from the bottom of his heart.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6570 · Book 81, Hadith 158<a href="https://sunnah.com/bukhari:6570" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Society">Society</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/09/180731003ccad1f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Politics
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Pakistan rejects India&#39;s unilateral changes to Kashmir delimitation</h2>
+          <p class="sum">Pakistan&#39;s Foreign Office on Tuesday said it completely rejects three new Indian laws that change electoral boundaries and increase seats in Jammu and Kashmir. The bills – the 132nd constitutional amendment, the Delimitation Bill 2026 and the Union Territories Laws Amendment 2026 – were signed by India’s president on Dec 12 after passing parliament on Dec 1 and Dec 3. Pakistan argues that Kashmir is an internationally disputed territory under UN resolutions and that no unilateral Indian action can alter its status or the Kashmiri right to self‑determination. Islamabad warned India not to take further steps and pledged continued diplomatic support for the Kashmiri people.</p>
+<ul class="pts"><li>Three Indian bills signed Dec 12 2024</li><li>Pakistan says Kashmir is UN‑disputed territory</li><li>Bills would redraw constituencies after 20 years</li></ul>
+<p class="why">Why it matters: The rejection highlights ongoing tension over Kashmir’s status and could affect regional diplomatic relations.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053059/pakistan-rejects-indias-unilateral-legislative-changes-on-delimitation-in-occupied-kashmir" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646982/pakistan-rejects-indias-iiojk-delimitation-law" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/696162-pakistan-rejects-indias-unilateral-legislative-amendments-concerning-iiojk" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 1:10 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2216342268a243f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Security
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Pakistan says it may respond militarily or diplomatically to Reko Diq attack</h2>
+          <p class="sum">Defence Minister Khawaja Asif told reporters on Tuesday that Pakistan reserves the right to answer the Dec 4‑5 terrorist attack on the Reko Diq copper‑gold mine, using either military force or diplomatic channels. He said evidence presented by the military and foreign secretary links India and Afghanistan to the attack, which killed eight people and led to a day‑long operation that killed seven terrorists and a soldier. Pakistan already carried out a precision airstrike in Afghanistan’s Nimroz province, killing 37 suspects tied to the attack. Asif said Islamabad will also raise the issue of state‑sponsored terrorism before the international community.</p>
+<ul class="pts"><li>Attack killed 8, including 5 Pakistanis</li><li>Pakistan claims India, Afghanistan involvement</li><li>Airstrike in Nimroz killed 37 suspects</li></ul>
+<p class="why">Why it matters: The statement signals possible escalation and international lobbying over cross‑border terrorism.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053034/reko-diq-attack-asif-says-pakistan-reserves-the-right-to-respond-with-both-military-and-diplomatic-options-available" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646980/asif-says-military-diplomatic-options-open-over-reko-diq-attack" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.dawn.com/news/2053025/all-those-involved-in-reko-diq-attack-will-be-fully-accounted-for-vows-militarys-top-brass" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053181/reko-diq-questions" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">4 reports combined</span>
+  <span>· 8:51 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/09/250015393f696b4.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Security
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan strikes terrorist hideouts in Afghanistan&#39;s Paktika province</h2>
+          <p class="sum">Information Minister Attaullah Tarar announced on Thursday that Pakistan conducted precision strikes against terrorist camps in Afghanistan’s Paktika province, killing about 19 militants from the banned Tehreek‑i‑Taliban Pakistan, which the state calls Fitna al Khwarij. The operation, part of the ongoing “Ghazab lil Haq” campaign, also destroyed large caches of weapons and ammunition. Tarar said the attacks were based on credible intelligence, targeted only the militants, and aimed to prevent the use of Afghan soil for cross‑border terrorism while minimizing civilian casualties. He pledged further updates as the operation continues.</p>
+<ul class="pts"><li>19 militants killed in Paktika</li><li>Targets linked to Fitna al Khwarij</li><li>Weapons caches destroyed</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053227/pakistan-strikes-terrorist-camps-hideouts-in-afghanistans-paktika" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 12:10 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/08/0607280213994aa.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Could Lose $2.8bn in EU Trade Without GSP+</h2>
+          <p class="sum">FPCCI President Atif Ikram Sheikh warned that Pakistan may lose about $2.8 billion a year in exports to the EU if its GSP+ status ends and the standard GSP regime starts on Jan 1 2027. The country must reapply for GSP+ by Dec 31 2028 and meet 32 conventions instead of 27. Currently 85% of Pakistan’s $9 billion EU exports are duty‑free; under standard GSP tariffs would rise from 1.3% to 8.5%, adding $644 million in duties. Textiles and clothing, which make up 95% of the loss, could see sales fall dramatically, with Germany, Spain and France accounting for over half of the lost market. The EU‑India free‑trade deal and Bangladesh’s duty‑free status increase competition, while China, Bangladesh and Turkey could each capture about 13% of the displaced sales. The Federal Board of Revenue will begin upgrading its faceless customs system in January to improve trade processing.</p>
+<ul class="pts"><li>$2.8 bn annual export loss if GSP+ ends</li><li>Standard GSP tariffs rise to 8.5% from 1.3%</li><li>Textiles/clothing account for 95% of loss</li><li>FBR customs upgrade starts Jan</li></ul>
+<p class="why">Why it matters: Losing GSP+ could sharply cut Pakistan’s EU trade, hurting the textile sector and overall export earnings.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053161/pakistan-risks-losing-28bn-in-eu-exports-without-gsp-fpcci" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:03 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/01073946c7b4952.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>IMF Says Governance Reform Could Boost Pakistan GDP</h2>
+          <p class="sum">The International Monetary Fund urged Pakistan to adopt three key reforms—better governance, trade openness, and reduced regulatory burdens—to raise its per‑capita GDP growth from the 1.6% average of the past 25 years toward the 3‑5% range of peers like Bangladesh, India and Vietnam. The IMF report notes that investment has fallen from 14.8% to 12.6% of GDP and potential output growth slowed to 3.1% in 2021‑25. It estimates that combined reforms could lift investment by 7‑11% and real exports by 5‑6%, helping the economy reach about 4.5% potential growth in the next decade. Strengthening governance is highlighted as the most critical step to unlock higher growth and living standards.</p>
+<ul class="pts"><li>Governance, trade, regulation reforms needed</li><li>Investment could rise 7‑11%, exports 5‑6%</li><li>Potential growth may reach 4.5% in decade</li></ul>
+<p class="why">Why it matters: Implementing these reforms could significantly improve Pakistan’s economic performance and living standards.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053162/governance-reform-offers-biggest-gdp-gains-imf" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053204/imf-says-governance-reforms-offer-biggest-gdp-gains-for-pakistan" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/23112241cdb6224.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Diplomacy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan and Russia Expand Security and Economic Cooperation</h2>
+          <p class="sum">Russia and Pakistan deepened ties by signing an intergovernmental readmission agreement and memorandums on transnational crime and emergency response during Prime Minister Shehbaz Sharif’s visit to Moscow. The deals are part of 16 bilateral documents and aim to improve law‑enforcement coordination. Economic cooperation also grew, with projects such as restoring Pakistan Steel Mills, launching freight rail services, and creating a joint insulin plant. Russia highlighted its role as a major wheat supplier, pledging continued shipments to Pakistan and other Global South nations. The ambassador reiterated Moscow’s support for a diplomatic solution to the Ukraine conflict and invited Pakistan to join a Eurasian charter promoting diversity and multipolarity.</p>
+<ul class="pts"><li>New agreements on crime, readmission, emergencies</li><li>Projects: steel mill, rail freight, insulin plant</li><li>Russia to keep supplying wheat to Pakistan</li></ul>
+<p class="why">Why it matters: Strengthened security and economic links with Russia could boost Pakistan’s infrastructure, health sector and food security.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053155/pakistan-russia-deepen-security-and-economic-ties" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:23 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/11083638671d61f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Sindh CM Approves Rs310m for Tharparkar RO Plants</h2>
+          <p class="sum">Chief Minister Syed Murad Ali Shah approved Rs310 million to restore, rehabilitate and maintain reverse osmosis plants in Tharparkar. Rs240 million will fund two major RO plants, while Rs70 million will cover upkeep of 300 smaller plants. He ordered the public health engineering department to fully operate the 2‑million‑gallon‑per‑day Mithi mega plant, hand the Islamkot plant to the Thar Foundation, and seek a partner for 50 other plants. The goal is to ensure safe drinking water for the desert district’s 650,000 residents.</p>
+<ul class="pts"><li>Rs310m approved for RO plant work</li><li>Rs240m for two major plants, Rs70m for 300 plants</li><li>Mithi plant needs 12 bores restored to meet 1.4m gallons daily</li></ul>
+<p class="why">Why it matters: Reliable water supply is essential for health and daily life in Tharparkar&#39;s arid region.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053074/sindh-cm-murad-approves-rs310m-for-restoring-maintaining-ro-plants-in-tharparkar" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2647000/rs310m-allocated-for-tharparkar-ro-plants" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:48 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/231028358238f60.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Diplomacy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan, Oman Seek Industrial Partnerships and Trade Boost</h2>
+          <p class="sum">Pakistan’s commerce minister Jam Kamal Khan and Oman’s OPAZ chairman Qais bin Mohammed Al Yousef met in Muscat to discuss industrial cooperation. They reviewed Oman’s special economic zones, where about 78‑80% of manufacturing occurs, and identified six priority clusters such as agriculture, mining, logistics, green energy, food security and automotive. Both sides agreed to improve port and dry‑port links, explore joint projects, and attract investment to strengthen manufacturing and increase bilateral trade. The talks aim to turn long‑standing diplomatic ties into concrete economic outcomes.</p>
+<ul class="pts"><li>Oman’s SEZs host 78‑80% of its manufacturing</li><li>Six priority clusters highlighted for cooperation</li><li>Goal: better port links and joint industrial projects</li></ul>
+<p class="why">Why it matters: Enhanced cooperation could boost trade, create jobs and diversify both economies.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40454939/pakistan-oman-to-explore-industrial-partnerships-and-boost-manufacturing" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 10:29 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/01/695d763cdbd24.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>WAPDA Workers Warn Privatization May Worsen Power Crisis</h2>
+          <p class="sum">The All Pakistan WAPDA Hydro Electric Workers Union, led by General Secretary Khurshid Ahmad, opposed plans to privatize profitable electricity firms. The union warned that privatization could raise tariffs, hurt industry and cause job losses, arguing the public sector remains a vital national asset. Ahmad claimed private firms receive about Rs2,500 billion yearly in capacity payments without delivering power. He urged the prime minister and Energy Ministry to keep the sector public and improve management instead, stressing workers’ safety and consumer interests.</p>
+<ul class="pts"><li>Union says private firms get Rs2,500bn in payments</li><li>Privatization could raise electricity prices</li><li>Calls for better public‑sector management</li></ul>
+<p class="why">Why it matters: Power sector changes could affect electricity costs and reliability for businesses and households.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053130/privatisation-to-aggravate-power-crisis-warn-wapda-workers" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:47 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/06/22214442de6bb17.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Punjab assembly debate on sugarcane crisis ends without quorum</h2>
+          <p class="sum">On Tuesday the Punjab assembly held a debate on the sugarcane growers&#39; crisis after the opposition requisitioned the session. Opposition leader Moeen Riaz Qureshi accused the government of ignoring farmers, noting blocked roads in south Punjab districts and the province’s role in food security. Treasury member Rao Kashif said the current support price of Rs425 per maund was too low and called for an increase. The speaker warned the opposition also failed to bring its 34 members, costing Rs60 million, and adjourned the meeting after quorum could not be met. Both sides were asked to submit proposals to resolve the growers&#39; problems.</p>
+<ul class="pts"><li>Rs425 per maund support price deemed inadequate</li><li>34 opposition members absent</li><li>Session cost Rs60 million</li></ul>
+<p class="why">Why it matters: The deadlock leaves sugarcane farmers without immediate relief and highlights political gridlock affecting Punjab’s food security.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053212/punjab-assembly-debate-on-sugarcane-crisis-remains-inconclusive-amid-quorum-blues" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/image-2026-12-22t224437-7381797961529-0/image-2026-12-22t224437-7381797961529-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>UN Security Council backs Catherine Pollard as interim Secretary‑General</h2>
+          <p class="sum">The UN Security Council on Monday adopted Resolution 2846 by acclamation, recommending that the General Assembly appoint Catherine Pollard of Guyana as caretaker Secretary‑General for two months, from 1 January to 28 February 2027. Pollard, a longtime UN official who currently serves as Under‑Secretary‑General for Management Strategy, Policy and Compliance, will lead the organization during the transition while the council continues its search for a permanent successor to António Guterres, whose term ends 31 December 2026. The caretaker role excludes her from future consideration for the permanent post. The recommendation now goes to the 193‑member General Assembly for approval.</p>
+<ul class="pts"><li>Pollard’s interim term: 1 Jan–28 Feb 2027</li><li>Guterres’ term ends 31 Dec 2026</li><li>Resolution 2846 adopted by acclamation</li></ul>
+<p class="why">Why it matters: The appointment ensures continuous UN leadership during a critical transition and signals ongoing deadlock over a permanent successor.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053169/un-security-council-recommends-catherine-pollard-as-caretaker-secretary-general" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2646902/un-security-council-picks-top-official-pollard-as-interim-un-chief" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:33 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/08/101313374b9df21.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>China warns of countermeasures after US chip export restrictions</h2>
+          <p class="sum">China accused the United States on Tuesday of breaching international trade rules and warned it will take &#34;countermeasures&#34; after US lawmakers passed a package of bills tightening export controls on AI‑critical chips. The legislation, including the CHIP Security Act, would require exporters to verify chip locations and report diversions, and comes after a scandal involving Nvidia’s CEO and a suspected Chinese spy. China’s commerce ministry called the measures &#34;egregious&#34; and said they undermine the global trade order. The bills now await President Donald Trump’s signature or veto, while a fragile US‑China trade truce set to expire on 10 January remains at risk.</p>
+<ul class="pts"><li>CHIP Security Act requires export location verification</li><li>Legislation pending Trump’s signature or veto</li><li>US‑China trade truce expires 10 Jan</li></ul>
+<p class="why">Why it matters: The new restrictions could spark a trade escalation, affecting global chip supply chains and the already tense US‑China relationship.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053176/china-warns-us-of-countermeasures-over-new-chip-restrictions" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:20 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/22192222606df0e.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Israeli Raid Hits Balata Camp, Dismantles Settler Outpost</h2>
+          <p class="sum">On Tuesday Israeli forces launched a pre‑dawn raid on the Balata refugee camp near Nablus, arresting dozens of residents and searching homes. The military said the operation targeted terrorism. Two men, aged 61 and 51, were beaten and taken to hospital. The raid was described as the largest in years by camp officials. In the same night security forces dismantled an unauthorised settler outpost in Area A, arresting eight settlers, seizing two vehicles and removing the structures. Angry settlers later burned tyres and blocked a highway near Sinjil before police cleared them.</p>
+<ul class="pts"><li>Dozens arrested in Balata camp pre‑dawn raid</li><li>Eight settlers arrested and two vehicles seized</li><li>Operation called largest in years by camp officials</li><li>Settlers burned tyres and blocked highway near Sinjil</li></ul>
+<p class="why">Why it matters: Shows Israel’s simultaneous crackdown on Palestinian militants and extremist settlers, heightening tensions in the West Bank.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053047/israeli-forces-arrest-dozens-in-raid-at-west-bank-refugee-camp-dismantle-settler-outpost" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:35 PM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Pakistan’s Brain Drain Needs More Than a Retention Policy</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The Senate resolution warned that 1.87 million Pakistanis have registered for work abroad in three years, a number larger than the population of 47 countries. Most are labourers, but tens of thousands of professionals, including doctors, are leaving, threatening health, technology and economic growth. While remittances reached $41.6 billion last fiscal year, the editorial argues that a National Talent Retention and Engagement Policy cannot succeed while the state erodes legal protections and ignores why citizens flee. Better pay, career prospects and a trustworthy judiciary are needed to keep talent at home.</p>
+<ul class="pts"><li>Emigration of 1.87 million workers in three years</li><li>Remittances $41.6 bn but talent loss harms health and tech</li><li>Retention policy alone cannot work without rule of law</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053180/exodus" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:03 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Lahore’s Smog Threatens Health Beyond Lungs</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">Eight volunteers walked 80 minutes along Lahore’s Mall Road and showed more dark specks on their red blood cells afterward, especially those without masks, though the particles were not identified. The WHO notes that outdoor air pollution causes most heart disease and stroke deaths worldwide. Lahore’s average fine‑particle concentration last year was nearly 18 times the WHO guideline, and the province’s 2024 smog mitigation plan remains largely unimplemented. The editorial calls for better monitoring, functional health facilities, employer‑provided masks, shorter outdoor shifts and strict enforcement of emission standards to protect residents.</p>
+<ul class="pts"><li>Volunteers showed more blood cell specks after 80‑minute walk</li><li>Lahore PM2.5 18× WHO limit last year</li><li>State’s smog plan largely unimplemented</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053179/smogs-imprint" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:03 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/230307037c05cbe.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Pak-Iran trade amid a host of problems</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that Pakistan’s suspension of trade with Iran highlights a long‑standing gap between diplomatic promises and real commerce. Despite recent meetings pledging a $10 billion trade target and a free‑trade agreement, trade has stayed below $1 billion for two decades, with Pakistan importing far more than it exports. Past agreements—including the 2004 preferential deal, the 2021 barter pact, and the 2023 barter framework—have been poorly implemented, and border markets have yielded little benefit. The writer says both nations should focus on opening new land, sea and air routes and expanding barter transactions rather than repeating unproductive talks.</p>
+<ul class="pts"><li>Trade under $1 billion for 20 years</li><li>2024 suspension despite $10 billion target</li><li>Multiple agreements remain largely unused</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053189/pak-iran-trade-amid-a-host-of-problems" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:03 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>The peace of the weak</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that former President Donald Trump’s suggestion to reshape Ukraine’s borders as part of a peace deal mirrors Eqbal Ahmad’s warning about “peace of the weak,” where weaker parties accept vague agreements that sacrifice true sovereignty. Ahmad said the Oslo Accords left the Palestinians with only limited authority. Applying this view, the writer warns that a deal forced on Ukraine would not guarantee lasting peace and that the United States should strengthen Kyiv’s bargaining power instead of seeking a quick settlement that serves U.S. political aims.</p>
+<ul class="pts"><li>Trump’s border idea risks weak‑state sovereignty</li><li>Ahmad warned such deals limit real independence</li><li>US should boost Ukraine’s leverage, not dictate terms</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053187/the-peace-of-the-weak" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:03 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Pakistan rejects India&#39;s unilateral changes to Kashmir delimitation</a><a href="#s2"><b>2</b>Pakistan says it may respond militarily or diplomatically to Reko Diq attack</a><a href="#s3"><b>3</b>Pakistan strikes terrorist hideouts in Afghanistan&#39;s Paktika province</a><a href="#s4"><b>4</b>Pakistan Could Lose $2.8bn in EU Trade Without GSP+</a><a href="#s5"><b>5</b>IMF Says Governance Reform Could Boost Pakistan GDP</a><a href="#s6"><b>6</b>Pakistan and Russia Expand Security and Economic Cooperation</a><a href="#s7"><b>7</b>Sindh CM Approves Rs310m for Tharparkar RO Plants</a><a href="#s8"><b>8</b>Pakistan, Oman Seek Industrial Partnerships and Trade Boost</a><a href="#s9"><b>9</b>WAPDA Workers Warn Privatization May Worsen Power Crisis</a><a href="#s10"><b>10</b>Punjab assembly debate on sugarcane crisis ends without quorum</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>UN Security Council backs Catherine Pollard as interim Secretary‑General</a><a href="#s12"><b>12</b>China warns of countermeasures after US chip export restrictions</a><a href="#s13"><b>13</b>Israeli Raid Hits Balata Camp, Dismantles Settler Outpost</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Pakistan’s Brain Drain Needs More Than a Retention Policy</a><a href="#s15"><b>15</b>Lahore’s Smog Threatens Health Beyond Lungs</a><a href="#s16"><b>16</b>Pak-Iran trade amid a host of problems</a><a href="#s17"><b>17</b>The peace of the weak</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>226</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:18 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
