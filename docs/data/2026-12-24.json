@@ -1,0 +1,491 @@
+{
+  "date": "2026-12-24",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 227,
+    "unique": 188,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 15,
+    "read_min": 9
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6086",
+    "book": 78,
+    "in_book": 114,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated `Abdullah bin `Umar: When Allah's Apostle was in Ta'if (trying to conquer it), he said to his companions, \"Tomorrow we will return (to Medina), if Allah wills.\" Some of the companions of Allah's Messenger (ﷺ) said, \"We will not leave till we conquer it.\" The Prophet (ﷺ) said, \"Therefore, be ready to fight tomorrow.\" On the following day, they (Muslims) fought fiercely (with the people of Ta'if) and suffered many wounds. Then Allah's Messenger (ﷺ) said, \"Tomorrow we will return (to Medina), if Allah wills.\" His companions kept quiet this time. Allah's Messenger (ﷺ) then smiled.",
+    "url": "https://sunnah.com/bukhari:6086",
+    "reference": "Sahih al-Bukhari 6086",
+    "in_book_ref": "Book 78, Hadith 114"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 9,
+      "headline": "US and China Extend Trade Truce Amid Chip Tensions",
+      "summary": "The United States and China agreed on December 23, 2026 to extend their trade truce for six months, now running until July 10, 2027. The pact, first made in Busan in October 2025, caps tariffs and keeps Chinese supplies of critical minerals flowing to the US. Treasury Secretary Scott Bessent and Trade Representative Jamieson Greer announced the extension, saying it avoids economic disruption while the US works to revive its chip industry. China confirmed the move and said both sides will keep communication through a trade consultation mechanism. However, China may impose new rare‑earth export controls if President Trump signs a bill limiting advanced AI chip exports, raising the risk of retaliatory measures.",
+      "points": [
+        "Extension runs to July 10, 2027",
+        "Original pact signed in Busan, Oct 2025",
+        "Tariffs capped, critical minerals supply maintained",
+        "Potential rare‑earth ban if US chip bill signed"
+      ],
+      "why": "Why it matters: The extension stabilizes trade while looming chip restrictions could spark a new round of US‑China economic conflict.",
+      "image": "https://i.tribune.com.pk/media/images/befunky-photo1798091865-0/befunky-photo1798091865-0.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647195/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455144/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455139/us-china-trade-truce-lends-christmas-lift-to-stocks"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 4,
+      "writer": "",
+      "published": "2026-12-24T06:03:55+00:00",
+      "time": "11:03 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Pakistan Approves Nine Development Projects Worth Over Rs344bn",
+      "summary": "Pakistan's National Economic Council executive committee approved nine development projects on Wednesday, with a total estimated cost exceeding Rs344 billion. Deputy Prime Minister Ishaq Dar led the meeting and urged timely execution to avoid cost overruns, emphasizing coordination across ministries and provinces. Projects include a Rs36 bn education upgrade in Khyber Pakhtunkhwa, a Rs69.893 bn Pehur High Level Canal extension funded partly by a $200 million ADB loan, a Rs11 bn hydroelectric station rehabilitation, a Rs17.2 bn highway upgrade on the N‑45 corridor, and an Rs85.342 bn hill‑torrent management scheme backed by ADB and Punjab funds. The initiatives aim to improve education, irrigation, power, transport and disaster resilience.",
+      "points": [
+        "Total cost over Rs344 bn",
+        "Rs69.893 bn canal project with $200 m ADB loan",
+        "Rs85.342 bn hill‑torrent management project",
+        "Rs17.2 bn N‑45 highway upgrade"
+      ],
+      "why": "Why it matters: The projects target critical infrastructure and services, aiming to boost economic growth and public welfare across Pakistan.",
+      "image": "https://i.dawn.com/large/2023/06/280842123a6fd45.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053395/national-economic-council-okays-nine-projects-worth-over-rs344bn"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khaleeq Kiani",
+      "published": "2026-12-24T03:45:36+00:00",
+      "time": "8:45 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 8,
+      "headline": "Pakistan, Saudi Arabia Plan Next Makkah Defence Alliance Meeting",
+      "summary": "Pakistan and Saudi Arabia discussed holding the next Makkah Defence Alliance meeting in the near future during a phone call on December 24, 2026 between Deputy Prime Minister and Foreign Minister Ishaq Dar and Saudi Foreign Minister Prince Faisal bin Farhan. Both sides reaffirmed their commitment to regional peace and to strengthening economic ties through trade and investment. The alliance, formed in August 2023 by Turkey, Saudi Arabia and Pakistan, pledges collective defence against attacks on any member. The conversation followed a recent meeting in Berlin on December 19, where the leaders highlighted the special bond between the two countries and Pakistan's support for Saudi sovereignty amid renewed Houthi attacks.",
+      "points": [
+        "Call on Dec 24, 2026 to schedule next alliance meeting",
+        "Alliance formed Aug 2023 by Turkey, Saudi Arabia, Pakistan",
+        "Leaders met in Berlin Dec 19, 2026",
+        "Discussed deeper trade and investment cooperation"
+      ],
+      "why": "Why it matters: The alliance meeting could shape coordinated security and economic strategies in a volatile Middle‑East region.",
+      "image": "https://i.tribune.com.pk/media/images/untitled-1-recovered1797725760-0/untitled-1-recovered1797725760-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053454/dar-saudi-fm-discuss-convening-of-next-makkah-pact-meeting-fo"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647197/pakistan-saudi-arabia-discuss-convening-next-makkah-defence-alliance-meeting"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696363-pakistan-saudi-arabia-discuss-convening-makkah-pact-meeting-amid-houthi-attacks"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2026-12-24T07:18:09+00:00",
+      "time": "12:18 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 8,
+      "headline": "Security forces kill 20 terrorists in Balochistan operations",
+      "summary": "Security forces said they killed 20 terrorists in intelligence‑based operations in Balochistan’s Harnai and Kech districts between Dec 19 and Dec 21. The attacks targeted members of the banned Tehreek‑i‑Taliban Pakistan, labelled Fitna al Khawarij, with 15 of the dead identified as ex‑Fitna al Khawarij. In Kech, five terrorists linked to Fitna al Hindustan were killed and large caches of weapons, ammunition and 7.55 tonnes of narcotics worth $456 million were seized. Similar clashes in Harnai resulted in more deaths and further seizures. President Zardari and Prime Minister Sharif praised the operations as a major step against foreign‑sponsored terrorism.",
+      "points": [
+        "20 terrorists killed",
+        "15 ex‑Fitna al Khawarij among them",
+        "7.55 tonnes narcotics seized worth $456 million",
+        "Operations took place Dec 19‑21"
+      ],
+      "why": "Why it matters: the strikes demonstrate Pakistan’s effort to eliminate groups it says are backed by India and to curb terrorism and drug trafficking.",
+      "image": "https://i.dawn.com/large/2026/09/1812493683be528.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053238/security-forces-kill-20-terrorists-in-intelligence-based-operations-in-balochistans-harnai-and-kech-ispr"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696226-security-forces-kill-20-india-backed-terrorists-in-balochistan-ibos-ispr"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-23T12:14:20+00:00",
+      "time": "5:14 PM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "PM urges whole‑of‑nation synergy to fight terrorism",
+      "summary": "Prime Minister Shehbaz Sharif visited the National Defence University on Wednesday with senior military and civilian leaders and stressed that defeating terrorism requires seamless coordination of all elements of national power. He highlighted a recent study on internal security challenges and linked the need for a whole‑of‑nation approach to the ongoing war against foreign‑sponsored terrorism, citing the recent Reko Diq mining‑camp attack blamed on India. Sharif also referenced the April 22 Pahalgam attack and the subsequent “Marka‑i‑Haq” conflict, urging vigilance, adaptability and steadfast service from all participants.",
+      "points": [
+        "Visit to NDU with top defence officials",
+        "Emphasised synergy of civil‑military forces",
+        "Cited recent Reko Diq attack",
+        "Referred to April 22 Pahalgam attack"
+      ],
+      "why": "Why it matters: the statement signals the government’s push for integrated civil‑military action to counter perceived external terrorism threats.",
+      "image": "https://i.dawn.com/large/2026/12/231938181ef9eed.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053272/pm-shehbaz-calls-for-seamless-synergy-among-all-elements-of-national-power-to-combat-terrorism"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696292-pm-stresses-synergy-among-all-elements-of-national-power-to-tackle-security-challenges"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-23T16:25:00+00:00",
+      "time": "9:25 PM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 7,
+      "headline": "Defence production bill cleared by National Assembly",
+      "summary": "The Pakistan National Assembly passed the Defence Industrial Production and Regulatory Authority Bill 2026 on Wednesday after a brief blockage by the PPP. The legislation will transform the Ministry of Defence Production into the Defence Industrial Production and Regulatory Authority (DIPRA), corporatise public‑sector defence factories and create a unified policy framework. It aims to cut the public sector’s footprint, attract private investment and boost defence research through collaboration with industry and academia. The same session also approved bills on SMEs and cosmetics, while ministers highlighted large investment pipelines and expanded health coverage.",
+      "points": [
+        "Bill creates Defence Industrial Production and Regulatory Authority",
+        "Corporatises public defence factories",
+        "Seeks private investment and R&D collaboration",
+        "Passed after PPP blockage"
+      ],
+      "why": "Why it matters: the reform is intended to modernise Pakistan’s defence industry and draw private and foreign investment into military production.",
+      "image": "https://i.dawn.com/large/2026/12/240759264708610.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053407/defence-production-bill-sails-through-national-assembly"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Syed Irfan Raza",
+      "published": "2026-12-24T03:00:30+00:00",
+      "time": "8:00 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "FBR chairman vows to cut business hurdles",
+      "summary": "Federal Board of Revenue Chairman Rashid Mahmood Langrial told a SITE Association delegation that the FBR will remove regulatory and procedural obstacles that hurt industrial operations, business facilitation and exports. He said the complaints raised by industrialists would be addressed through appropriate measures and that the FBR will keep direct, continuous contact with industrial groups. The aim is to improve coordination, resolve business issues quickly and create a more business‑friendly environment for the industrial and export sectors.",
+      "points": [
+        "Langrial pledged to eliminate regulatory hurdles",
+        "Meeting held at Customs House with SITE Association",
+        "FBR will maintain ongoing dialogue with industry"
+      ],
+      "why": "Why it matters: Reducing red tape can boost industrial output and export growth in Pakistan.",
+      "image": "https://i.dawn.com/large/2025/06/12110733e3fbaea.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053428/fbr-chairman-vows-to-remove-regulatory-procedural-hurdles"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-24T02:34:07+00:00",
+      "time": "7:34 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistan stocks slip as security worries rise",
+      "summary": "The Pakistan Stock Exchange fell for a second day as investors reacted to regional security concerns and a lack of positive news. After Pakistan’s airstrikes on terrorist hideouts in Afghanistan, the KSE‑100 index rose to an intraday high of 168,129.84 points but gave back most gains, closing at 167,471.18, down 36.55 points (0.02%). Trading was flat, with 49 stocks up and 50 down. The market saw $251 million gross inflows to the Roshan Digital Account in November, slightly below recent averages. Meanwhile, the World Bank announced a $200 million package to expand affordable‑housing loans. Investor sentiment remains cautious amid the security situation and a temporary pause in Reko Diq mining.",
+      "points": [
+        "KSE‑100 closed at 167,471.18, down 0.02%",
+        "Airstrikes in Afghanistan sparked market caution",
+        "RDA gross inflows $251 million in November"
+      ],
+      "why": "Why it matters: Security tensions and limited inflows keep the market volatile, affecting investors and the broader economy.",
+      "image": "https://i.dawn.com/large/2025/12/0408564545f4a9c.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053387/stocks-edge-lower-amid-security-concerns"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Muhammad Kashif",
+      "published": "2026-12-24T02:30:50+00:00",
+      "time": "7:30 AM",
+      "n": 8
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "OpenAI chief urges federal AI regulator",
+      "summary": "OpenAI CEO Sam Altman called for a new federal agency to oversee the most advanced artificial‑intelligence systems, saying the technology has reached an urgent moment. He warned that some AI models are now smarter than people in key ways, creating a qualitative shift that requires government attention. The proposed agency would protect the public from serious harms while ensuring broad access to AI benefits, focusing only on a few companies that could cause catastrophic damage. Altman said OpenAI has slowed its development to prioritize safety and will keep working with states like California until a national framework is in place.",
+      "points": [
+        "Altman wants a federal AI oversight agency",
+        "Agency would target companies with potentially catastrophic AI",
+        "OpenAI has slowed capability improvements for safety"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/04/111451363930de4.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053450/openai-ceo-calls-for-federal-agency-to-regulate-most-powerful-ai-systems"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-24T06:20:47+00:00",
+      "time": "11:20 AM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Turkey and Saudi Arabia discuss joint jet and drone production",
+      "summary": "Turkey and Saudi Arabia are negotiating joint production of military equipment after a Saudi minister visited Turkish Aerospace Industries in Ankara. The talks focused on Turkey's fifth‑generation Kaan fighter jet and Anka drones, with both sides interested in technology transfer and localisation. Turkey's defence agency said the meeting explored using Ankara's aerospace industrial zone for collaboration. Saudi officials expressed a desire to boost their military‑industrial sector, while Turkish officials said the discussions have reached the highest level and hope to announce progress soon. The partnership follows Turkey's recent defence agreements with Pakistan, Saudi Arabia and Qatar.",
+      "points": [
+        "Saudi minister visited TUSAS in Ankara",
+        "Talks covered Kaan fighter jet and Anka drones",
+        "Both sides seek technology transfer and localisation",
+        "Potential announcements could come this year"
+      ],
+      "why": "Why it matters: Joint production could strengthen both countries' defence capabilities and boost their aerospace industries.",
+      "image": "https://i.dawn.com/large/2026/12/23173452b694644.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053259/turkiye-saudi-arabia-seek-joint-production-of-fighter-jets-and-drones"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-23T13:27:48+00:00",
+      "time": "6:27 PM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Iran blames US for Iraq drone strike, vows revenge",
+      "summary": "Iran accused the United States of carrying out a drone strike in southern Iraq that killed three Iranians and a Kataeb Hezbollah fighter, and promised retaliation. Iranian security chief Mohsen Rezaei called the attack an assassination and said Iran would seek painful revenge. The strike occurred a day after a car bomb exploded near Tehran, killing two people. Iran also claimed its Revolutionary Guards hit a US Patriot missile defence system in Kuwait with missiles, responding to perceived aggression. Tensions rose as Kuwait reported missile and drone threats, and the US was cited as behind the Iraq strike.",
+      "points": [
+        "Three Iranians and a Hezbollah fighter killed",
+        "Iran vows \"painful revenge\"",
+        "Iran claims missile strike on Kuwait Patriot system",
+        "Strike followed car bomb near Tehran"
+      ],
+      "why": "Why it matters: The accusations and threats raise the risk of further military escalation between Iran, the US and regional allies.",
+      "image": "https://i.dawn.com/large/2026/08/10155035fbbc7d0.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053160/iran-blames-us-vows-revenge-over-killings-in-iraq"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-23T03:09:50+00:00",
+      "time": "8:09 AM",
+      "n": 11
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Sugar politics: mill owners sway policy",
+      "summary": "The editorial argues that recent changes to sugarcane pricing show how a small group of mill owners dominate policy. After initially setting a minimum price, the government lowered rates to Rs425 per 40 kg in Sindh and Punjab, then to Rs400 when mills stopped buying cane. The piece notes that neighboring countries pay higher prices, and that mill owners claim unsold sugar and higher costs, while the government has simultaneously bought extra sugar and allowed more exports to aid them. The editorial concludes that true market freedom requires fully open imports and exports, not government‑controlled pricing.",
+      "points": [
+        "Minimum cane price cut to Rs400 per 40 kg",
+        "Mill owners claim unsold sugar and higher costs",
+        "Government bought extra sugar and allowed more exports"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/01/27075607ef7c33b.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053373/sugar-politics"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-24T03:14:48+00:00",
+      "time": "8:14 AM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Pakistan seeks deeper manufacturing ties with China",
+      "summary": "The editorial argues that Pakistan should shift from being a market for Chinese goods to a manufacturing partner. Minister Ahsan Iqbal aims to raise annual exports to China to $30 billion by 2035, up from about $3 billion now, but the current trade gap of $17 billion hurts local producers, especially in textiles and auto parts. The writer notes that under‑invoicing and cheap Chinese imports have closed many Pakistani factories, causing job losses. While China supports market‑access talks, Pakistan must improve energy reliability, policy continuity, and safety for Chinese workers, and fast‑track special economic zones to attract investment.",
+      "points": [
+        "Exports target $30bn by 2035, up from $3bn now",
+        "Trade gap $17bn in 2025‑26",
+        "Only 4 of 9 SEZs moved beyond planning"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053371/trade-with-china"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-24T01:50:30+00:00",
+      "time": "6:50 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Court orders mechanised sewer cleaning in Sindh",
+      "summary": "The writer explains that the Sindh High Court ruled sanitation workers’ constitutional rights to life and dignity are being violated when they are forced to clean sewers manually. The court ordered the provincial government to end manual cleaning and fully mechanise the process after three workers died in a Karachi sewer in September 2025. The opinion links this practice to deep‑rooted caste‑like discrimination that relegates minority groups to “impure” jobs, noting that similar mechanised systems exist worldwide. It calls for reforms that restore dignity and equal status to sanitation workers, arguing that technology and social change are both needed.",
+      "points": [
+        "Three workers died in September 2025",
+        "Court ordered full mechanisation of sewer cleaning",
+        "Discrimination ties sanitation work to minority groups"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2025/10/68dde5a5c5122.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053382/ending-sewer-deaths"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Sara Malkani",
+      "published": "2026-12-24T01:50:30+00:00",
+      "time": "6:50 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Oil shipping adapts after Hormuz and Bab al‑Mandab blockades",
+      "summary": "The analysis contends that despite the 2026 war disrupting the Strait of Hormuz, oil and LNG exporters quickly found alternative routes. After a brief truce in June, Iran’s attacks and a U.S. blockade halted Saudi transits, while the Houthis banned vessels linked to Saudi ports in July. By August, Saudi and other Gulf exporters began a “Saudi shuttle service,” moving crude to Oman’s Sohar and UAE’s Fujairah, and later to Pakistan’s Port Qasim. LNG shipments also resumed, with Qatar’s cargoes reaching Oman and Karachi. The piece argues that these adaptations show the resilience of global energy trade and the limited impact of naval blockades.",
+      "points": [
+        "66 Saudi crude runs to Oman/UAE Aug‑Nov 2026",
+        "Houthi ban began July 22, five hits recorded",
+        "LNG exits rose to 35 in November 2026"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2025/10/68e721ad5d940.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053384/for-whom-the-strait-tolls"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khurram Husain",
+      "published": "2026-12-24T03:34:50+00:00",
+      "time": "8:34 AM",
+      "n": 15
+    }
+  ]
+}
