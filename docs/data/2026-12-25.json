@@ -1,0 +1,559 @@
+{
+  "date": "2026-12-25",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 222,
+    "unique": 171,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6064",
+    "book": 78,
+    "in_book": 94,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"Beware of suspicion, for suspicion is the worst of false tales; and do not look for the others' faults and do not spy, and do not be jealous of one another, and do not desert (cut your relation with) one another, and do not hate one another; and O Allah's worshipers! Be brothers (as Allah has ordered you).\"",
+    "url": "https://sunnah.com/bukhari:6064",
+    "reference": "Sahih al-Bukhari 6064",
+    "in_book_ref": "Book 78, Hadith 94"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 9,
+      "headline": "PM Shehbaz honors Jinnah on 150th birth anniversary",
+      "summary": "Prime Minister Shehbaz Sharif praised Pakistan’s progress on the 150th birth anniversary of founder Muhammad Ali Jinnah at a ceremony in Islamabad. He said the country shines in diplomacy, technology and defence, citing nuclear tests, motorways, the China‑Pakistan Economic Corridor and modern weapons. Shehbaz recalled the hardships of Partition, highlighted recent floods and earthquakes, and urged unity and respect for law. He stressed Jinnah’s vision of a state without religious or caste discrimination and called for continued commitment to that ideal.",
+      "points": [
+        "Shehbaz spoke at Pakistan Monument with army chief Asim Munir",
+        "Cited nuclear tests, motorways and CPEC as achievements",
+        "Mentioned recent floods and earthquakes as challenges"
+      ],
+      "why": "Why it matters: The speech links national achievements and hardships to Jinnah’s founding ideals, signalling the government’s intent to promote unity and development.",
+      "image": "https://i.dawn.com/large/2025/05/140930027fcedec.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455283/president-pm-pay-tribute-to-quaid-e-azam-on-150th-birth-anniversary"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647361/pm-shehbaz-arrives-in-karachi-to-mark-jinnahs-150th-birth-anniversary"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053634/senate-pays-tribute-to-quaid-extends-greetings-to-christians"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 9,
+      "writer": "BR Web Desk",
+      "published": "2026-12-25T07:13:44+00:00",
+      "time": "12:13 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "Suicide blast kills over 20 at funeral in Khyber district",
+      "summary": "A suicide bomber attacked a funeral prayer in the Qambar Khel area of Bara tehsil, Khyber district on Thursday, killing at least 22 people and injuring about 30. Authorities declared an emergency at local hospitals and recalled medical staff to duty. The police blamed the banned Tehreek‑i‑Taliban Pakistan, calling the act inhumane. Officials said the attack may be linked to Afghan soil, renewing calls for the Taliban in Kabul to dismantle terrorist sanctuaries along the border.",
+      "points": [
+        "22 killed, 30 injured during funeral prayers",
+        "Police attribute attack to Tehreek‑i‑Taliban Pakistan",
+        "Info minister suggests link to Afghan territory"
+      ],
+      "why": "Why it matters: The bombing highlights ongoing cross‑border terrorism threats and pressures Pakistan to demand action from Afghanistan’s Taliban government.",
+      "image": "https://i.dawn.com/large/2026/12/24160323e1d5d0b.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "Umer Farooq",
+      "published": "2026-12-24T18:45:03+00:00",
+      "time": "11:45 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Think tank warns IMF tax threshold cut will hurt low earners",
+      "summary": "The private think tank Policy Research Institute of Market Economy (Prime) criticized the IMF’s proposal to lower Pakistan’s income‑tax‑free threshold from Rs600,000 to Rs400,000 a year. Prime argues the change would push low‑income workers—earning around Rs33,000 a month, below the minimum wage—into the tax net, reducing purchasing power that has already fallen 12% since 2018‑19. The institute notes salaried employees would face higher withholding taxes while non‑salaried earners could evade more, widening the fiscal burden on the middle class.",
+      "points": [
+        "IMF proposes lowering tax‑free limit to Rs400,000 annually",
+        "Threshold cut would tax workers earning ~Rs33,000/month",
+        "Salaried class could pay an extra Rs2,000 per year"
+      ],
+      "why": "Why it matters: The proposed tax change could increase financial strain on low‑income households and spark political backlash over fiscal policy.",
+      "image": "https://i.dawn.com/large/2026/12/120639293a21752.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053619/imf-call-to-lower-income-tax-threshold-questioned"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Khaleeq Kiani",
+      "published": "2026-12-25T03:25:15+00:00",
+      "time": "8:25 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "SECP Publishes List of 82 Illegal Investment Schemes",
+      "summary": "The Securities and Exchange Commission of Pakistan (SECP) named 82 companies and their CEOs and directors involved in illegal deposit‑taking schemes, with unpaid penalties over Rs14 billion. At a Thursday press conference, commissioners said the list includes 194 penalty entries that have become final but remain unpaid. The names and photos are now on the SECP website and will be shared with law‑enforcement agencies. The commission aims to protect the public, improve transparency and recover the penalties. It also created a Corporate Intelligence Unit to spot future fraud and will bar disqualified individuals from running or directing companies.",
+      "points": [
+        "82 firms and leaders named",
+        "Penalties exceed Rs14 billion",
+        "194 final penalty entries",
+        "Corporate Intelligence Unit created"
+      ],
+      "why": "Why it matters: It warns investors and helps recover large unpaid fines, reducing fraud risk.",
+      "image": "https://i.dawn.com/large/2021/10/617b7b9ce27d4.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053615/secp-names-82-illegal-investment-schemes"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053687/secp-names-82-illegal-investment-schemes-involved-in-unauthorised-deposit-taking-activities"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Kalbe Ali",
+      "published": "2026-12-25T03:18:21+00:00",
+      "time": "8:18 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "CDA Says No Plot Deleted Without Alternate Allotment",
+      "summary": "The Capital Development Authority (CDA) board decided that any plot slated for deletion during re‑planning must have an alternate plot identified and earmarked before the original allotment is cancelled. The rule aims to stop hardship for allottees who previously had to seek new plots after deletions. The board also approved a committee to review a 485‑kanal land allocation for the National Wildlife Park‑Nature Kingdom Safari Park in Malpur and will seek third‑party validation before construction begins next week. The decision seeks transparency and protects citizens' property rights.",
+      "points": [
+        "Deletion only with pre‑identified alternate plot",
+        "Applies to all CDA allotments",
+        "485 kanals set for Safari Park",
+        "Committee formed for project review"
+      ],
+      "why": "Why it matters: It safeguards property rights and ensures fair treatment of citizens during urban planning.",
+      "image": "https://i.dawn.com/large/2026/10/110959172caa717.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053532/no-plot-will-be-deleted-without-prior-alternate-allotment-cda"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-25T05:33:42+00:00",
+      "time": "10:33 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Mastung Residents Block Highway Over Gas Shortage",
+      "summary": "Residents of Mastung protested outside the Deputy Commissioner House on Thursday, blocking the Quetta‑Karachi National Highway because of ongoing gas load‑shedding and extremely low pressure. The sit‑in disrupted traffic, causing long queues and hardship for travelers in freezing weather. Protesters said the gas outages have crippled daily life and left households unable to meet basic needs. They demanded immediate restoration of gas supply and normal pressure in Killi Ashkana, Killi Khawasam and nearby areas, calling for a permanent solution to the shortage.",
+      "points": [
+        "Blockade on Quetta‑Karachi Highway",
+        "Gas load‑shedding and low pressure",
+        "Residents demand immediate supply",
+        "Cold weather worsens impact"
+      ],
+      "why": "Why it matters: The gas crisis affects essential services and disrupts regional transport, highlighting infrastructure challenges.",
+      "image": "https://i.dawn.com/large/2023/03/081047491575bac.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053624/mastung-residents-block-highway-over-gas-shortage"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Abdul Wahid Shahwani",
+      "published": "2026-12-25T02:55:12+00:00",
+      "time": "7:55 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Flour Prices Surge in Khyber Pakhtunkhwa",
+      "summary": "In Khyber Pakhtunkhwa, the price of a 20 kg bag of wheat flour has risen to about Rs 4,100, far above earlier levels. Low‑income families and daily‑wage earners say the cost is unaffordable, especially after petroleum prices fell but food prices kept climbing. Residents report that local bakeries are cutting bread weight, making loaves smaller, dry and brittle, which they say violates official weight standards. Mir Azal Mohmand of the Mohmand Welfare Organisation urged district officials and price‑control authorities to stabilise flour prices, enforce weight regulations, and inspect bakeries to stop profiteering. Civil‑society groups also warned that supply problems from Punjab are worsening the situation, adding to inflation, unemployment and economic uncertainty for ordinary consumers.",
+      "points": [
+        "20 kg flour bag costs up to Rs 4,100",
+        "Bread weight reduced, quality poor",
+        "Officials urged to enforce price and weight rules",
+        "Supply issues from Punjab affect flour availability"
+      ],
+      "why": "Why it matters: The steep rise in flour prices and reduced bread quality increase food insecurity for the province’s poorest households.",
+      "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053553/skyrocketing-flour-prices-hit-kp-people-hard"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Dawn Report",
+      "published": "2026-12-25T04:28:10+00:00",
+      "time": "9:28 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Smog Forces Closure of Central Punjab Motorways",
+      "summary": "Dense smog and low visibility on Thursday forced the closure of several motorways and national highways across central Punjab, including the M‑2, M‑3, M‑4, M‑5 and the Lahore Eastern Bypass. Visibility dropped to around 500 metres, prompting the National Highways and Motorway Police to bar heavy vehicles on key sections and halt all traffic on others. Commuters were stranded for hours, with some posting pleas for shelter on social media. Train operations were also put on high alert, causing delays. Authorities have not yet announced when the roads will reopen, leaving motorists to seek alternate routes or wait for conditions to improve.",
+      "points": [
+        "Visibility fell to ~500 m",
+        "M‑2, M‑3, M‑4, M‑5 closed",
+        "Heavy vehicles barred on several sections",
+        "Rail services delayed"
+      ],
+      "why": "Why it matters: The closures disrupt travel and trade, stranding commuters and delaying freight, which can affect the regional economy.",
+      "image": "https://i.dawn.com/large/2026/01/07093410c5268e3.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053594/motorway-closure-due-to-low-visibility-across-central-punjab-leaves-motorists-high-and-dry"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Imran Gabol, Khalid Husnain",
+      "published": "2026-12-25T04:07:51+00:00",
+      "time": "9:07 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 6,
+      "headline": "Gilgit‑Baltistan Launches Full Health Insurance for Civil Servants",
+      "summary": "The Gilgit‑Baltistan government has introduced a Civil Servants Health Insurance Programme that provides cashless medical coverage to all 56,000 serving civil servants and their families, covering roughly 400,000 people. The scheme, the first of its kind in Pakistan to achieve 100 % coverage for government employees, was signed with the State Life Insurance Corporation of Pakistan. Beneficiaries can receive treatment at panel hospitals nationwide without paying out‑of‑pocket costs. Health Minister Iqbal Hassan and Chief Secretary Arshad Majeed said the programme replaces the old reimbursement system with a more efficient, sustainable model for employee welfare.",
+      "points": [
+        "Covers 56,000 civil servants and 400,000 family members",
+        "Cashless treatment at panel hospitals nationwide",
+        "Agreement signed with State Life Insurance Corporation",
+        "First region in Pakistan with full coverage"
+      ],
+      "why": "Why it matters: Universal coverage improves healthcare access for government workers, reducing financial strain and setting a model for other regions.",
+      "image": "https://i.dawn.com/large/2026/02/26093108b3ddb47.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053645/gilgit-baltistan-govt-launches-health-insurance-programme-for-civil-servants"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Jamil Nagri",
+      "published": "2026-12-25T02:31:43+00:00",
+      "time": "7:31 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "PM orders easier rules for investors",
+      "summary": "Prime Minister Shehbaz Sharif told officials on Thursday to cut red tape for local and foreign investors. He chaired a meeting on regulatory reforms, industrial growth in Punjab, Khyber Pakhtunkhwa, Gilgit‑Baltistan and Azad Jammu and Kashmir, and the launch of Special Economic Zones. Sharif said attracting investment is key to faster economic growth and job creation. He highlighted interest from Oman in livestock, food, agriculture and IT, and urged quick action to turn those talks into projects. The prime minister also asked for a plan to meet electricity needs for the Gilgit‑Baltistan SEZ and to promote data‑centre investment, stressing that unnecessary regulations must be removed.",
+      "points": [
+        "Meeting held Thursday to review reforms",
+        "Focus on SEZs in four regions",
+        "Oman interest in livestock, food, agriculture, IT",
+        "Plan needed for Gilgit‑Baltistan SEZ electricity"
+      ],
+      "why": "Why it matters: Reducing barriers could bring more investment, jobs and growth to Pakistan.",
+      "image": "https://i.dawn.com/large/2026/12/25072132ac6ceac.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053620/shield-investors-from-red-tape-pm-orders"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053670/pm-shehbaz-directs-authorities-to-shield-local-foreign-investors-from-bureaucratic-red-tape"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Syed Irfan Raza",
+      "published": "2026-12-25T02:27:18+00:00",
+      "time": "7:27 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Israel plans to pull back troops in Gaza",
+      "summary": "Israel’s army said on Thursday it will pull back the 162nd Division from northern Gaza and shift all operations to the 143rd Gaza Division. The change will leave four regular brigades under one division instead of five brigades under two divisions. The move is part of a broader 2027 plan to cut the number of battalions in Gaza, though forces will still control most of the enclave, now about 70% after the October 2025 cease‑fire. The army said troops will stay along the “Yellow Line” and continue operations against Hamas, while also easing the burden on reservists who serve around 90 days each year.",
+      "points": [
+        "162nd Division to withdraw from northern Gaza",
+        "Four brigades will operate under 143rd Division",
+        "Israeli control of Gaza now about 70%",
+        "Reservists serve roughly 90 days annually"
+      ],
+      "why": "Why it matters: The redeployment reshapes Israel’s military presence and affects the ongoing conflict and reservist strain.",
+      "image": "https://i.tribune.com.pk/media/images/image-2026-12-25t002200-1301798140137-0/image-2026-12-25t002200-1301798140137-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647275/israeli-army-plans-to-reduce-troop-presence-in-gaza-report"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-24T14:17:57+00:00",
+      "time": "7:17 PM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "US, China extend trade truce amid chip tensions",
+      "summary": "The United States and China agreed on Wednesday to extend their trade truce for six months, pushing the expiry date to July 10. The deal, first made in Busan in October 2025, caps tariffs and keeps Chinese supplies of critical minerals flowing to the US. Both sides said they will keep communication open through a trade consultation mechanism. At the same time, Reuters reported that China may impose new controls on rare‑earth exports if President Donald Trump signs a bill restricting advanced AI chip sales to China. The US official said the chip bill did not influence the extension, but the potential retaliation adds uncertainty to the relationship.",
+      "points": [
+        "Truce extended to July 10, 2026",
+        "Caps tariffs, maintains mineral supplies",
+        "China may ban rare‑earth exports if US chip bill passes",
+        "Bill restricts advanced AI chip sales to China"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/24105203faf29a2.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-24T05:53:50+00:00",
+      "time": "10:53 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Haftar Hands Military Command to Son Saddam",
+      "summary": "Khalifa Haftar, the 83‑year‑old commander of Libya’s eastern forces, announced on the 75th anniversary of Libya’s independence that he is transferring command of the armed forces to his 39‑year‑old son, Saddam Haftar. The eastern‑based House of Representatives approved Saddam’s appointment as commander‑in‑chief after Khalifa nominated him, while the Tripoli‑based parliament rejected the move as a unilateral decision that could deepen the split. Saddam had been named deputy commander‑in‑chief in August 2025 and his brother Khaled was made chief of staff, signalling a planned family succession. The United States said the change could help military unification, but analysts warn it may complicate peace efforts.",
+      "points": [
+        "Khalifa Haftar names son Saddam as commander‑in‑chief",
+        "Tripoli parliament rejects the appointment",
+        "Saddam 39, brother Khaled made chief of staff",
+        "US sees chance for military unification"
+      ],
+      "why": "Why it matters: The succession could reshape power dynamics and affect attempts to unify Libya’s divided military and political institutions.",
+      "image": "https://i.dawn.com/large/2026/12/25000539567b6d1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-24T19:06:41+00:00",
+      "time": "12:06 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Repeated Syringe Use Still Threatens Children",
+      "summary": "The editorial argues that despite long‑standing laws banning syringe reuse in Pakistan, investigations still find syringes being reused in hospitals, risking HIV and hepatitis spread among children. It calls on the federal health ministry and drug regulator to clearly define which syringes must be withdrawn, to test and recall faulty batches, and to conduct unannounced inspections of both public and private facilities. The piece stresses that doctors should avoid unnecessary injections, as each avoidable shot increases infection risk, and urges authorities to enforce existing rules before another outbreak occurs.",
+      "points": [
+        "Investigations reveal syringe reuse in hospitals",
+        "Calls for clear regulations, testing, and inspections"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053636/deadly-reuse"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-24T23:56:28+00:00",
+      "time": "4:56 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Jinnah Remains Unifying Symbol in Pakistan",
+      "summary": "The opinion piece states that, unlike many other national founders, Mohammad Ali Jinnah remains universally respected across Pakistan’s diverse political and religious groups. While parties dispute his legacy and policies, they all invoke his image to support their agendas, showing a rare consensus on his stature. The writer notes that this shared reverence does not guarantee adherence to Jinnah’s principles, but argues that the common respect for him is a valuable point of unity for a deeply divided nation, especially as the country marks the 150th anniversary of his birth.",
+      "points": [
+        "All political factions respect Jinnah’s legacy",
+        "Shared reverence offers rare national unity"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053628/our-own-jinnah"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-24T23:56:47+00:00",
+      "time": "4:56 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Salaried class woes",
+      "summary": "The writer argues that the 2024 budget change by the Federal Board of Revenue removes the special tax slab for salaried employees, forcing them to pay higher business rates on any extra income such as consultancy or rent. This lowers the salary‑income threshold to below 75 percent and raises tax bills for many workers already strained by rising utility costs and inflation. The writer says the FBR should either reverse the change immediately or create separate slabs for salary and other income, to stop the disproportionate burden on salaried people.",
+      "points": [
+        "FBR removed salaried‑specific tax slab in 2024 budget",
+        "Higher business rates now apply to extra income",
+        "Salary threshold dropped below 75 percent",
+        "Workers face rising utility costs and inflation"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053626/salaried-class-woes"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053623/salaried-class-woes"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "From the Newspaper",
+      "published": "2026-12-24T23:56:47+00:00",
+      "time": "4:56 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "BLOCKING WATERWAYS",
+      "summary": "The writer argues that ongoing construction threatening the Nehr‑i‑Khayyam waterway should be halted until independent technical studies assess its impact on urban drainage. They say the project’s design, environmental impact assessment and drainage plans must be made public, and residents should be allowed to voice concerns before any irreversible changes. The writer warns that blocking the waterway could worsen flooding during monsoons and calls for a suspension of work until a thorough review confirms it will not restrict water flow.",
+      "points": [
+        "Construction may block rainwater drainage",
+        "Public must see design and impact studies",
+        "Independent review needed before changes",
+        "Risk of urban flooding during monsoons"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053622/blocking-waterways"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-24T23:56:47+00:00",
+      "time": "4:56 AM",
+      "n": 17
+    }
+  ]
+}

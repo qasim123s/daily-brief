@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Friday, 25 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Friday, 25 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>222</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-25.html" selected>Today's edition</option><option value="../archive/2026-12-24.html" >2026-12-24</option><option value="../archive/2026-12-23.html" >2026-12-23</option><option value="../archive/2026-12-22.html" >2026-12-22</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Huraira: The Prophet (ﷺ) said, &#34;Beware of suspicion, for suspicion is the worst of false tales; and do not look for the others&#39; faults and do not spy, and do not be jealous of one another, and do not desert (cut your relation with) one another, and do not hate one another; and O Allah&#39;s worshipers! Be brothers (as Allah has ordered you).&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6064 · Book 78, Hadith 94<a href="https://sunnah.com/bukhari:6064" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button><button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Health">Health</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/05/140930027fcedec.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Politics
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>PM Shehbaz honors Jinnah on 150th birth anniversary</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif praised Pakistan’s progress on the 150th birth anniversary of founder Muhammad Ali Jinnah at a ceremony in Islamabad. He said the country shines in diplomacy, technology and defence, citing nuclear tests, motorways, the China‑Pakistan Economic Corridor and modern weapons. Shehbaz recalled the hardships of Partition, highlighted recent floods and earthquakes, and urged unity and respect for law. He stressed Jinnah’s vision of a state without religious or caste discrimination and called for continued commitment to that ideal.</p>
+<ul class="pts"><li>Shehbaz spoke at Pakistan Monument with army chief Asim Munir</li><li>Cited nuclear tests, motorways and CPEC as achievements</li><li>Mentioned recent floods and earthquakes as challenges</li></ul>
+<p class="why">Why it matters: The speech links national achievements and hardships to Jinnah’s founding ideals, signalling the government’s intent to promote unity and development.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053488/quaids-pakistan-is-shining-pm-shehbaz-pays-tribute-to-countrys-founder-ahead-of-his-150th-birth-anniversary" target="_blank" rel="noopener">Dawn</a><a href="https://www.brecorder.com/news/40455283/president-pm-pay-tribute-to-quaid-e-azam-on-150th-birth-anniversary" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals" target="_blank" rel="noopener">Dawn</a><a href="https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary" target="_blank" rel="noopener">Geo News</a><a href="https://tribune.com.pk/story/2647361/pm-shehbaz-arrives-in-karachi-to-mark-jinnahs-150th-birth-anniversary" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.dawn.com/news/2053634/senate-pays-tribute-to-quaid-extends-greetings-to-christians" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">9 reports combined</span>
+  <span>· 12:13 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/24160323e1d5d0b.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Security
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Suicide blast kills over 20 at funeral in Khyber district</h2>
+          <p class="sum">A suicide bomber attacked a funeral prayer in the Qambar Khel area of Bara tehsil, Khyber district on Thursday, killing at least 22 people and injuring about 30. Authorities declared an emergency at local hospitals and recalled medical staff to duty. The police blamed the banned Tehreek‑i‑Taliban Pakistan, calling the act inhumane. Officials said the attack may be linked to Afghan soil, renewing calls for the Taliban in Kabul to dismantle terrorist sanctuaries along the border.</p>
+<ul class="pts"><li>22 killed, 30 injured during funeral prayers</li><li>Police attribute attack to Tehreek‑i‑Taliban Pakistan</li><li>Info minister suggests link to Afghan territory</li></ul>
+<p class="why">Why it matters: The bombing highlights ongoing cross‑border terrorism threats and pressures Pakistan to demand action from Afghanistan’s Taliban government.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053455/over-20-killed-30-injured-in-suicide-attack-during-funeral-prayers-in-kps-khyber" target="_blank" rel="noopener">Dawn</a><a href="https://www.geo.tv/latest/696365-at-least-12-killed-in-blast-during-funeral-prayer-in-kps-khyber" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 11:45 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/120639293a21752.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Think tank warns IMF tax threshold cut will hurt low earners</h2>
+          <p class="sum">The private think tank Policy Research Institute of Market Economy (Prime) criticized the IMF’s proposal to lower Pakistan’s income‑tax‑free threshold from Rs600,000 to Rs400,000 a year. Prime argues the change would push low‑income workers—earning around Rs33,000 a month, below the minimum wage—into the tax net, reducing purchasing power that has already fallen 12% since 2018‑19. The institute notes salaried employees would face higher withholding taxes while non‑salaried earners could evade more, widening the fiscal burden on the middle class.</p>
+<ul class="pts"><li>IMF proposes lowering tax‑free limit to Rs400,000 annually</li><li>Threshold cut would tax workers earning ~Rs33,000/month</li><li>Salaried class could pay an extra Rs2,000 per year</li></ul>
+<p class="why">Why it matters: The proposed tax change could increase financial strain on low‑income households and spark political backlash over fiscal policy.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053619/imf-call-to-lower-income-tax-threshold-questioned" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053689/world-bank-affiliated-think-tank-questions-imf-call-to-lower-income-tax-threshold" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:25 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2021/10/617b7b9ce27d4.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>SECP Publishes List of 82 Illegal Investment Schemes</h2>
+          <p class="sum">The Securities and Exchange Commission of Pakistan (SECP) named 82 companies and their CEOs and directors involved in illegal deposit‑taking schemes, with unpaid penalties over Rs14 billion. At a Thursday press conference, commissioners said the list includes 194 penalty entries that have become final but remain unpaid. The names and photos are now on the SECP website and will be shared with law‑enforcement agencies. The commission aims to protect the public, improve transparency and recover the penalties. It also created a Corporate Intelligence Unit to spot future fraud and will bar disqualified individuals from running or directing companies.</p>
+<ul class="pts"><li>82 firms and leaders named</li><li>Penalties exceed Rs14 billion</li><li>194 final penalty entries</li><li>Corporate Intelligence Unit created</li></ul>
+<p class="why">Why it matters: It warns investors and helps recover large unpaid fines, reducing fraud risk.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053615/secp-names-82-illegal-investment-schemes" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053687/secp-names-82-illegal-investment-schemes-involved-in-unauthorised-deposit-taking-activities" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:18 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/110959172caa717.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>CDA Says No Plot Deleted Without Alternate Allotment</h2>
+          <p class="sum">The Capital Development Authority (CDA) board decided that any plot slated for deletion during re‑planning must have an alternate plot identified and earmarked before the original allotment is cancelled. The rule aims to stop hardship for allottees who previously had to seek new plots after deletions. The board also approved a committee to review a 485‑kanal land allocation for the National Wildlife Park‑Nature Kingdom Safari Park in Malpur and will seek third‑party validation before construction begins next week. The decision seeks transparency and protects citizens&#39; property rights.</p>
+<ul class="pts"><li>Deletion only with pre‑identified alternate plot</li><li>Applies to all CDA allotments</li><li>485 kanals set for Safari Park</li><li>Committee formed for project review</li></ul>
+<p class="why">Why it matters: It safeguards property rights and ensures fair treatment of citizens during urban planning.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053532/no-plot-will-be-deleted-without-prior-alternate-allotment-cda" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:33 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2023/03/081047491575bac.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Mastung Residents Block Highway Over Gas Shortage</h2>
+          <p class="sum">Residents of Mastung protested outside the Deputy Commissioner House on Thursday, blocking the Quetta‑Karachi National Highway because of ongoing gas load‑shedding and extremely low pressure. The sit‑in disrupted traffic, causing long queues and hardship for travelers in freezing weather. Protesters said the gas outages have crippled daily life and left households unable to meet basic needs. They demanded immediate restoration of gas supply and normal pressure in Killi Ashkana, Killi Khawasam and nearby areas, calling for a permanent solution to the shortage.</p>
+<ul class="pts"><li>Blockade on Quetta‑Karachi Highway</li><li>Gas load‑shedding and low pressure</li><li>Residents demand immediate supply</li><li>Cold weather worsens impact</li></ul>
+<p class="why">Why it matters: The gas crisis affects essential services and disrupts regional transport, highlighting infrastructure challenges.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053624/mastung-residents-block-highway-over-gas-shortage" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:55 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/0807482694fecc1.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Flour Prices Surge in Khyber Pakhtunkhwa</h2>
+          <p class="sum">In Khyber Pakhtunkhwa, the price of a 20 kg bag of wheat flour has risen to about Rs 4,100, far above earlier levels. Low‑income families and daily‑wage earners say the cost is unaffordable, especially after petroleum prices fell but food prices kept climbing. Residents report that local bakeries are cutting bread weight, making loaves smaller, dry and brittle, which they say violates official weight standards. Mir Azal Mohmand of the Mohmand Welfare Organisation urged district officials and price‑control authorities to stabilise flour prices, enforce weight regulations, and inspect bakeries to stop profiteering. Civil‑society groups also warned that supply problems from Punjab are worsening the situation, adding to inflation, unemployment and economic uncertainty for ordinary consumers.</p>
+<ul class="pts"><li>20 kg flour bag costs up to Rs 4,100</li><li>Bread weight reduced, quality poor</li><li>Officials urged to enforce price and weight rules</li><li>Supply issues from Punjab affect flour availability</li></ul>
+<p class="why">Why it matters: The steep rise in flour prices and reduced bread quality increase food insecurity for the province’s poorest households.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053553/skyrocketing-flour-prices-hit-kp-people-hard" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:28 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/01/07093410c5268e3.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Smog Forces Closure of Central Punjab Motorways</h2>
+          <p class="sum">Dense smog and low visibility on Thursday forced the closure of several motorways and national highways across central Punjab, including the M‑2, M‑3, M‑4, M‑5 and the Lahore Eastern Bypass. Visibility dropped to around 500 metres, prompting the National Highways and Motorway Police to bar heavy vehicles on key sections and halt all traffic on others. Commuters were stranded for hours, with some posting pleas for shelter on social media. Train operations were also put on high alert, causing delays. Authorities have not yet announced when the roads will reopen, leaving motorists to seek alternate routes or wait for conditions to improve.</p>
+<ul class="pts"><li>Visibility fell to ~500 m</li><li>M‑2, M‑3, M‑4, M‑5 closed</li><li>Heavy vehicles barred on several sections</li><li>Rail services delayed</li></ul>
+<p class="why">Why it matters: The closures disrupt travel and trade, stranding commuters and delaying freight, which can affect the regional economy.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053594/motorway-closure-due-to-low-visibility-across-central-punjab-leaves-motorists-high-and-dry" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:07 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Health">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/02/26093108b3ddb47.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Health</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Health
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Gilgit‑Baltistan Launches Full Health Insurance for Civil Servants</h2>
+          <p class="sum">The Gilgit‑Baltistan government has introduced a Civil Servants Health Insurance Programme that provides cashless medical coverage to all 56,000 serving civil servants and their families, covering roughly 400,000 people. The scheme, the first of its kind in Pakistan to achieve 100 % coverage for government employees, was signed with the State Life Insurance Corporation of Pakistan. Beneficiaries can receive treatment at panel hospitals nationwide without paying out‑of‑pocket costs. Health Minister Iqbal Hassan and Chief Secretary Arshad Majeed said the programme replaces the old reimbursement system with a more efficient, sustainable model for employee welfare.</p>
+<ul class="pts"><li>Covers 56,000 civil servants and 400,000 family members</li><li>Cashless treatment at panel hospitals nationwide</li><li>Agreement signed with State Life Insurance Corporation</li><li>First region in Pakistan with full coverage</li></ul>
+<p class="why">Why it matters: Universal coverage improves healthcare access for government workers, reducing financial strain and setting a model for other regions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053645/gilgit-baltistan-govt-launches-health-insurance-programme-for-civil-servants" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:31 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/25072132ac6ceac.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>PM orders easier rules for investors</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif told officials on Thursday to cut red tape for local and foreign investors. He chaired a meeting on regulatory reforms, industrial growth in Punjab, Khyber Pakhtunkhwa, Gilgit‑Baltistan and Azad Jammu and Kashmir, and the launch of Special Economic Zones. Sharif said attracting investment is key to faster economic growth and job creation. He highlighted interest from Oman in livestock, food, agriculture and IT, and urged quick action to turn those talks into projects. The prime minister also asked for a plan to meet electricity needs for the Gilgit‑Baltistan SEZ and to promote data‑centre investment, stressing that unnecessary regulations must be removed.</p>
+<ul class="pts"><li>Meeting held Thursday to review reforms</li><li>Focus on SEZs in four regions</li><li>Oman interest in livestock, food, agriculture, IT</li><li>Plan needed for Gilgit‑Baltistan SEZ electricity</li></ul>
+<p class="why">Why it matters: Reducing barriers could bring more investment, jobs and growth to Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053620/shield-investors-from-red-tape-pm-orders" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053670/pm-shehbaz-directs-authorities-to-shield-local-foreign-investors-from-bureaucratic-red-tape" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 7:27 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/image-2026-12-25t002200-1301798140137-0/image-2026-12-25t002200-1301798140137-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Israel plans to pull back troops in Gaza</h2>
+          <p class="sum">Israel’s army said on Thursday it will pull back the 162nd Division from northern Gaza and shift all operations to the 143rd Gaza Division. The change will leave four regular brigades under one division instead of five brigades under two divisions. The move is part of a broader 2027 plan to cut the number of battalions in Gaza, though forces will still control most of the enclave, now about 70% after the October 2025 cease‑fire. The army said troops will stay along the “Yellow Line” and continue operations against Hamas, while also easing the burden on reservists who serve around 90 days each year.</p>
+<ul class="pts"><li>162nd Division to withdraw from northern Gaza</li><li>Four brigades will operate under 143rd Division</li><li>Israeli control of Gaza now about 70%</li><li>Reservists serve roughly 90 days annually</li></ul>
+<p class="why">Why it matters: The redeployment reshapes Israel’s military presence and affects the ongoing conflict and reservist strain.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647275/israeli-army-plans-to-reduce-troop-presence-in-gaza-report" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 7:17 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/24105203faf29a2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>US, China extend trade truce amid chip tensions</h2>
+          <p class="sum">The United States and China agreed on Wednesday to extend their trade truce for six months, pushing the expiry date to July 10. The deal, first made in Busan in October 2025, caps tariffs and keeps Chinese supplies of critical minerals flowing to the US. Both sides said they will keep communication open through a trade consultation mechanism. At the same time, Reuters reported that China may impose new controls on rare‑earth exports if President Donald Trump signs a bill restricting advanced AI chip sales to China. The US official said the chip bill did not influence the extension, but the potential retaliation adds uncertainty to the relationship.</p>
+<ul class="pts"><li>Truce extended to July 10, 2026</li><li>Caps tariffs, maintains mineral supplies</li><li>China may ban rare‑earth exports if US chip bill passes</li><li>Bill restricts advanced AI chip sales to China</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053447/us-china-agree-to-extend-trade-truce-for-six-months-despite-chip-tensions" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/25000539567b6d1.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Haftar Hands Military Command to Son Saddam</h2>
+          <p class="sum">Khalifa Haftar, the 83‑year‑old commander of Libya’s eastern forces, announced on the 75th anniversary of Libya’s independence that he is transferring command of the armed forces to his 39‑year‑old son, Saddam Haftar. The eastern‑based House of Representatives approved Saddam’s appointment as commander‑in‑chief after Khalifa nominated him, while the Tripoli‑based parliament rejected the move as a unilateral decision that could deepen the split. Saddam had been named deputy commander‑in‑chief in August 2025 and his brother Khaled was made chief of staff, signalling a planned family succession. The United States said the change could help military unification, but analysts warn it may complicate peace efforts.</p>
+<ul class="pts"><li>Khalifa Haftar names son Saddam as commander‑in‑chief</li><li>Tripoli parliament rejects the appointment</li><li>Saddam 39, brother Khaled made chief of staff</li><li>US sees chance for military unification</li></ul>
+<p class="why">Why it matters: The succession could reshape power dynamics and affect attempts to unify Libya’s divided military and political institutions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053525/libyas-khalifa-haftar-formally-hands-command-to-son-consolidating-familys-grip-on-power" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 12:06 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Repeated Syringe Use Still Threatens Children</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that despite long‑standing laws banning syringe reuse in Pakistan, investigations still find syringes being reused in hospitals, risking HIV and hepatitis spread among children. It calls on the federal health ministry and drug regulator to clearly define which syringes must be withdrawn, to test and recall faulty batches, and to conduct unannounced inspections of both public and private facilities. The piece stresses that doctors should avoid unnecessary injections, as each avoidable shot increases infection risk, and urges authorities to enforce existing rules before another outbreak occurs.</p>
+<ul class="pts"><li>Investigations reveal syringe reuse in hospitals</li><li>Calls for clear regulations, testing, and inspections</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053636/deadly-reuse" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Jinnah Remains Unifying Symbol in Pakistan</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The opinion piece states that, unlike many other national founders, Mohammad Ali Jinnah remains universally respected across Pakistan’s diverse political and religious groups. While parties dispute his legacy and policies, they all invoke his image to support their agendas, showing a rare consensus on his stature. The writer notes that this shared reverence does not guarantee adherence to Jinnah’s principles, but argues that the common respect for him is a valuable point of unity for a deeply divided nation, especially as the country marks the 150th anniversary of his birth.</p>
+<ul class="pts"><li>All political factions respect Jinnah’s legacy</li><li>Shared reverence offers rare national unity</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053628/our-own-jinnah" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Salaried class woes</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that the 2024 budget change by the Federal Board of Revenue removes the special tax slab for salaried employees, forcing them to pay higher business rates on any extra income such as consultancy or rent. This lowers the salary‑income threshold to below 75 percent and raises tax bills for many workers already strained by rising utility costs and inflation. The writer says the FBR should either reverse the change immediately or create separate slabs for salary and other income, to stop the disproportionate burden on salaried people.</p>
+<ul class="pts"><li>FBR removed salaried‑specific tax slab in 2024 budget</li><li>Higher business rates now apply to extra income</li><li>Salary threshold dropped below 75 percent</li><li>Workers face rising utility costs and inflation</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053626/salaried-class-woes" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2053623/salaried-class-woes" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 4:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>BLOCKING WATERWAYS</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that ongoing construction threatening the Nehr‑i‑Khayyam waterway should be halted until independent technical studies assess its impact on urban drainage. They say the project’s design, environmental impact assessment and drainage plans must be made public, and residents should be allowed to voice concerns before any irreversible changes. The writer warns that blocking the waterway could worsen flooding during monsoons and calls for a suspension of work until a thorough review confirms it will not restrict water flow.</p>
+<ul class="pts"><li>Construction may block rainwater drainage</li><li>Public must see design and impact studies</li><li>Independent review needed before changes</li><li>Risk of urban flooding during monsoons</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053622/blocking-waterways" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>PM Shehbaz honors Jinnah on 150th birth anniversary</a><a href="#s2"><b>2</b>Suicide blast kills over 20 at funeral in Khyber district</a><a href="#s3"><b>3</b>Think tank warns IMF tax threshold cut will hurt low earners</a><a href="#s4"><b>4</b>SECP Publishes List of 82 Illegal Investment Schemes</a><a href="#s5"><b>5</b>CDA Says No Plot Deleted Without Alternate Allotment</a><a href="#s6"><b>6</b>Mastung Residents Block Highway Over Gas Shortage</a><a href="#s7"><b>7</b>Flour Prices Surge in Khyber Pakhtunkhwa</a><a href="#s8"><b>8</b>Smog Forces Closure of Central Punjab Motorways</a><a href="#s9"><b>9</b>Gilgit‑Baltistan Launches Full Health Insurance for Civil Servants</a><a href="#s10"><b>10</b>PM orders easier rules for investors</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>Israel plans to pull back troops in Gaza</a><a href="#s12"><b>12</b>US, China extend trade truce amid chip tensions</a><a href="#s13"><b>13</b>Haftar Hands Military Command to Son Saddam</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Repeated Syringe Use Still Threatens Children</a><a href="#s15"><b>15</b>Jinnah Remains Unifying Symbol in Pakistan</a><a href="#s16"><b>16</b>Salaried class woes</a><a href="#s17"><b>17</b>BLOCKING WATERWAYS</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>222</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:41 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
