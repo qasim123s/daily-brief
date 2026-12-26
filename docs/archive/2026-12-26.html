@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Saturday, 26 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Saturday, 26 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>205</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-26.html" selected>Today's edition</option><option value="../archive/2026-12-25.html" >2026-12-25</option><option value="../archive/2026-12-24.html" >2026-12-24</option><option value="../archive/2026-12-23.html" >2026-12-23</option><option value="../archive/2026-12-22.html" >2026-12-22</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Mas`ud: The Prophet (ﷺ) said, &#39;One of the sayings of the early Prophets which the people have got is: If you don&#39;t feel ashamed (from Haya&#39;: pious shyness from committing religeous indiscretions) do whatever you like.&#34; (See Hadith No 690, 691, Vol).&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6120 · Book 78, Hadith 147<a href="https://sunnah.com/bukhari:6120" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/251509124888046.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Society
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Sindh Marks Quaid’s 150th Birth Anniversary with Ceremonies and Pledges</h2>
+          <p class="sum">On Friday, Sindh celebrated the 150th birth anniversary of Quaid‑i‑Azam Mohammad Ali Jinnah with nationwide devotion. A dignified change‑of‑guard ceremony was held at Mazar‑i‑Quaid, where a Pakistan Military Academy contingent took over guard duties and Major General Usman Farooq Kayani attended as chief guest. Governor Nehal Hashmi, Chief Minister Syed Murad Ali Shah and senior officials laid wreaths, offered prayers and pledged to follow Jinnah’s vision of a democratic, inclusive Pakistan. Later, Karachi Mayor Murtaza Wahab unveiled a new Quaid‑i‑Azam statue at the KMC head office, emphasizing the leader’s lasting principles of faith, unity and discipline.</p>
+<ul class="pts"><li>Governor Nehal Hashmi and CM Syed Murad Ali Shah visited Mazar‑i‑Quaid on Friday</li><li>PMA Kakul contingent performed change‑of‑guard ceremony at the mausoleum</li><li>Mayor Murtaza Wahab unveiled Quaid‑i‑Azam statue at Karachi Metropolitan office</li><li>Officials pledged to implement Jinnah’s vision of democracy and equality</li></ul>
+<p class="why">Why it matters: Leaders used the milestone to reaffirm commitment to the Quaid’s democratic and inclusive ideals for Pakistan’s future.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053815/150th-birth-anniversary-of-quaid-i-azam-celebrated-across-sindh" target="_blank" rel="noopener">Dawn</a><a href="https://www.geo.tv/latest/696457-shehbaz-calls-for-national-unity-on-quaid-e-azams-150th-birth-anniversary" target="_blank" rel="noopener">Geo News</a><a href="https://www.dawn.com/news/2053697/on-quaids-150th-birth-anniversary-rulers-pledge-to-demonstrate-practical-commitment-to-his-ideals" target="_blank" rel="noopener">Dawn</a><a href="https://www.brecorder.com/news/40455317/quaids-birth-anniversary-christmas-celebrated" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.brecorder.com/news/40455341/quaids-birth-anniversary-christmas-celebrated" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">5 reports combined</span>
+  <span>· 7:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2023/10/65306f5110ef3.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Sindh flood-hit areas: over 10.2mn people benefited from World Bank’s project</h2>
+          <p class="sum">More than 10.2 million people, including 4.9 million women, have benefited from rehabilitated infrastructure in flood-hit areas of Sindh under a World Bank-funded project, while reconstruction of remaining infrastructure is expected to be completed by March 2027. According to the World Bank’s document the Sindh Flood Emergency Rehabilitation Project has exceeded several of its key targets, with 158 roads covering nearly 987 kilometres rehabilitated, 512 water supply and drainage schemes completed and flood protection infrastructure strengthened. The document said the project had achieved highly satisfactory progress towards its development objectives, while overall implementation progress remained satisfactory. However, the overall risk rating continued to be substantial.</p>
+
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455383/sindh-flood-hit-areas-over-102mn-people-benefited-from-world-banks-project" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:04 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2025/12/6930c0bd1f0c4.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif has directed the Power Division to negotiate with commercial banks for securing financing on the best possible terms to facilitate a reduction in industrial electricity tariffs and make Pakistani industry regionally competitive, sources in Finance Ministry told Business Recorder. According to directives issued by the Prime Minister’s Office following a meeting on power sector debt buyout, the Power Division has been asked to negotiate with banks for the required tariff financing, ensuring the lowest possible interest rate, maximum grace period and longer repayment tenure.</p>
+
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455386/reducing-industrial-electricity-tariffs-pm-orders-pd-to-negotiate-financing-on-the-best-possible-terms" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:03 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/261204581630339.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Gold price drops by Rs1,000 per tola in Pakistan</h2>
+          <p class="sum">Gold prices in Pakistan fell on Saturday, matching a $10 drop in the international market that set the price at $3,636 per ounce. In the local market the price per tola fell to Rs386,136, a loss of Rs1,000 during the day, while 10‑gram gold slipped to Rs331,049, down Rs857. The previous Thursday price was Rs387,136 per tola after a Rs4,400 gain. Silver, however, rose by Rs27 to Rs4,752 per tola. The decline reflects the global dip and affects buyers and sellers across the country.</p>
+<ul class="pts"><li>International gold price fell to $3,636 per ounce</li><li>Local tola price dropped to Rs386,136</li><li>10‑gram gold fell to Rs331,049</li><li>Silver rose to Rs4,752 per tola</li></ul>
+<p class="why">Why it matters: Lower gold prices reduce costs for consumers and jewelry businesses, while the silver rise shows mixed metal market trends.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455391/gold-price-drops-by-rs2700-per-tola-in-pakistan" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:07 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2022/10/6340a4274a236.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Weekly SPI inflation up 0.38%</h2>
+          <p class="sum">Pakistan&#39;s Sensitive Price Index (SPI) rose 0.38 percent for the week ending December 24, driven mainly by higher electricity costs (up 4.77%), bananas (1.58%), wheat flour (1.53%) and match boxes (1.47%). Prices also increased for chicken, sugar, vegetable ghee, garlic, rice, firewood and washing soap. Conversely, onions fell 9.68%, eggs 6.47%, potatoes 3.75% and several other items dropped. Of 51 items, 18 rose, 13 fell and 20 stayed stable. Year‑on‑year, SPI is up 9.29 percent, led by sharp rises in LPG, wheat flour and electricity.</p>
+<ul class="pts"><li>Weekly SPI rose 0.38%</li><li>Electricity up 4.77%</li><li>Onions down 9.68%</li><li>Year‑on‑year SPI up 9.29%</li></ul>
+<p class="why">Why it matters: The rise shows growing household cost pressures, especially for energy and food, affecting low‑income families.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455378/weekly-spi-inflation-up-038pc" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 5:16 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Politics">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/05/04012323d3b2978.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Legal action against Al Jazeera over liaison office violations</h2>
+          <p class="sum">Pakistan&#39;s federal information minister Attaullah Tarar announced legal action against Al Jazeera Media Network for not meeting legal requirements for its Islamabad liaison office. The Board of Investment sent a formal letter on December 24, 2026, after the broadcaster ignored repeated requests to submit documentation, despite permissions granted in 2016 and 2017. The move follows government criticism of Al Jazeera&#39;s coverage of the Reko Diq terrorist attack, where it called terrorists fighters and separatists. The ministry also demanded a correction on December 9, which has not been received.</p>
+<ul class="pts"><li>Legal action started Dec 24, 2026</li><li>Permissions granted Jan 18, 2016 and Feb 23, 2017</li><li>Al Jazeera criticized for Reko Diq coverage</li><li>Minister demanded correction on Dec 9</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455329/action-taken-against-al-jazeera-over-liaison-office-violations-tarar" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 11:34 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/04/2512183402c436a.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Security
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Police Repel Terrorist Attack on Mattani Station</h2>
+          <p class="sum">Police said they repelled a terrorist attack on the Mattani police station late on Friday night. The attackers opened fire indiscriminately at the station, which is about 20 kilometres south of the provincial capital. Officers inside the station responded and stopped the assault. All police personnel remained safe and there was no loss of life or property. The terrorists managed to flee the scene after the attack was thwarted.</p>
+<ul class="pts"><li>Attack occurred late Friday night</li><li>Station is 20 km south of provincial capital</li><li>All police safe, no casualties</li><li>Terrorists escaped</li></ul>
+<p class="why">Why it matters: It shows ongoing security threats but confirms police can protect public facilities.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053775/terrorist-attack-on-mattani-police-station-repulsed" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:43 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Climate &amp; Weather">
+        <div class="pic "><img src="https://i.brecorder.com/large/2023/01/63d2f90fb356c.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Climate &amp; Weather
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Severe Cold Wave Sweeps Balochistan</h2>
+          <p class="sum">A severe cold wave has hit several parts of Balochistan, with temperatures dropping below freezing in many districts. Kalat recorded the lowest temperature at minus 8°C, followed by Ziarat at minus 7°C. Quetta, Samungli and Sariab fell to minus 2°C, while Turbat saw the highest maximum of 22°C. The Pakistan Meteorological Department forecasts strong chilly winds, isolated rain and light snowfall in mountainous areas over the next 24‑72 hours, and a westerly system from Dec 26 will bring severe cold to many districts across the province.</p>
+<ul class="pts"><li>Kalat lowest at -8°C</li><li>Turbat highest max 22°C</li><li>Westerly system expected Dec 26</li><li>Light snowfall in hills</li></ul>
+<p class="why">Why it matters: Extreme cold threatens health, travel and agriculture across Balochistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455327/severe-cold-wave-grips-balochistan" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 5:26 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/05/140914377ddb061.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>LHC Forces Registrar’s Retirement Over Misconduct</h2>
+          <p class="sum">The Lahore High Court administration committee ordered the compulsory retirement of former registrar Amjad Iqbal Ranjha on Dec 24 for misconduct and gross negligence. He failed to submit the cabinet‑approved summary for creating 379 additional district and sessions judges and 872 civil judges‑cum‑magistrates, and he bypassed the chief justice by dealing directly with the finance department and approving recruitments without clearance. After a show‑cause notice and hearing, the committee also imposed penalties on several other judges, including dismissals, pay‑scale reductions and promotion stalls, underscoring strict judicial accountability.</p>
+<ul class="pts"><li>Ranjha retired for failing to submit 379 judge posts summary</li><li>Approved recruitments without chief justice approval</li><li>Other judges faced dismissals and pay cuts</li><li>Committee led by Chief Justice Aalia Neelum</li></ul>
+<p class="why">Why it matters: The action reinforces accountability and integrity within Pakistan’s judiciary.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053812/lhc-compulsorily-retires-ex-registrar-over-misconduct-gross-negligence" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/260323146c5eaeb.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>PM urges nation to rise above petty divisions</h2>
+          <p class="sum">Prime Minister Shehbaz Sharif addressed a cabinet meeting at Jinnah&#39;s mausoleum on his 150th birth anniversary, calling for the country to put aside personal interests and political fights. He said Pakistan can turn its nuclear status into economic strength if leaders work hard. Sharif warned that past political confrontations wasted time that should have built the nation. He said the government has steadied the economy, but real success will be seen when inflation falls, jobs rise and ordinary families feel improvement. He urged merit, youth training in AI and tech, and linked schools with industry, while announcing a new Quaid‑i‑Azam Academy.</p>
+<ul class="pts"><li>Cabinet meeting held at Jinnah&#39;s mausoleum</li><li>PM stresses merit, AI training for youth</li><li>Announces modern Quaid‑i‑Azam Academy</li></ul>
+<p class="why">Why it matters: Unity and focused economic policies are presented as essential for Pakistan’s recovery and future growth.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053876/pm-urges-nation-to-rise-above-petty-divisions" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:29 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/25193858937325f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>China vows retaliation over US chip export controls</h2>
+          <p class="sum">China&#39;s commerce ministry said it will take countermeasures after the United States passes a bipartisan bill tightening export controls on advanced semiconductor chips and equipment. The ministry warned the law would cause chaos in global supply chains and hurt China&#39;s technological development. Foreign ministry spokesperson added the legislation undermines bilateral relations. President Donald Trump said he will sign the bill, noting some details remain his discretion. The new rules aim to block Chinese firms from high‑end AI chips and could further isolate them from overseas data centres, following a scandal involving Nvidia and alleged Chinese espionage.</p>
+<ul class="pts"><li>US bill tightens chip export controls</li><li>China says it will retaliate</li><li>Trump plans to sign the legislation</li></ul>
+<p class="why">Why it matters: The dispute could disrupt global tech supply chains and heighten US‑China tensions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053733/china-vows-to-retaliate-against-us-chip-export-controls" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:20 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/26031020e6d006f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Russia, Ukraine say Xmas truce holds despite violations</h2>
+          <p class="sum">A US‑brokered 48‑hour Christmas ceasefire between Russia and Ukraine remained largely calm as it approached its end on Friday night. Both sides accused each other of minor breaches, with Moscow claiming Kyiv broke the truce over 3,000 times, while Ukraine reported no major Russian missile or drone attacks that day. Leaders of Ukraine, Russia, and several European countries called for extending the pause through the holiday season, though Putin said Russia had not received formal requests. The truce follows earlier attacks that left thousands of Kyiv homes without heating.</p>
+<ul class="pts"><li>Ceasefire began late Wednesday</li><li>Both sides report minor violations</li><li>European leaders urge extension</li></ul>
+<p class="why">Why it matters: Maintaining the truce could open a path toward broader peace talks amid ongoing conflict.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053877/russia-ukraine-say-xmas-truce-holds-despite-violations" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:38 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/07165334e38cae8.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Israeli PM talks with top US Democrats to reset ties</h2>
+          <p class="sum">Israeli Prime Minister Gadi Eisenkot called top Democrats Hakeem Jeffries and Senate Majority Leader Chuck Schumer on Thursday as he seeks to reset relations before Democrats take control of Congress next month. The leaders discussed the humanitarian crisis in Gaza, dismantling Hamas and ending settler violence in the West Bank. Eisenkot thanked them for long‑standing support and said he backs President Donald Trump’s Gaza plan, which calls for Hamas disarmament, Israeli withdrawal and rebuilding. He also spoke with Foreign Minister Yair Lapid, who plans a US visit next month. The calls aim to secure broad American backing for Israel amid growing Democratic criticism of US policy toward Palestinians.</p>
+<ul class="pts"><li>Jeffries and Schumer spoke with Eisenkot on Thursday</li><li>Eisenkot supports Trump’s Gaza plan</li><li>Democrats will control both House and Senate next month</li><li>Lapid plans US visit next month</li></ul>
+<p class="why">Why it matters: US‑Israeli relations could shift as Democrats gain power, affecting aid and policy on Gaza and the West Bank.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053874/israeli-pm-speaks-with-top-democrats-to-reset-relations" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:13 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/260325185e502df.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Rising LPG costs strain Pakistani households</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that soaring LPG cylinder prices in Pakistan are hurting families, especially where piped gas is unavailable. Official rates are far lower than market prices, with some paying up to Rs630 per kilogram, forcing a typical household earning Rs40,000 a month to spend about Rs7,000 on a single cylinder—one‑fifth of its income. This leaves little for food, rent and other needs. Small businesses also suffer, raising prices and passing costs to consumers. When LPG becomes unaffordable, people turn to firewood, causing indoor smoke, health risks and pollution. The writer calls for strict monitoring to ensure market prices match official rates and reliable LPG supply.</p>
+<ul class="pts"><li>Market LPG prices can reach Rs630 per kg</li><li>A Rs40,000 monthly income family may spend Rs7,000 on one cylinder</li><li>Unaffordable LPG pushes households to polluting firewood</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053824/higher-lpg-rates" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Calls to reform UN Security Council veto</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that the UN Security Council’s veto power is unfair because 14 members can vote to act while a single country can block decisions, often to protect its own interests. He proposes two reforms: no veto when civilians face mass killings, and mandatory public explanations from any country that uses the veto. The piece suggests these changes would make the Council more accountable and prevent powerful states from obstructing humanitarian action.</p>
+<ul class="pts"><li>Veto allows one country to block actions of 14 members</li><li>Proposed rule: no veto during mass killings of civilians</li><li>Veto‑using countries must publicly justify their decision</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053822/veto-power" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Humane approach</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial notes that Punjab finished the first phase of a pilot program that gave psychological counselling to selected prisoners, including alleged terrorists, repeat offenders and violent inmates. The report to the Punjab home department says the counselling led to a clear reduction in anger and extremist behaviour and made inmates more compliant with jail rules. The province now plans to extend psychological assessments to all prisoners. The piece stresses that many jails are overcrowded, lack health care and mental‑health services, and urges other provinces to hire psychologists and add vocational training and health facilities.</p>
+<ul class="pts"><li>Counselling reduced anger and extremist behaviour among participants</li><li>Punjab will expand psychological assessments to all prisoners</li><li>Jails are overcrowded and lack mental‑health services</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053832/humane-approach" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>Smog policy</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Punjab’s claim to credit for reduced smog must be balanced by credit for poor air when weather clears it. A WWF‑Pakistan study found that between Nov 27 and Dec 8, atmospheric conditions were the worst in 24 years, making visibility at the airport the poorest in three decades, yet farm fires upwind had dropped sharply. The study concluded that weather explained almost all the excess haze during those 12 days. The piece calls for the government to publish annual air‑quality assessments that adjust for weather, invite independent review, and clarify the true sources of fine particles, especially the discrepancy in transport’s share of emissions.</p>
+<ul class="pts"><li>Weather accounted for almost all excess haze in a 12‑day period</li><li>Smog days rose about 45% per decade from 2003‑2025</li><li>Govt should release weather‑adjusted air‑quality reports</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2053833/smog-policy" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Sindh Marks Quaid’s 150th Birth Anniversary with Ceremonies and Pledges</a><a href="#s2"><b>2</b>Sindh flood-hit areas: over 10.2mn people benefited from World Bank’s project</a><a href="#s3"><b>3</b>Reducing industrial electricity tariffs: PM orders PD to negotiate financing on the best possible terms</a><a href="#s4"><b>4</b>Gold price drops by Rs1,000 per tola in Pakistan</a><a href="#s5"><b>5</b>Weekly SPI inflation up 0.38%</a><a href="#s6"><b>6</b>Legal action against Al Jazeera over liaison office violations</a><a href="#s7"><b>7</b>Police Repel Terrorist Attack on Mattani Station</a><a href="#s8"><b>8</b>Severe Cold Wave Sweeps Balochistan</a><a href="#s9"><b>9</b>LHC Forces Registrar’s Retirement Over Misconduct</a><a href="#s10"><b>10</b>PM urges nation to rise above petty divisions</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>China vows retaliation over US chip export controls</a><a href="#s12"><b>12</b>Russia, Ukraine say Xmas truce holds despite violations</a><a href="#s13"><b>13</b>Israeli PM talks with top US Democrats to reset ties</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Rising LPG costs strain Pakistani households</a><a href="#s15"><b>15</b>Calls to reform UN Security Council veto</a><a href="#s16"><b>16</b>Humane approach</a><a href="#s17"><b>17</b>Smog policy</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>205</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:18 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
