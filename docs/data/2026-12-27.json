@@ -1,0 +1,474 @@
+{
+  "date": "2026-12-27",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 214,
+    "unique": 180,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 15,
+    "read_min": 8
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "93",
+    "book": 3,
+    "in_book": 35,
+    "chapter": "Knowledge",
+    "text": "Narrated Anas bin Malik: One day Allah's Messenger (ﷺ) came out (before the people) and `Abdullah bin Hudhafa stood up and asked (him) \"Who is my father?\" The Prophet (ﷺ) replied, \"Your father is Hudhafa.\" The Prophet (ﷺ) told them repeatedly (in anger) to ask him anything they liked. `Umar knelt down before the Prophet (ﷺ) and said thrice, \"We accept Allah as (our) Lord and Islam as (our) religion and Muhammad as (our) Prophet.\" After that the Prophet (ﷺ) became silent.",
+    "url": "https://sunnah.com/bukhari:93",
+    "reference": "Sahih al-Bukhari 93",
+    "in_book_ref": "Book 3, Hadith 35"
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "549 Killed in 1,740 Terror Incidents in KP, 2026",
+      "summary": "Khyber Pakhtunkhwa recorded 1,740 terrorism-related incidents up to Dec. 15, 2026, killing 549 people – 254 police officers and 295 civilians – and injuring 1,399. Police suffered 552 injuries while civilians were injured 847 times. The force faced 588 attacks, thwarting about 60 percent. The Counter‑Terrorism Department carried out over 3,500 intelligence operations, arresting 974 suspects and killing 504 terrorists, including 13 most‑wanted. Courts convicted 43 terrorism cases, with 335 still on trial. Police also launched the province’s first UAV unit and seized eight tonnes of explosives.",
+      "points": [
+        "1,740 incidents, 549 deaths",
+        "254 police killed, 295 civilians killed",
+        "3,500+ CTD operations, 974 arrests"
+      ],
+      "why": "Why it matters: The high death toll and extensive attacks show the ongoing security challenge in KP and the need for stronger counter‑terrorism measures.",
+      "image": "https://www.geo.tv/assets/uploads/2026-12-27/696661_060825_updates.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455487/kp-records-1740-terrorism-related-incidents-in-2026-549-police-personnel-and-civilians-killed"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/696661-terror-takes-a-devastating-toll-on-kp-in-2026-claiming-549-lives-in-1740-incidents"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "BR Web Desk",
+      "published": "2026-12-27T05:49:21+00:00",
+      "time": "10:49 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Private‑Sector Borrowing Doubles in First Five Months of FY27",
+      "summary": "Bank lending to Pakistan’s private sector more than doubled in the July‑Dec 2026 period, rising to Rs582.6 billion from Rs202.8 billion a year earlier, according to the State Bank. The surge suggests stronger economic activity and could lift FY27 growth to 3‑3.7 %. Commercial banks led the increase, extending Rs359.9 billion while net debt retirement fell to Rs235.7 billion. Islamic banks lagged, advancing only Rs22.3 billion versus Rs71.3 billion last year. Meanwhile, the banking sector’s CASA ratio rose to 82 % in June 2026, helping lower funding costs.",
+      "points": [
+        "Borrowing up 190% to Rs582.6bn",
+        "Commercial banks lent Rs359.9bn",
+        "CASA ratio 82% in June 2026"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/25081937f94bb03.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054098/private-sector-borrowing-doubles-in-first-five-months-of-fy27-state-bank"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054101/current-account-and-savings-account-ratio-improves-by-1pc-in-june-2026-from-dec-2025"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "()",
+      "published": "2026-12-27T03:11:36+00:00",
+      "time": "8:11 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Deputy Prime Minister Dar Reviews Wheat Stocks",
+      "summary": "Deputy Prime Minister and Foreign Minister Ishaq Dar chaired a follow‑up meeting of the Wheat Import Steering Committee for 2026‑27, reviewing current stock levels and provincial supply needs. The committee agreed to import enough wheat to meet projected demand across all provinces, Azad Jammu and Kashmir, and Gilgit‑Baltistan. Dar instructed authorities to ensure swift shipment and port handling so wheat reaches markets quickly, warning against artificial shortages, hoarding, and profiteering, and promising strict action against violators.",
+      "points": [
+        "Committee to import wheat for all provinces",
+        "Dar warned against hoarding and promised strict action"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2024/05/664ab3a3c0056.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054052/dpm-dar-reviews-wheat-stock-positions"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "APP",
+      "published": "2026-12-27T03:13:11+00:00",
+      "time": "8:13 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Tiny Share of Salaried Taxpayers Pays Most Income Tax",
+      "summary": "An IMF report released on Dec 18 shows that only 1.9% of Pakistan's salaried taxpayers, those earning over Rs3.2 million a year, contribute 45.3% of all salary‑based income tax. The bottom 76.1% of earners, making between Rs600,000 and Rs1.2 million, pay just 5% of the tax. The report notes the tax base is highly concentrated and that the highest marginal rate applies at income levels far above regional peers. It suggests lowering the taxable‑income threshold from Rs600,000 to Rs500,000 could add over 50% more potential taxpayers, though revenue gains would be modest.",
+      "points": [
+        "1.9% of earners pay 45.3% of salary tax",
+        "Bottom 76.1% earn Rs0.6‑1.2 m, pay 5%",
+        "Threshold cut to Rs500,000 could add >50% taxpayers"
+      ],
+      "why": "Why it matters: The concentration means most tax revenue comes from a tiny elite, limiting fiscal fairness and growth.",
+      "image": "https://i.dawn.com/large/2026/01/120721069cc4cdd.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054081/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-bill"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054095/less-than-2pc-of-salaried-taxpayers-foot-over-45pc-of-income-tax-bill-imf-report"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Khalid Hasnain",
+      "published": "2026-12-27T02:24:19+00:00",
+      "time": "7:24 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistan Railways Reports Rising Profits Over Three Years",
+      "summary": "Pakistan Railways says it earned a total net profit of Rs15.33 billion in the last three fiscal years, a 29.5% increase. Revenue grew from Rs88.81 billion in FY2023‑24 to Rs115.02 billion in FY2025‑26. After covering expenses of Rs140.18 billion in FY2023‑24, the railway posted a Rs2.85 billion surplus in FY2024‑25 and a Rs12.48 billion profit in FY2025‑26. Officials attribute the rise to expanded commercial activities, stronger revenue streams, and better use of resources. The trend signals a positive financial trajectory for the state‑run rail system.",
+      "points": [
+        "Total profit Rs15.33 billion over three years",
+        "Revenue up 29.5% to Rs115.02 billion FY2025‑26",
+        "FY2025‑26 profit Rs12.48 billion"
+      ],
+      "why": "Why it matters: Improved profitability could reduce the railways' reliance on government subsidies and support broader economic development.",
+      "image": "https://i.dawn.com/large/2026/12/27092331bdd8acd.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054019/pakistan-railways-claims-positive-trajectory-in-its-financial-performance"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "The Newspaper's Staff Reporter",
+      "published": "2026-12-27T04:26:32+00:00",
+      "time": "9:26 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "Judicial Commission Revises Rules for High Court and Supreme Court Appointments",
+      "summary": "The Judicial Commission of Pakistan is reviewing new rules for appointing high‑court chief justices and elevating judges to the Supreme Court and Federal Constitutional Court. The draft narrows the pool for high‑court chief justice to the three most senior judges, aligning with Article 175A(3), while expanding the pool for Supreme Court and FCC elevations to five senior judges. The rules require written reasons if a senior judge is bypassed. The changes respond to controversy over the recent appointment of Lahore High Court Chief Justice Aalia Neelum, who was promoted ahead of two senior judges, highlighting the need for transparent seniority criteria.",
+      "points": [
+        "Chief justice chosen from three most senior judges",
+        "Supreme Court/FCC pool expanded to five senior judges",
+        "Must record reasons for bypassing senior judges"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/06/210854171ad4ffa.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054083/jcp-revises-criteria-for-judicial-appointments-elevations"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054096/judicial-commission-of-pakistan-considering-revised-rules-for-judicial-appointments-elevation"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Malik Asad",
+      "published": "2026-12-27T02:30:47+00:00",
+      "time": "7:30 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "JUI-F rejects talks amid crackdown and governor’s rule failure",
+      "summary": "Senator Maulana Attaur Rehman, the JUI-F Khyber Pakhtunkhwa emir, said on Saturday the party will not negotiate with the government because more than 1,000 JUI-F leaders and workers are detained across the province. He accused the authorities of a crackdown despite claims of dialogue and demanded a safe environment for talks. The party had planned protests on Dec 25 but postponed them for national holidays, allowing rallies to resume on Sunday. Rehman also criticised the federal emergency and governor’s rule, noting a deadly attack in Bara tehsil and rising inflation, and called for a new National Finance Commission award and respect for parliament.",
+      "points": [
+        "Over 1,000 JUI-F members detained province‑wide",
+        "Governor's rule in KP failed to stop Bara attack",
+        "Party protests postponed then resumed on Sunday"
+      ],
+      "why": "Why it matters: The standoff highlights deep political tension and security concerns in Khyber Pakhtunkhwa, affecting governance and public order.",
+      "image": "https://i.dawn.com/large/2026/12/020707005b75333.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054011/jui-f-says-no-to-talks-with-govt-amid-crackdown"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647626/jui-f-says-governors-rule-failed-to-restore-peace"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Bureau Report",
+      "published": "2026-12-27T04:29:16+00:00",
+      "time": "9:29 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 6,
+      "headline": "Funding cuts halt free kidney transplants in Peshawar",
+      "summary": "Free kidney transplant services at the Institute of Kidney Diseases, Hayatabad Medical Complex, were suspended after the provincial government cut funding for the Sehat Card Plus scheme by about 58 percent. The State Life Insurance Corporation, which runs the scheme, stopped financing transplants when only Rs3.5 billion was released for October‑November, far short of the Rs8.4 billion needed. Twenty patients were on the waiting list and ten were being screened when the halt occurred. Officials hope the withheld funds will be released soon, allowing the institute to resume transplants on Monday, Dec 28.",
+      "points": [
+        "Funding cut reduced SCP allocation by ~58%",
+        "Only Rs3.5 billion released for Oct‑Nov vs Rs8.4 billion needed",
+        "20 patients waiting, 10 in screening when services stopped"
+      ],
+      "why": "Why it matters: The suspension deprives vulnerable patients of life‑saving surgery and shows how budget cuts can disrupt essential health services.",
+      "image": "https://i.dawn.com/large/2021/08/6118ae728b90c.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054014/funding-cuts-halt-free-kidney-transplants-at-at-peshawars-institute-of-kidney-diseases"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ashfaq Yusufzai",
+      "published": "2026-12-27T04:24:11+00:00",
+      "time": "9:24 AM",
+      "n": 8
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Over 6,500 miscarriages recorded in Gaza amid war fallout",
+      "summary": "Gaza’s Health Ministry reported more than 6,500 miscarriages between January and September 2026, three times the number recorded in the second half of 2025. Deputy Health Minister Maher Shamiya said 74.4% of pregnant women face complications, while only 34.1% receive regular prenatal care. Anemia rose to 61% and 86.6% need psychological support. The war has destroyed 94% of hospitals and all fertility clinics, killing over 38,000 women and girls. He urged urgent measures to protect high‑risk pregnancies and restore health services.",
+      "points": [
+        "6,500+ miscarriages Jan‑Sept 2026",
+        "94% of Gaza hospitals damaged or destroyed",
+        "Anemia in pregnant women up to 61%"
+      ],
+      "why": "Why it matters: The health crisis threatens the survival of thousands of mothers and infants, underscoring the humanitarian impact of the conflict.",
+      "image": "https://i.tribune.com.pk/media/images/untitled-11797988760-0/untitled-11797988760-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647510/over-6500-miscarriages-recorded-in-gaza-in-9-months-amid-fallout-from-israeli-genocide"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-26T06:28:41+00:00",
+      "time": "11:28 AM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Netanyahu Calls New Anti‑Govt Protest in Tel Aviv",
+      "summary": "Former Israeli prime minister Benjamin Netanyahu urged his supporters to gather on Saturday evening at the corner of Begin and Kaplan streets in Tel Aviv. He called for a fresh protest a week after last weekend’s clashes that left 45 people arrested and 43 injured, including police. Netanyahu says the new government led by Gadi Eisenkot is illegitimate because it relies on Arab‑Israeli parties he labels supporters of terrorism. He appealed for a peaceful turnout, while police prepared a major presence and announced road closures. Eisenkot responded by scheduling a National Security Council meeting on Sunday to address violence and hate incitement.",
+      "points": [
+        "Thousands rallied at the previous protest",
+        "45 arrests and 43 injuries reported",
+        "Netanyahu scheduled the new protest for 8:30 pm"
+      ],
+      "why": "Why it matters: It could spark new violence and deepen political tension in Israel.",
+      "image": "https://i.dawn.com/large/2024/11/11103717468cd3a.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2053921/netanyahu-calls-fresh-anti-govt-protest-one-week-after-violent-clashes"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-26T11:37:14+00:00",
+      "time": "4:37 PM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Thousands Protest Ahead of Hasina's Planned Return to Bangladesh",
+      "summary": "Around 15,000 supporters of ousted prime minister Sheikh Hasina gathered in Faridpur, Bangladesh, on Saturday, some throwing Molotov cocktails and setting tires on fire. The protests come as Hasina, sentenced to death in absentia for crimes against humanity after a 2024 crackdown that killed about 1,400 people, announced she will try to re‑enter the country on Monday via the Benapole crossing from India. Police deployed checkpoints and special forces at the border, and rival BNP activists warned of possible clashes. The unrest highlights the deep political divide and the risk of violence if Hasina returns.",
+      "points": [
+        "15,000 supporters rallied in Faridpur",
+        "Hasina faces a death sentence in absentia",
+        "2024 crackdown killed ~1,400 people"
+      ],
+      "why": "Why it matters: Her return could reignite conflict and challenge Bangladesh’s political stability.",
+      "image": "https://i.tribune.com.pk/media/images/image-2026-12-26t200208-9951798297341-0/image-2026-12-26t200208-9951798297341-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647520/thousands-protest-in-bangladesh-as-ousted-pm-hasina-set-to-return-from-exile"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647513/ousted-bangladeshi-pm-hasina-reaffirms-return-plan-government-dismisses-it"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-26T09:58:10+00:00",
+      "time": "2:58 PM",
+      "n": 11
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Editorial: Eisenkot Mirrors Netanyahu on Gaza",
+      "summary": "The editorial argues that Israel’s new prime minister Gadi Eisenkot is continuing Benjamin Netanyahu’s harsh policies toward Palestinians. It notes that eight Palestinians were killed in Gaza on Saturday, bringing the death toll since Eisenkot took office to at least 57. The piece says Eisenkot has not eased the humanitarian crisis, despite promises to implement Trump’s 20‑point plan and allow more aid trucks, which remain far below the 600‑per‑day target. It calls on the international community to pressure Israel to stop the killings and unblock aid, warning that without action the suffering will continue.",
+      "points": [
+        "Eisenkot has not reduced Gaza killings",
+        "Aid deliveries are far below promised levels",
+        "International pressure is urged to stop the violence"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054072/palestinian-suffering"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-27T00:43:40+00:00",
+      "time": "5:43 AM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Ponzi schemes",
+      "summary": "The editorial argues that the SECP’s recent publication of 82 companies and their directors involved in unauthorised deposit‑taking is a long‑overdue step, but it alone will not help victims recover lost savings. It says the regulator must keep the list updated, enforce penalties, and work with law‑enforcement to pursue criminal cases, while banks should flag accounts linked to listed entities. The piece stresses that naming offenders deters future fraud but does little for those already defrauded, and calls for stricter visa checks and accountability for agencies that have been compromised.",
+      "points": [
+        "82 companies and directors named",
+        "Unpaid penalties exceed Rs14 billion",
+        "75 illegal call centres raided, 1,718 arrests"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054073/ponzi-schemes"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-27T00:43:40+00:00",
+      "time": "5:43 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Inequality and quota",
+      "summary": "The writer argues that Pakistan’s quota system is not a favour but a necessary response to deep educational inequality, especially for historically neglected regions. Citing UNDP data showing extremely low school completion in former FATA, the piece notes that without quotas, the civil service would be dominated by one province. It points out that even with quotas, Punjab still holds a disproportionate share of civil‑service posts. The author concludes that ending quotas requires first improving equal educational opportunities, and that reserved seats should continue to support marginalized domicile holders.",
+      "points": [
+        "Quota ensures representation from weak regions",
+        "Punjab holds 63% of CSS 2025 posts",
+        "Only 10% of former FATA students passed middle school"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054067/inequality-and-quota"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From InpaperMagazine",
+      "published": "2026-12-27T00:43:40+00:00",
+      "time": "5:43 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Can starving guards provide security?",
+      "summary": "The columnist argues that security guards in Karachi earn a meagre Rs30,000 a month for 12‑hour shifts seven days a week, without pension or medical benefits, leaving them unable to afford basic meals. He notes that a 2019 Supreme Court ruling excluded guards from the Shops and Establishment Act, preventing minimum‑wage protections. While the government faces economic challenges, the writer says private employers should still follow the spirit of the law and improve wages and welfare for these semi‑skilled workers, otherwise security cannot be effective.",
+      "points": [
+        "Guards earn Rs30,000 monthly",
+        "Supreme Court 2019 excluded guards from wage law",
+        "No pension or medical scheme coverage"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/27051418d0d7721.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054068/can-starving-guards-provide-security"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-27T00:43:40+00:00",
+      "time": "5:43 AM",
+      "n": 15
+    }
+  ]
+}
