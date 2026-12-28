@@ -81,6 +81,16 @@ python -m agent.main
 After that it runs every morning by itself. To change the time, edit the `cron` line in
 `.github/workflows/daily.yml` (it is in UTC = Pakistan time minus 5 hours).
 
+## ISSB Corner
+Every day the paper shows one **lecturette** (3-minute talk) and one **group discussion** topic, each with an opening line,
+three main points, one checked fact, and a closing line (group discussions also show how to answer someone who disagrees).
+- Topics live in `data/issb_topics.json` (26 group discussions, 20 lecturettes). Your own topics come first, then the most repeated ISSB topics.
+- The topics are written by hand, not by AI, so the facts stay correct. After the last topic it starts again from the first.
+- To add a topic, copy one block in that file, change the text, and save. To change the order, move the blocks.
+
+## Past days
+The left side of the page lists earlier editions with their top headline. On a phone, tap **Past days** at the top.
+
 ## Change things (agent/config.py)
 
 | Want to… | Change |
