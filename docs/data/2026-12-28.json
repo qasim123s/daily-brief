@@ -2,16 +2,14 @@
   "date": "2026-12-28",
   "engine": "Groq (openai/gpt-oss-120b)",
   "stats": {
-    "raw": 209,
-    "unique": 178,
+    "raw": 92,
+    "unique": 85,
     "sources": [
       "Business Recorder",
-      "Dawn",
-      "Express Tribune",
-      "Geo News"
+      "Express Tribune"
     ],
-    "chosen": 17,
-    "read_min": 10
+    "chosen": 12,
+    "read_min": 6
   },
   "hadith": {
     "collection": "Sahih al-Bukhari",
@@ -24,284 +22,68 @@
     "reference": "Sahih al-Bukhari 6494",
     "in_book_ref": "Book 81, Hadith 83"
   },
+  "issb": {
+    "lecturette": {
+      "title": "Is a shortcut necessary for success?",
+      "opening": "Shortcuts may save time today, but they often cost us more tomorrow. Real success has no lift; you have to take the stairs.",
+      "points": [
+        {
+          "head": "Shortcuts break trust",
+          "text": "Cheating in exams or lying in business may work once. When it is caught, everything is lost."
+        },
+        {
+          "head": "Hard work builds skill",
+          "text": "The person who does the work learns. The person who takes a shortcut only gets a result, not ability."
+        },
+        {
+          "head": "Smart work is different",
+          "text": "Using better methods and planning is not a shortcut. It is working wisely and honestly."
+        }
+      ],
+      "fact": "Thomas Edison's team tested thousands of materials before they found one that made a light bulb work for long.",
+      "fact_source": "History of the light bulb",
+      "closing": "So I believe success needs smart, honest work, not shortcuts. What comes quickly, usually goes quickly.",
+      "number": 1,
+      "total": 20
+    },
+    "gd": {
+      "title": "Discipline is a must for success",
+      "opening": "I agree with this topic. Talent opens the door, but discipline is what keeps you inside the room.",
+      "points": [
+        {
+          "head": "It turns goals into habits",
+          "text": "Everyone has goals. A disciplined person does the small daily work even on days he does not feel like it."
+        },
+        {
+          "head": "It builds trust",
+          "text": "When you are on time and keep your word, people give you responsibility. That is how leaders are chosen."
+        },
+        {
+          "head": "Nations need it too",
+          "text": "A country with rules that are followed grows faster than a country with good laws that nobody respects."
+        }
+      ],
+      "other_side": "Some will say luck and contacts matter more. They do help sometimes, but luck without discipline does not last. Discipline is the one thing fully in our control.",
+      "fact": "Quaid-e-Azam gave Pakistan three words: Unity, Faith and Discipline. And Arshad Nadeem won Olympic gold in Paris 2024 with a record throw of 92.97 metres after years of steady training with very few facilities.",
+      "fact_source": "Pakistan's national motto; Paris 2024 Olympic results",
+      "closing": "So success is not one big jump. It is many small steps taken on time. That is discipline.",
+      "number": 1,
+      "total": 26
+    }
+  },
   "stories": [
     {
       "section": "pakistan",
-      "category": "Economy",
+      "category": "Diplomacy",
       "importance": 9,
-      "headline": "SBP chief says Pakistan ready for sustainable growth",
-      "summary": "State Bank Governor Jameel Ahmed told Dawn Pakistan can sustain long‑term growth without harming macro stability. He said the economy must shift from consumption to investment, manufacturing and exports. Growth fell 0.3% in 2023 but rose to 2.6% in FY24, is projected at 3.1‑3.2% in FY25 and 3.7% in FY26, above the 3.5% historic average. Ahmed noted a manageable external account, rising remittances, improving exports and slower government borrowing as reasons for optimism. He warned that without growth, rising labour‑force numbers will raise unemployment. Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.",
+      "headline": "Six Nations Reject Sudan Interference",
+      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday warning that armed groups linked to Sudan's Rapid Support Forces have crossed from Ethiopia into Sudan. They said the move could raise fighting and threaten stability in Sudan and the Horn of Africa. The six countries reaffirmed support for Sudan's sovereignty, unity and territorial integrity and urged neighbours to secure borders, stop cross‑border support and avoid actions that could widen the war. They called for cooperation to contain the escalation and achieve a Sudanese‑led political settlement.",
       "points": [
-        "Growth projected near 4% this year",
-        "External account manageable, remittances rising",
-        "Shift needed from consumption to investment"
-      ],
-      "why": "Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.",
-      "image": "https://i.dawn.com/large/2026/12/2803590405497de.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054298/economy-better-placed-to-sustain-growth-sbp-chief"
-        },
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 2,
-      "writer": "Nasir Jamal",
-      "published": "2026-12-28T02:25:16+00:00",
-      "time": "7:25 AM",
-      "n": 1
-    },
-    {
-      "section": "pakistan",
-      "category": "Diplomacy",
-      "importance": 8,
-      "headline": "NHA mobilises teams to clear snow‑blocked highways",
-      "summary": "The National Highway Authority, following orders from Federal Communications Minister Abdul Aleem Khan, deployed staff and machinery to clear snow on highways in Khyber Pakhtunkhwa and Gilgit‑Baltistan. Snowfall affected Lowari Tunnel, Chitral, Swat and Shangla, but N‑45, N‑145, N‑95 and N‑90 remain open. Teams are on high alert, coordinating with local officials, police and rescue services to keep traffic flowing and assist stranded travellers. The GB chief minister also ordered emergency measures to reopen roads and restore power after heavy snow and temperatures down to minus 20°C. Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.",
-      "points": [
-        "Snow affecting Lowari Tunnel, Chitral, Swat, Shangla",
-        "N‑45, N‑145, N‑95, N‑90 kept open",
-        "GB temperatures as low as -20°C"
-      ],
-      "why": "Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.",
-      "image": "https://i.dawn.com/large/2024/02/65d2bb3b1efba.jpg",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054293/national-highway-authority-teams-mobilised-to-clear-roads"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Syed Irfan Raza",
-      "published": "2026-12-28T03:12:38+00:00",
-      "time": "8:12 AM",
-      "n": 2
-    },
-    {
-      "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "Six nations warn of Sudan‑Ethiopia border escalation",
-      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkey issued a joint statement expressing concern over renewed fighting in Sudan near the Ethiopian border. They said the Rapid Support Forces had crossed from Ethiopia, heightening the three‑year civil war that has killed tens of thousands and displaced millions. The six countries reaffirmed full support for Sudan’s sovereignty, urged neighboring states to secure borders and stop using territory for attacks, and called for a Sudan‑led political settlement. Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.",
-      "points": [
-        "RSF crossed from Ethiopia into Sudan",
-        "Six countries issued joint warning",
-        "Conflict has killed tens of thousands"
-      ],
-      "why": "Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.",
-      "image": "https://i.dawn.com/large/2026/12/28105115a56cb85.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "",
-      "published": "2026-12-28T06:00:52+00:00",
-      "time": "11:00 AM",
-      "n": 3
-    },
-    {
-      "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "US Economic Pressure on Iran Strains Pakistan",
-      "summary": "The Trump administration has intensified sanctions on Iran, launching Operation Economic Outcast on August 24 and adding more targets on December 18, covering shipping, gold, aviation and digital assets. CIA Director John Ratcliffe said Iran could run out of oil export income by the end of December due to a naval blockade, ending 47 years of oil revenue. Iranian crude stocks on tankers in Southeast Asia are now almost empty, and analysts warned revenue could stop by mid‑December. While the US waits for Iran to concede, President Trump told reporters after meeting Israel’s new prime minister that the US will not resume combat, focusing on economic pressure. Pakistan must now balance US demands with its own strategic interests in the region.",
-      "points": [
-        "Operation Economic Outcast began August 24, expanding sanctions.",
-        "December 18 sanctions added shipping, gold, aviation targets.",
-        "Ratcliffe predicts Iran may lose oil income by end‑December."
-      ],
-      "why": "Why it matters: The sanctions could cripple Iran’s economy and force regional diplomatic shifts, putting Pakistan in a difficult position.",
-      "image": "https://i.dawn.com/large/2026/04/25081343406baf3.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054086/us-squeeze-on-iran-puts-pakistan-in-a-bind"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Syed Rashid Husain",
-      "published": "2026-12-28T03:18:25+00:00",
-      "time": "8:18 AM",
-      "n": 4
-    },
-    {
-      "section": "pakistan",
-      "category": "Society",
-      "importance": 6,
-      "headline": "Punjab Police Report 75% Drop in Major Crimes",
-      "summary": "Punjab police say serious crimes have fallen sharply in 2026 compared with 2025. Robbery and dacoity cases dropped 75%, vehicle snatching 74% and vehicle theft 61%. Murders fell 30% overall and 65% in robbery‑related killings. The police recorded 65,000 fewer vehicle thefts and 1,294 fewer murders. Over 51,000 drug cases were logged and nearly 52,000 suspects arrested. The province introduced AI‑based “Safe City” surveillance and plans to expand technology, AI and a research centre in 2027 to improve crime prevention, traffic management and counter‑terrorism. New reporting tools include helplines, virtual stations and safety apps.",
-      "points": [
-        "Robbery and dacoity down 75% in 2026.",
-        "Vehicle theft down 61%; murders down 30%.",
-        "AI‑based Safe City system now in all districts."
-      ],
-      "why": "Why it matters: The sharp crime decline and new AI tools show a major shift in policing that could improve public safety and set a model for other regions.",
-      "image": "https://i.tribune.com.pk/media/images/punjabpolicegeneric1660669675-0/punjabpolicegeneric1660669675-0.jpg",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054245/punjab-police-claim-70pc-reduction-in-heinous-crimes-compared-to-2024"
-        },
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2647772/punjab-police-claim-75-drop-in-crime"
-        }
-      ],
-      "sources": [
-        "Dawn",
-        "Express Tribune"
-      ],
-      "parts": 2,
-      "writer": "Our Staff Reporter",
-      "published": "2026-12-27T23:43:05+00:00",
-      "time": "4:43 AM",
-      "n": 5
-    },
-    {
-      "section": "pakistan",
-      "category": "Climate & Weather",
-      "importance": 7,
-      "headline": "Snowstorm Kills Three, Traps Hundreds in AJK",
-      "summary": "Heavy snowfall and landslides in Azad Jammu and Kashmir over 24 hours killed three people and injured six, while a bridge collapse left one missing. Two tourists were killed and one injured when a boulder hit their vehicle in Upper Neelum Valley. A 117‑metre bridge gave way under snow weight, dropping eight people into the Neelum River; seven were rescued, one remains missing. Snow also destroyed five houses, damaged another, and killed three livestock. Road blockages stranded 21 travelers, who were later rescued with army and local help. Authorities continue rescue and recovery operations.",
-      "points": [
-        "Two tourists killed, one injured by boulder in Neelum Valley.",
-        "Bridge collapse left eight in river, seven rescued, one missing.",
-        "Five houses destroyed, multiple road blockages rescued."
-      ],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/280806485f95975.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Tariq Naqash",
-      "published": "2026-12-28T04:34:36+00:00",
-      "time": "9:34 AM",
-      "n": 6
-    },
-    {
-      "section": "pakistan",
-      "category": "Economy",
-      "importance": 6,
-      "headline": "Pakistan Refinery Restarts After Fire Shutdown",
-      "summary": "Pakistan Refinery Limited announced on December 27 that it restarted its crude distillation unit, ending a nine‑day shutdown caused by a fire on December 18 in furnace 103‑B1. The fire forced the CDU, platformer, hydrotreater and ISOM units to close for safety. After inspecting the second furnace and finding it satisfactory, the company resumed operations. PRL, a hydro‑skimming refinery in Karachi with a 50,000‑barrel‑per‑day capacity, is owned by Pakistan State Oil and is expanding to 100,000 barrels per day and Euro‑V fuels under its REUP project.",
-      "points": [
-        "Fire occurred Dec 18 in CDU furnace 103‑B1",
-        "Operations resumed Dec 27 after safety checks",
-        "Refinery processes 50,000 barrels daily",
-        "Expansion aims to double capacity to 100,000 barrels"
-      ],
-      "why": "Why it matters: The restart restores fuel supply and supports the refinery’s plan to increase capacity and produce cleaner fuels.",
-      "image": "https://i.brecorder.com/large/2026/12/28102631c21fc11.webp",
-      "links": [
-        {
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown"
-        }
-      ],
-      "sources": [
-        "Business Recorder"
-      ],
-      "parts": 1,
-      "writer": "BR Web Desk",
-      "published": "2026-12-28T05:27:13+00:00",
-      "time": "10:27 AM",
-      "n": 7
-    },
-    {
-      "section": "pakistan",
-      "category": "Economy",
-      "importance": 6,
-      "headline": "Government to Formalise New Cotton Board in Early January",
-      "summary": "Sources say Pakistan’s federal government will officially notify the newly formed Pakistan Cotton Board in the first week of January to revive the struggling cotton sector. The board will have 22 members: 12 private‑sector representatives (including six from Aptma and three from the Cotton Ginners Association), six public‑sector members, two farmer seats and two research seats. It will oversee the Pakistan Central Cotton Committee and the Cotton Standards Institute, channel cotton cess funds into research, and coordinate a restructuring of the Agricultural Research Council with Chinese experts. Successful experimental sowing in coastal Sindh could start the ginning season by mid‑April, potentially lowering import costs for raw cotton and edible oil.",
-      "points": [
-        "Board to be notified first week of Jan",
-        "22 members: 12 private, 6 public, 2 farmers, 2 researchers",
-        "Experimental sowing in Sindh may start ginning by mid‑April",
-        "Cess funds directed to cotton research"
-      ],
-      "why": "Why it matters: The board aims to boost domestic cotton production, reduce imports and support the textile industry.",
-      "image": "https://i.dawn.com/large/2026/03/240810485f6de99.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Our Staff Reporter",
-      "published": "2026-12-28T05:12:40+00:00",
-      "time": "10:12 AM",
-      "n": 8
-    },
-    {
-      "section": "pakistan",
-      "category": "Economy",
-      "importance": 6,
-      "headline": "Daytime Power Gains from Solar, Nighttime Still a Challenge",
-      "summary": "Pakistan’s energy planners learned in 2026 that external conflicts can affect gas supplies, as the Iran‑Houthi war cut LNG shipments through the Strait of Hormuz, reducing Qatar‑supplied cargoes from eight in February to none by April. Daytime load was eased by 6‑7 GW of rooftop solar, but night‑time demand still required gas‑fired, coal, furnace‑oil and diesel plants, pushing marginal electricity costs from Rs19 per unit in February to Rs94 at the crisis peak in July. The country’s REUP project and solar growth have lessened reliance on gas, but night‑time shortages remain unresolved.",
-      "points": [
-        "LNG cargoes fell to zero by April 2026",
-        "Solar cuts daytime load by 6‑7 GW",
-        "Marginal cost rose from Rs19 to Rs94 per unit",
-        "Night‑time demand still met by costly coal and diesel"
-      ],
-      "why": "Why it matters: High night‑time power costs and reliance on expensive fuels threaten affordability and energy security.",
-      "image": "https://i.dawn.com/large/2026/12/280324191eac7b0.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Ahtasam Ahmad",
-      "published": "2026-12-28T03:32:01+00:00",
-      "time": "8:32 AM",
-      "n": 9
-    },
-    {
-      "section": "pakistan",
-      "category": "Diplomacy",
-      "importance": 7,
-      "headline": "Pakistan and Five Nations Reject Sudan Interference",
-      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday warning that armed groups linked to Sudan's Rapid Support Forces have crossed from Ethiopia into Sudan. They said the movement could raise fighting and threaten stability in Sudan and the Horn of Africa. The six countries reaffirmed support for Sudan's sovereignty, unity and territorial integrity and condemned any use of another country's land for attacks. They urged neighbours to secure borders, stop armed infiltrations and avoid actions that could widen the war, calling for a Sudan‑led political settlement.",
-      "points": [
-        "Six countries issued the statement on Sunday",
+        "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued the statement",
         "RSF fighters entered Sudan from Ethiopia",
-        "Conflict has killed tens of thousands and displaced millions",
-        "They called for border security and respect for Sudan's sovereignty"
+        "Call for border security and non‑interference"
       ],
-      "why": "Why it matters: The cross‑border movement risks expanding Sudan's civil war and destabilising the wider region.",
+      "why": "Why it matters: the incursion could expand the civil war and destabilise the wider region.",
       "image": "https://i.brecorder.com/large/2026/12/281232523110046.webp",
       "links": [
         {
@@ -316,205 +98,320 @@
       "writer": "BR Web Desk",
       "published": "2026-12-28T07:34:18+00:00",
       "time": "12:34 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Rawalpindi Construction Costs Jump 50%",
+      "summary": "Construction prices in Rawalpindi have risen up to 50% since early 2025, driven by higher costs for cement, bricks, steel, timber, gravel, sand and labour. A five‑marla double‑storey house now costs between Rs12 million and Rs12.5 million, up from Rs8.5 million, while a mason earns Rs3,000 a day and a labourer Rs1,700. Cement bags cost Rs1,650‑Rs1,700 and steel bars Rs286,000 per tonne. The surge makes home building harder for private buyers and has forced the suspension of several public‑sector projects.",
+      "points": [
+        "House cost rose to Rs12‑12.5 million",
+        "Mason wage now Rs3,000 daily",
+        "Cement bag Rs1,650‑Rs1,700"
+      ],
+      "why": "Why it matters: higher building costs reduce housing affordability and strain government development schemes.",
+      "image": "https://i.tribune.com.pk/media/images/cement1785811348-0/cement1785811348-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647748/construction-costs-surge-50-in-rawalpindi"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-27T20:41:56+00:00",
+      "time": "1:41 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Pakistan Refinery Restarts After Fire",
+      "summary": "Pakistan Refinery Limited announced on December 27 that it has resumed operations after a fire on December 18 forced the shutdown of its crude distillation unit and related units. The refinery, which processes 50,000 barrels of crude per day at its Korangi Creek complex, inspected the damaged furnace and cleared it for restart. PRL, owned by Pakistan State Oil, is also carrying out an expansion project to double capacity to 100,000 barrels per day and produce Euro‑V fuels using deep conversion technology. The restart restores fuel supply while the upgrade proceeds.",
+      "points": [
+        "Fire occurred Dec 18, shutdown of CDU",
+        "Operations resumed Dec 27",
+        "Current capacity 50,000 bpd, expansion to 100,000 bpd"
+      ],
+      "why": "Why it matters: restarting the plant secures fuel supply and advances the refinery’s capacity‑doubling upgrade.",
+      "image": "https://i.brecorder.com/large/2026/12/28102631c21fc11.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-28T05:27:13+00:00",
+      "time": "10:27 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "K-P Police Claim 60% Terror Attack Foiled",
+      "summary": "The Khyber-Pakhtunkhwa police reported 1,740 terrorism incidents up to Dec. 15, with 588 attacks on police. In these events 254 police officers died, 552 were injured, 295 civilians were killed and 847 wounded. Police say modern equipment and stronger stations helped foil 60% of attacks. The Counter Terrorism Department carried out over 3,500 intelligence operations, arresting 974 suspects, killing 504 terrorists and seizing more than 8,000 kg of explosives and other weapons. Seventeen suicide attacks and 187 bomb blasts were recorded, with eight suicide bombers killed before striking. Courts sentenced 43 terror cases, while 335 remain pending.",
+      "points": [
+        "1,740 terrorism incidents reported",
+        "588 attacks on police",
+        "254 police killed, 295 civilians killed",
+        "60% of attacks foiled"
+      ],
+      "why": "Why it matters: It shows the scale of violence in K-P and the police’s claimed success in preventing many attacks.",
+      "image": "https://i.tribune.com.pk/media/images/KP-Police1704864549-0/KP-Police1704864549-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647791/k-p-police-claim-foiling-60-per-cent-of-terror-attacks"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-27T22:58:29+00:00",
+      "time": "3:58 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Punjab Seizes Subsidised Flour, Suspends Three Mill Licences",
+      "summary": "Punjab's Food Department seized 1,800 bags of subsidised flour on Sunday and suspended licences of three mills for illegal sales. Officials say the flour was collected from city shops and moved to be sold at higher prices. A case was filed and show‑cause notices sent to 12 mills involved in irregularities. In Attock, authorities also seized 12 tonnes of flour being transported without permission and registered a case. The actions aim to stop misuse of subsidised food and enforce proper distribution rules.",
+      "points": [
+        "1,800 bags of flour seized",
+        "Three mill licences suspended",
+        "12 tonnes seized in Attock",
+        "Show‑cause notices to 12 mills"
+      ],
+      "why": "Why it matters: It highlights enforcement against the illegal resale of subsidised food, protecting public subsidies.",
+      "image": "https://i.tribune.com.pk/media/images/flour-mills1783805301-0/flour-mills1783805301-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647770/subsidised-flour-seized-3-mill-permits-suspended"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "APP",
+      "published": "2026-12-27T21:47:39+00:00",
+      "time": "2:47 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "Police Order Strict Security for Foreigners During New Year",
+      "summary": "City Police Officer Tanveer Hussain ordered heightened security for foreign nationals and the New Year celebrations. He instructed officers to boost patrols, prevent street crimes, and handle women’s cases quickly. The police were told to identify flashpoints to avoid clashes, increase road patrols in foggy weather, and assist travelers. Violators of New Year security rules will face strict action. Hussain also urged courteous treatment of citizens at police stations to build public confidence.",
+      "points": [
+        "Security ordered for foreign nationals",
+        "Increased patrols for fog and New Year",
+        "Priority handling of women’s cases",
+        "Strict action for violators"
+      ],
+      "why": "",
+      "image": "https://i.tribune.com.pk/media/images/police-protection1798428395-0/police-protection1798428395-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647777/strict-security-of-foreigners-ordered"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-27T21:47:39+00:00",
+      "time": "2:47 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "Gujranwala police seize weapons, arrest 12",
+      "summary": "Gujranwala police arrested twelve men and seized a large cache of illegal firearms after intelligence‑based raids in Nowshera Virkan, Kotwali, Satellite Town, Sabzi Mandi and Eminabad. The haul included a G3 rifle, nine Kalashnikovs, two repeaters, two 12‑bore rifles, three 9mm pistols, three .30‑bore pistols, 40 magazines, three ammunition pouches and hundreds of rounds. Police said the suspects had displayed weapons and frightened the public, and some have prior records. Investigators will check if they are linked to other crimes. Authorities urged citizens to surrender illegal arms and report weapon sales, promising confidentiality for informants.",
+      "points": [
+        "12 suspects arrested",
+        "Cache: G3 rifle, 9 Kalashnikovs, many pistols",
+        "Raids covered five city areas",
+        "Police urge public to surrender weapons"
+      ],
+      "why": "Why it matters: Removing illegal guns helps protect public safety and deters crime.",
+      "image": "https://i.tribune.com.pk/media/images/arrested1783635212-0/arrested1783635212-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647776/gujranwala-police-arrest-12-seize-cache-of-weapons"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Shahzad Akram",
+      "published": "2026-12-27T21:47:39+00:00",
+      "time": "2:47 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "FIA arrests four in visa fraud scheme",
+      "summary": "The Federal Investigation Agency (FIA) arrested four men—Muhammad Farooq, Waqar Ghauri, Ijaz Ahmed and Usman Zafar—accused of running a visa fraud and human‑smuggling operation. They allegedly collected large sums from citizens by promising work or study visas abroad. Farooq is said to have taken Rs3.4 million for a work visa, Ijaz Rs1.015 million for another work visa, and Usman about Rs1.4 million for a study visa. The arrests aim to curb illegal immigration and protect people from financial loss.",
+      "points": [
+        "Four suspects arrested",
+        "Fraud totals over Rs5.8 million",
+        "Victims duped with fake work/study visas",
+        "FIA targets human‑smuggling network"
+      ],
+      "why": "Why it matters: Stopping visa scams protects citizens from financial loss and curbs illegal migration.",
+      "image": "https://i.tribune.com.pk/media/images/fia1783814520-0/fia1783814520-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647773/fia-arrests-four-for-visa-fraud"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Our Correspondent",
+      "published": "2026-12-27T21:47:39+00:00",
+      "time": "2:47 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Quetta subsidised flour offered as prices hit Rs4,000",
+      "summary": "In Quetta, the market price of a 20‑kg bag of flour rose to Rs4,000, straining low‑ and middle‑income families. In response, the Balochistan Food Department, following the Chief Minister’s orders, began distributing subsidised flour at 25 points across the city at Rs2,465 per bag. Between 7,000 and 10,000 bags are supplied daily from 15 approved mills, with strict monitoring of transport and quality. Officials urged residents to report any issues with price, weight or quality, hoping the programme will ease household budgets amid rising food costs.",
+      "points": [
+        "Open‑market flour price Rs4,000 per 20 kg bag",
+        "Subsidised flour sold for Rs2,465 at 25 sites",
+        "7,000‑10,000 bags distributed daily",
+        "Quality and transport closely monitored"
+      ],
+      "why": "Why it matters: Affordable flour helps families cope with inflation and prevents food insecurity.",
+      "image": "https://i.tribune.com.pk/media/images/2023468-FlourmillsPh_1735799968/2023468-FlourmillsPh_1735799968.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647793/quetta-flour-price-reaches-rs400020kg"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-27T22:58:29+00:00",
+      "time": "3:58 AM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Trump Claims US Precision Strike on Cuba",
+      "summary": "President Donald Trump said the United States launched a precision strike on military facilities in Havana, targeting a naval shipyard and offensive drone and missile programs. He posted on Truth Social that the attack was successful, destroying many weapons, and warned that any further Cuban aggression would bring a stronger response. The strike began around 2 a.m., was limited, and no additional attacks are planned. U.S. officials, including Secretary of State Marco Rubio and Defense Secretary Pete Hegseth, supported the claim, while Iran condemned the action as aggression. The move raises concerns about escalating tensions with Cuba and the ongoing war with Iran.",
+      "points": [
+        "Strike occurred at 2 a.m., limited scope",
+        "Trump warned of harsher attacks if Cuba acts"
+      ],
+      "why": "Why it matters: It could heighten U.S.-Cuba tensions and affect regional stability amid other conflicts.",
+      "image": "https://i.tribune.com.pk/media/images/image-2026-12-03t200226-7361796310186-0/image-2026-12-03t200226-7361796310186-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647807/trump-says-us-military-launched-precision-strike-against-cuba"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-28T02:17:33+00:00",
+      "time": "7:17 AM",
       "n": 10
     },
     {
       "section": "world",
       "category": "World",
-      "importance": 9,
-      "headline": "Russia Strikes Kyiv After Christmas Ceasefire Ends",
-      "summary": "A day after a 48‑hour Christmas ceasefire ended, Russia launched missiles and drones at Ukraine's capital, Kyiv, killing one civilian and injuring 13. The attacks hit a power plant, high‑voltage substations in Kyiv and nearby regions, and caused power outages in parts of the city and in Volyn, Zhytomyr and Zaporizhzhia. Ukraine's air force shot down 56 of 73 drones and reported additional drones continuing to fly. Russia said it targeted temporary deployment sites of Ukrainian troops in 42 districts, while both sides accused each other of ceasefire violations.",
+      "importance": 7,
+      "headline": "13 Israeli Police Injured in Tel Aviv Protest Clash",
+      "summary": "Thirteen police officers were injured and ten protesters arrested during a violent clash in Tel Aviv on Saturday. Thousands of right‑wing supporters of opposition leader Benjamin Netanyahu broke through police barricades, set fires and launched fireworks, blocking the Ayalon Highway. Prime Minister Gadi Eisenkot vowed to protect the right to protest but promised a crackdown on violence, calling it racist and incited. Netanyahu accused the government of undermining democracy. Police used stun grenades, water cannons and mounted units, deploying about 2,000 officers, double the previous week's force, to disperse the crowd.",
       "points": [
-        "One person killed, 13 injured in Kyiv",
-        "56 of 73 drones were downed",
-        "Power plant and substations damaged",
-        "Ceasefire ended at 9:01 pm GMT Friday"
+        "13 officers injured, 7 hospitalized",
+        "10 protesters arrested",
+        "2,000 police deployed, twice previous week"
       ],
-      "why": "Why it matters: The strike shows Russia resuming large‑scale attacks on civilian infrastructure, worsening humanitarian conditions in Kyiv.",
-      "image": "https://i.dawn.com/large/2026/12/27075348579d209.webp",
+      "why": "Why it matters: The incident highlights deep political divisions in Israel and challenges to public order.",
+      "image": "https://i.tribune.com.pk/media/images/33651798398519-0/33651798398519-0.jpg",
       "links": [
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires"
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647687/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-government-rally-in-tel-aviv"
         }
       ],
       "sources": [
-        "Dawn"
+        "Express Tribune"
       ],
       "parts": 1,
       "writer": "",
-      "published": "2026-12-27T02:54:26+00:00",
-      "time": "7:54 AM",
+      "published": "2026-12-27T13:56:37+00:00",
+      "time": "6:56 PM",
       "n": 11
     },
     {
       "section": "world",
       "category": "World",
-      "importance": 8,
-      "headline": "Ancient Silk Manuscript Returns to China",
-      "summary": "The National Cultural Heritage Administration announced that Volume I of the 2,300‑year‑old Zidanku Silk Manuscript has been returned to China after 80 years abroad. The Arthur M. Sackler Foundation donated the volume in November, and it arrived in Beijing on November 11 before being placed in the Hunan Museum in Changsha. This completes the return of all three volumes, which were stolen in 1942, taken to the United States in 1946, and gradually repatriated since 2025. The manuscript, the oldest known Chinese silk text, contains over 900 characters and paintings that reveal ancient views on the universe, rituals and military practices.",
+      "importance": 6,
+      "headline": "At Least 21 Killed in Cameroon Concert Crowd Crush",
+      "summary": "A crowd crush at a concert for French‑Congolese rapper Tiakola in Yaoundé, Cameroon, killed at least 21 people on Saturday, according to the prime minister’s office. The event was held at a military stadium, and thousands of fans tried to enter through narrow gates, causing a deadly pile‑up. Witnesses described people pushing from both ends and clinging to walls. The government reported 31 injuries, none serious, and urged calm, warning against false information online. Tiakola, 27, was on an African tour when the tragedy occurred.",
       "points": [
-        "Volume I returned in November 2024",
-        "Manuscript dates to the Warring States period",
-        "Now housed in Hunan Museum, Changsha",
-        "All three volumes have been repatriated"
+        "21 dead, 31 injured",
+        "Concert held at military stadium in Yaoundé",
+        "Thousands attempted entry through small gates"
       ],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/12/2803091266dfea6.webp",
+      "why": "Why it matters: The tragedy raises concerns about crowd safety standards at large public events in Cameroon.",
+      "image": "https://i.tribune.com.pk/media/images/01010101798396174-0/01010101798396174-0.jpg",
       "links": [
         {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054261/us-returns-2300-year-old-silk-manuscript-volume-to-china"
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647684/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon"
         }
       ],
       "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "China Daily, ANN",
-      "published": "2026-12-27T23:42:41+00:00",
-      "time": "4:42 AM",
-      "n": 12
-    },
-    {
-      "section": "world",
-      "category": "World",
-      "importance": 8,
-      "headline": "Israeli strike kills Hezbollah commander near Beirut",
-      "summary": "The Israeli military killed Hezbollah’s military commander Abu Issa, also known as Mohammed Ali Sharf, in a strike on Saturday in the Mount Lebanon area south of Beirut. It was the first senior Hezbollah figure killed under Israel’s new leadership and the closest strike to the capital since the US‑brokered ceasefire in June. Israel said the commander led efforts to rebuild Hezbollah’s forces, posing a threat to Israeli civilians. Hezbollah’s health workers searched a damaged apartment building for bodies. Prime Minister Gadi Eisenkot’s minority government has kept border safety rules unchanged despite the attack.",
-      "points": [
-        "Abu Issa killed in Mount Lebanon strike",
-        "First senior Hezbollah death under new Israeli leadership",
-        "Strike closest to Beirut since June ceasefire"
-      ],
-      "why": "Why it matters: The killing shows Israel’s willingness to target high‑level Hezbollah leaders, raising tensions near the ceasefire line.",
-      "image": "https://i.dawn.com/large/2026/12/27101134542b518.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says"
-        }
-      ],
-      "sources": [
-        "Dawn"
+        "Express Tribune"
       ],
       "parts": 1,
       "writer": "",
-      "published": "2026-12-27T05:14:54+00:00",
-      "time": "10:14 AM",
-      "n": 13
-    },
-    {
-      "section": "opinion",
-      "category": "Opinion",
-      "importance": 7,
-      "headline": "Emerging defence ties could reshape Pakistan’s future",
-      "summary": "The writer argues that shifting geopolitics will create new opportunities for Pakistan, especially through defence cooperation groups like the R4 (Pakistan, Turkey, Egypt, Saudi Arabia) and the E4 (UK, France, Germany, Italy). These alliances are forming as trust in US security guarantees wanes, prompting Europe and Gulf states to seek joint defence projects, such as drone technology transfers from Ukraine. Pakistan can join these supply chains, boosting its manufacturing sector and affecting income equality. The writer also notes stable US‑China relations after a Trump‑Xi dinner, but expects continued competition over AI chips and trade.",
-      "points": [
-        "R4 and E4 groups signal new defence cooperation",
-        "Ukraine’s drone deals open supply‑chain chances for Pakistan",
-        "US‑China ties remain stable but chip rivalry continues"
-      ],
-      "why": "",
-      "image": "https://i.dawn.com/large/2026/10/12064314e0055e0.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054312/coming-challenges"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Huma Yusuf",
-      "published": "2026-12-27T23:52:41+00:00",
-      "time": "4:52 AM",
-      "n": 14
-    },
-    {
-      "section": "opinion",
-      "category": "Opinion",
-      "importance": 7,
-      "headline": "Pope calls for end to civilian suffering worldwide",
-      "summary": "The writer says the Pope’s Christmas message highlighted civilian hardships in Gaza, Sudan and Ukraine, urging global powers to act for peace. It points out that major states, including the US supporting Israel and patrons of Sudan’s generals, enable ongoing violence. The writer stresses that the UN Charter already demands peaceful dispute resolution, yet powerful nations often break it. He argues that despite seeming idealism, a shift toward humane, peaceful policies is essential to protect future generations and allow ordinary people, like a mother in Zaporizhzhia, to celebrate safely.",
-      "points": [
-        "Pope urges end to civilian suffering in multiple wars",
-        "Major powers’ support fuels ongoing conflicts",
-        "UN Charter calls for peaceful dispute resolution"
-      ],
-      "why": "",
-      "image": "https://www.dawn.com/_img/social-default.jpg",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054310/a-plea-for-peace"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Editorial",
-      "published": "2026-12-27T23:52:55+00:00",
-      "time": "4:52 AM",
-      "n": 15
-    },
-    {
-      "section": "opinion",
-      "category": "Opinion",
-      "importance": 7,
-      "headline": "Risk to turtles",
-      "summary": "The editorial argues that Pakistan’s wildlife, especially sea turtles near Karachi, faces growing threats from rapid city expansion and climate change. Construction encroaches on nesting beaches, and hotter weather harms egg hatching. Although the Sindh Wildlife Department and WWF‑Pakistan have released about 800,000 baby turtles since 1979, three of the four local species have largely disappeared, leaving only green turtles at risk. The piece says protecting turtles will require coastal clean‑ups, bans on building near nests, shaded hatcheries, and sustained public education, especially for schoolchildren, to ensure long‑term conservation.",
-      "points": [
-        "~800,000 baby turtles released since 1979",
-        "Three of four turtle species have vanished",
-        "Karachi’s population growth threatens nesting beaches"
-      ],
-      "why": "",
-      "image": "https://www.dawn.com/_img/social-default.jpg",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054309/risk-to-turtles"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Editorial",
-      "published": "2026-12-27T23:52:55+00:00",
-      "time": "4:52 AM",
-      "n": 16
-    },
-    {
-      "section": "opinion",
-      "category": "Opinion",
-      "importance": 7,
-      "headline": "Citizens’ assembly",
-      "summary": "Ghazan Jamal argues that the debate over creating new administrative units in Pakistan stalls because both supporters and opponents distrust each other’s motives. Opponents claim poor governance stems from weak local bodies, democratic erosion, and unfair resource sharing, while supporters point to explosive population growth—Punjab rose from 18 million in 1951 to over 127 million—making provinces hard to manage and allowing elites to hoard resources. The writer suggests a citizens’ assembly could provide a neutral forum to discuss the proposal, helping to separate genuine concerns from political agendas and find a balanced solution.",
-      "points": [
-        "Punjab population grew from 18 m (1951) to 127 m",
-        "Three of four turtle species have vanished",
-        "Opponents cite weak local bodies, elites hoarding resources"
-      ],
-      "why": "",
-      "image": "https://i.dawn.com/large/2025/10/04081744c7d4603.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054314/citizens-assembly"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "Ghazan Jamal",
-      "published": "2026-12-28T03:59:55+00:00",
-      "time": "8:59 AM",
-      "n": 17
+      "published": "2026-12-27T13:24:54+00:00",
+      "time": "6:24 PM",
+      "n": 12
     }
   ]
 }

@@ -16,6 +16,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 News
 a{color:inherit}
 .ui{font-family:Inter,system-ui,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.wrap.wide{max-width:1440px}
 
 /* top bar */
 .bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
@@ -51,7 +52,48 @@ select.pill{height:auto;cursor:pointer}
 .chip:hover{border-color:var(--ink)}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:30px;align-items:start}
+
+/* past editions (left) */
+#past{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin;padding-right:4px}
+#past h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+#past .close{display:none;background:none;border:0;color:var(--muted);font:700 22px Inter,sans-serif;cursor:pointer}
+#past .mon{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:16px 0 6px}
+#past .mon:first-of-type{margin-top:0}
+.ed{display:block;text-decoration:none;padding:10px 12px;border-radius:10px;border:1px solid transparent;margin-bottom:4px}
+.ed:hover{background:var(--card);border-color:var(--rule)}
+.ed.on{background:var(--card);border-color:var(--accent);box-shadow:var(--shadow)}
+.ed .d{font:700 13px Inter,sans-serif;display:flex;justify-content:space-between;gap:6px}
+.ed .d span{font-weight:500;color:var(--muted)}
+.ed .h{font-size:14.5px;line-height:1.35;color:var(--soft);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pastbtn{display:none}
+.scrim{display:none}
+
+/* ISSB corner */
+.issb{max-width:1180px;margin:26px auto 4px}
+.issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
+.issb-head b{font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.issb-head span{font:500 13px Inter,sans-serif;color:var(--muted)}
+.issb-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.talk{background:var(--card);border:1px solid var(--rule);border-radius:16px;box-shadow:var(--shadow);padding:22px 26px 20px;border-top:4px solid var(--accent)}
+.talk.gd{border-top-color:var(--gold)}
+.talk .kind{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;justify-content:space-between}
+.talk.gd .kind{color:var(--gold)}
+.talk .kind span{color:var(--muted);letter-spacing:.04em;font-weight:600}
+.talk h2{font:700 25px/1.2 Newsreader,serif;margin:8px 0 12px}
+.talk .lab{font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.talk .open{margin:0;font-style:italic;font-size:calc(var(--fs) + 1px);line-height:1.55}
+.talk ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:p}
+.talk ol li{counter-increment:p;position:relative;padding:6px 0 6px 34px;line-height:1.5;border-top:1px dashed var(--rule)}
+.talk ol li:first-child{border-top:0}
+.talk ol li:before{content:counter(p);position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;background:var(--accent-bg);color:var(--accent)}
+.talk.gd ol li:before{background:var(--gold-bg);color:var(--gold)}
+.talk ol li b{display:block}
+.talk .fact{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--accent-bg);line-height:1.5;font-size:calc(var(--fs) - 1px)}
+.talk.gd .fact{background:var(--gold-bg)}
+.talk .fact small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.talk .other{margin:0;line-height:1.55}
+.talk .close-line{margin:0;font-weight:600;line-height:1.5}
 .sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
 .sec:after{content:"";flex:1;height:1px;background:var(--rule)}
 .sec span{color:var(--accent)}
@@ -95,7 +137,7 @@ ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;heigh
 .op .sum{font-style:italic}
 
 /* sidebar */
-aside{position:sticky;top:76px}
+aside.side{position:sticky;top:76px}
 .panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
 .panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
 .brief{margin:0;padding:0;list-style:none}
@@ -111,10 +153,19 @@ aside{position:sticky;top:76px}
 footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
 .hide{display:none!important}
 
-@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:1199px){
+  .layout{grid-template-columns:minmax(0,1fr) 300px}
+  .pastbtn{display:inline-block}
+  #past{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);max-height:none;z-index:70;background:var(--bg);padding:18px 16px;border-right:1px solid var(--rule);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  #past .close{display:block}
+  body.past-open #past{transform:none}
+  body.past-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:65}
+}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside.side{position:static}.nav{display:none}.issb-grid{grid-template-columns:1fr}}
 @media(max-width:640px){
   .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
   .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .talk{padding:18px 18px 16px}.talk h2{font-size:22px}
   .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
   .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
   .chips::-webkit-scrollbar{display:none}.chip{flex:none}
@@ -128,9 +179,10 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   <div class="wrap">
     <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
     <nav class="nav">
-      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+      <a href="#issb">ISSB</a><a href="#pakistan">Pakistan</a><a href="#world">World</a>
     </nav>
     <div class="tools">
+      <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
       <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
       <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
       <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
@@ -145,12 +197,9 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
     <h1>The Daily Brief</h1>
     <p>Pakistan&#39;s important news, clear and complete</p>
     <div class="facts">
-      <span class="pill"><b>17</b> stories</span>
-      <span class="pill"><b>10</b> min read</span>
-      <span class="pill">from <b>209</b> articles</span>
-      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
-        <option value="../archive/2026-12-28.html" selected>Today's edition</option><option value="../archive/2026-12-27.html" >2026-12-27</option><option value="../archive/2026-12-26.html" >2026-12-26</option><option value="../archive/2026-12-25.html" >2026-12-25</option><option value="../archive/2026-12-24.html" >2026-12-24</option><option value="../archive/2026-12-23.html" >2026-12-23</option><option value="../archive/2026-12-22.html" >2026-12-22</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
-      </select>
+      <span class="pill"><b>12</b> stories</span>
+      <span class="pill"><b>6</b> min read</span>
+      <span class="pill">from <b>92</b> articles</span>
     </div>
   </header>
 
@@ -162,201 +211,154 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   </section>
   
 
+  
+  <section class="issb" id="issb">
+    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it, then say it in your own words.</span></div>
+    <div class="issb-grid">
+      
+      <article class="talk">
+        <div class="kind ui">Lecturette · 3-minute talk<span>Topic 1 of 20</span></div>
+        <h2>Is a shortcut necessary for success?</h2>
+        <div class="lab ui">Start with</div>
+        <p class="open">Shortcuts may save time today, but they often cost us more tomorrow. Real success has no lift; you have to take the stairs.</p>
+        <div class="lab ui">Three main points</div>
+        <ol><li><b>Shortcuts break trust</b>Cheating in exams or lying in business may work once. When it is caught, everything is lost.</li><li><b>Hard work builds skill</b>The person who does the work learns. The person who takes a shortcut only gets a result, not ability.</li><li><b>Smart work is different</b>Using better methods and planning is not a shortcut. It is working wisely and honestly.</li></ol>
+        <p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>Thomas Edison&#39;s team tested thousands of materials before they found one that made a light bulb work for long.<small>History of the light bulb</small></p>
+        <div class="lab ui">End with</div>
+        <p class="close-line">So I believe success needs smart, honest work, not shortcuts. What comes quickly, usually goes quickly.</p>
+      </article>
+      
+      
+      <article class="talk gd">
+        <div class="kind ui">Group discussion<span>Topic 1 of 26</span></div>
+        <h2>Discipline is a must for success</h2>
+        <div class="lab ui">Your stand</div>
+        <p class="open">I agree with this topic. Talent opens the door, but discipline is what keeps you inside the room.</p>
+        <div class="lab ui">Three main points</div>
+        <ol><li><b>It turns goals into habits</b>Everyone has goals. A disciplined person does the small daily work even on days he does not feel like it.</li><li><b>It builds trust</b>When you are on time and keep your word, people give you responsibility. That is how leaders are chosen.</li><li><b>Nations need it too</b>A country with rules that are followed grows faster than a country with good laws that nobody respects.</li></ol>
+        <div class="lab ui">If someone disagrees</div>
+        <p class="other">Some will say luck and contacts matter more. They do help sometimes, but luck without discipline does not last. Discipline is the one thing fully in our control.</p>
+        <p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>Quaid-e-Azam gave Pakistan three words: Unity, Faith and Discipline. And Arshad Nadeem won Olympic gold in Paris 2024 with a record throw of 92.97 metres after years of steady training with very few facilities.<small>Pakistan&#39;s national motto; Paris 2024 Olympic results</small></p>
+        <div class="lab ui">Close with</div>
+        <p class="close-line">So success is not one big jump. It is many small steps taken on time. That is discipline.</p>
+      </article>
+      
+    </div>
+  </section>
+  
+
   <nav class="chips ui" id="chips">
     <button class="chip on" data-cat="all">All</button>
-    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button>
+    <button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button>
     <button class="chip" data-cat="World">World</button>
-    <button class="chip" data-cat="Opinion">Opinion</button>
+    
   </nav>
 
+</div>
+<div class="wrap wide">
   <div class="layout">
+    <aside id="past" class="ui" aria-label="Past editions">
+      <h3>Past days <button class="close" onclick="past(false)" aria-label="Close">×</button></h3>
+      
+      
+        <div class="mon">December 2026</div>
+        <a class="ed on" href="../index.html">
+          <div class="d">Today<span>12 stories</span></div>
+          <div class="h">Six Nations Reject Sudan Interference</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-27.html">
+          <div class="d">Sun 27 Dec<span>15 stories</span></div>
+          <div class="h">549 Killed in 1,740 Terror Incidents in KP, 2026</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-26.html">
+          <div class="d">Sat 26 Dec<span>17 stories</span></div>
+          <div class="h">Sindh Marks Quaid’s 150th Birth Anniversary with Ceremonies and Pledges</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-25.html">
+          <div class="d">Fri 25 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz honors Jinnah on 150th birth anniversary</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-24.html">
+          <div class="d">Thu 24 Dec<span>15 stories</span></div>
+          <div class="h">US and China Extend Trade Truce Amid Chip Tensions</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-23.html">
+          <div class="d">Wed 23 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan rejects India&#39;s unilateral changes to Kashmir delimitation</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-22.html">
+          <div class="d">Tue 22 Dec<span>17 stories</span></div>
+          <div class="h">Oman delegation to visit Pakistan in January for trade talks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-21.html">
+          <div class="d">Mon 21 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz Sharif visits Oman for business forum</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-20.html">
+          <div class="d">Sun 20 Dec<span>15 stories</span></div>
+          <div class="h">Pakistan Secures $6.3bn in Loans in First Five Months</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-19.html">
+          <div class="d">Sat 19 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan Sets Five New IMF Benchmarks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-18.html">
+          <div class="d">Fri 18 Dec<span>15 stories</span></div>
+          <div class="h">Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-17.html">
+          <div class="d">Thu 17 Dec<span>16 stories</span></div>
+          <div class="h">ECP says no extra certificates needed for Punjab local polls</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-16.html">
+          <div class="d">Wed 16 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan receives $1.2bn IMF disbursement</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-14.html">
+          <div class="d">Mon 14 Dec<span>13 stories</span></div>
+          <div class="h">Two polio workers killed in K-P attack, another injured in Bannu drone strike</div>
+        </a>
+      
+    </aside>
     <main>
       <div id="pakistan"></div>
       
-      <article class="story lead" id="s1" data-cat="Economy">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2803590405497de.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">1</span>Top story · Economy
-            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
-          <h2>SBP chief says Pakistan ready for sustainable growth</h2>
-          <p class="sum">State Bank Governor Jameel Ahmed told Dawn Pakistan can sustain long‑term growth without harming macro stability. He said the economy must shift from consumption to investment, manufacturing and exports. Growth fell 0.3% in 2023 but rose to 2.6% in FY24, is projected at 3.1‑3.2% in FY25 and 3.7% in FY26, above the 3.5% historic average. Ahmed noted a manageable external account, rising remittances, improving exports and slower government borrowing as reasons for optimism. He warned that without growth, rising labour‑force numbers will raise unemployment. Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.</p>
-<ul class="pts"><li>Growth projected near 4% this year</li><li>External account manageable, remittances rising</li><li>Shift needed from consumption to investment</li></ul>
-<p class="why">Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054298/economy-better-placed-to-sustain-growth-sbp-chief" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth" target="_blank" rel="noopener">Dawn</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 7:25 AM</span>
-</div>
-        </div>
-      </article>
-      
-
-      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
-      
-      <article class="story row" id="s2" data-cat="Diplomacy">
-        <div class="pic "><img src="https://i.dawn.com/large/2024/02/65d2bb3b1efba.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">2</span>Diplomacy
-            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>NHA mobilises teams to clear snow‑blocked highways</h2>
-          <p class="sum">The National Highway Authority, following orders from Federal Communications Minister Abdul Aleem Khan, deployed staff and machinery to clear snow on highways in Khyber Pakhtunkhwa and Gilgit‑Baltistan. Snowfall affected Lowari Tunnel, Chitral, Swat and Shangla, but N‑45, N‑145, N‑95 and N‑90 remain open. Teams are on high alert, coordinating with local officials, police and rescue services to keep traffic flowing and assist stranded travellers. The GB chief minister also ordered emergency measures to reopen roads and restore power after heavy snow and temperatures down to minus 20°C. Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.</p>
-<ul class="pts"><li>Snow affecting Lowari Tunnel, Chitral, Swat, Shangla</li><li>N‑45, N‑145, N‑95, N‑90 kept open</li><li>GB temperatures as low as -20°C</li></ul>
-<p class="why">Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054293/national-highway-authority-teams-mobilised-to-clear-roads" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 8:12 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s3" data-cat="Security">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/28105115a56cb85.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">3</span>Security
-            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Six nations warn of Sudan‑Ethiopia border escalation</h2>
-          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkey issued a joint statement expressing concern over renewed fighting in Sudan near the Ethiopian border. They said the Rapid Support Forces had crossed from Ethiopia, heightening the three‑year civil war that has killed tens of thousands and displaced millions. The six countries reaffirmed full support for Sudan’s sovereignty, urged neighboring states to secure borders and stop using territory for attacks, and called for a Sudan‑led political settlement. Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.</p>
-<ul class="pts"><li>RSF crossed from Ethiopia into Sudan</li><li>Six countries issued joint warning</li><li>Conflict has killed tens of thousands</li></ul>
-<p class="why">Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 11:00 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s4" data-cat="Security">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/04/25081343406baf3.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">4</span>Security
-            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>US Economic Pressure on Iran Strains Pakistan</h2>
-          <p class="sum">The Trump administration has intensified sanctions on Iran, launching Operation Economic Outcast on August 24 and adding more targets on December 18, covering shipping, gold, aviation and digital assets. CIA Director John Ratcliffe said Iran could run out of oil export income by the end of December due to a naval blockade, ending 47 years of oil revenue. Iranian crude stocks on tankers in Southeast Asia are now almost empty, and analysts warned revenue could stop by mid‑December. While the US waits for Iran to concede, President Trump told reporters after meeting Israel’s new prime minister that the US will not resume combat, focusing on economic pressure. Pakistan must now balance US demands with its own strategic interests in the region.</p>
-<ul class="pts"><li>Operation Economic Outcast began August 24, expanding sanctions.</li><li>December 18 sanctions added shipping, gold, aviation targets.</li><li>Ratcliffe predicts Iran may lose oil income by end‑December.</li></ul>
-<p class="why">Why it matters: The sanctions could cripple Iran’s economy and force regional diplomatic shifts, putting Pakistan in a difficult position.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054086/us-squeeze-on-iran-puts-pakistan-in-a-bind" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 8:18 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s5" data-cat="Society">
-        <div class="pic "><img src="https://i.tribune.com.pk/media/images/punjabpolicegeneric1660669675-0/punjabpolicegeneric1660669675-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">5</span>Society
-            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>Punjab Police Report 75% Drop in Major Crimes</h2>
-          <p class="sum">Punjab police say serious crimes have fallen sharply in 2026 compared with 2025. Robbery and dacoity cases dropped 75%, vehicle snatching 74% and vehicle theft 61%. Murders fell 30% overall and 65% in robbery‑related killings. The police recorded 65,000 fewer vehicle thefts and 1,294 fewer murders. Over 51,000 drug cases were logged and nearly 52,000 suspects arrested. The province introduced AI‑based “Safe City” surveillance and plans to expand technology, AI and a research centre in 2027 to improve crime prevention, traffic management and counter‑terrorism. New reporting tools include helplines, virtual stations and safety apps.</p>
-<ul class="pts"><li>Robbery and dacoity down 75% in 2026.</li><li>Vehicle theft down 61%; murders down 30%.</li><li>AI‑based Safe City system now in all districts.</li></ul>
-<p class="why">Why it matters: The sharp crime decline and new AI tools show a major shift in policing that could improve public safety and set a model for other regions.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054245/punjab-police-claim-70pc-reduction-in-heinous-crimes-compared-to-2024" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2647772/punjab-police-claim-75-drop-in-crime" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 4:43 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s6" data-cat="Climate &amp; Weather">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/280806485f95975.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">6</span>Climate &amp; Weather
-            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Snowstorm Kills Three, Traps Hundreds in AJK</h2>
-          <p class="sum">Heavy snowfall and landslides in Azad Jammu and Kashmir over 24 hours killed three people and injured six, while a bridge collapse left one missing. Two tourists were killed and one injured when a boulder hit their vehicle in Upper Neelum Valley. A 117‑metre bridge gave way under snow weight, dropping eight people into the Neelum River; seven were rescued, one remains missing. Snow also destroyed five houses, damaged another, and killed three livestock. Road blockages stranded 21 travelers, who were later rescued with army and local help. Authorities continue rescue and recovery operations.</p>
-<ul class="pts"><li>Two tourists killed, one injured by boulder in Neelum Valley.</li><li>Bridge collapse left eight in river, seven rescued, one missing.</li><li>Five houses destroyed, multiple road blockages rescued.</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 9:34 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s7" data-cat="Economy">
-        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/28102631c21fc11.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">7</span>Economy
-            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>Pakistan Refinery Restarts After Fire Shutdown</h2>
-          <p class="sum">Pakistan Refinery Limited announced on December 27 that it restarted its crude distillation unit, ending a nine‑day shutdown caused by a fire on December 18 in furnace 103‑B1. The fire forced the CDU, platformer, hydrotreater and ISOM units to close for safety. After inspecting the second furnace and finding it satisfactory, the company resumed operations. PRL, a hydro‑skimming refinery in Karachi with a 50,000‑barrel‑per‑day capacity, is owned by Pakistan State Oil and is expanding to 100,000 barrels per day and Euro‑V fuels under its REUP project.</p>
-<ul class="pts"><li>Fire occurred Dec 18 in CDU furnace 103‑B1</li><li>Operations resumed Dec 27 after safety checks</li><li>Refinery processes 50,000 barrels daily</li><li>Expansion aims to double capacity to 100,000 barrels</li></ul>
-<p class="why">Why it matters: The restart restores fuel supply and supports the refinery’s plan to increase capacity and produce cleaner fuels.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown" target="_blank" rel="noopener">Business Recorder</a>
-  
-  <span>· 10:27 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s8" data-cat="Economy">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/03/240810485f6de99.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">8</span>Economy
-            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>Government to Formalise New Cotton Board in Early January</h2>
-          <p class="sum">Sources say Pakistan’s federal government will officially notify the newly formed Pakistan Cotton Board in the first week of January to revive the struggling cotton sector. The board will have 22 members: 12 private‑sector representatives (including six from Aptma and three from the Cotton Ginners Association), six public‑sector members, two farmer seats and two research seats. It will oversee the Pakistan Central Cotton Committee and the Cotton Standards Institute, channel cotton cess funds into research, and coordinate a restructuring of the Agricultural Research Council with Chinese experts. Successful experimental sowing in coastal Sindh could start the ginning season by mid‑April, potentially lowering import costs for raw cotton and edible oil.</p>
-<ul class="pts"><li>Board to be notified first week of Jan</li><li>22 members: 12 private, 6 public, 2 farmers, 2 researchers</li><li>Experimental sowing in Sindh may start ginning by mid‑April</li><li>Cess funds directed to cotton research</li></ul>
-<p class="why">Why it matters: The board aims to boost domestic cotton production, reduce imports and support the textile industry.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 10:12 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s9" data-cat="Economy">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/280324191eac7b0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">9</span>Economy
-            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>Daytime Power Gains from Solar, Nighttime Still a Challenge</h2>
-          <p class="sum">Pakistan’s energy planners learned in 2026 that external conflicts can affect gas supplies, as the Iran‑Houthi war cut LNG shipments through the Strait of Hormuz, reducing Qatar‑supplied cargoes from eight in February to none by April. Daytime load was eased by 6‑7 GW of rooftop solar, but night‑time demand still required gas‑fired, coal, furnace‑oil and diesel plants, pushing marginal electricity costs from Rs19 per unit in February to Rs94 at the crisis peak in July. The country’s REUP project and solar growth have lessened reliance on gas, but night‑time shortages remain unresolved.</p>
-<ul class="pts"><li>LNG cargoes fell to zero by April 2026</li><li>Solar cuts daytime load by 6‑7 GW</li><li>Marginal cost rose from Rs19 to Rs94 per unit</li><li>Night‑time demand still met by costly coal and diesel</li></ul>
-<p class="why">Why it matters: High night‑time power costs and reliance on expensive fuels threaten affordability and energy security.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 8:32 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s10" data-cat="Diplomacy">
+      <article class="story lead" id="s1" data-cat="Diplomacy">
         <div class="pic "><img src="https://i.brecorder.com/large/2026/12/281232523110046.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
 
         <div class="in">
-          <div class="top ui"><span class="num">10</span>Diplomacy
-            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Pakistan and Five Nations Reject Sudan Interference</h2>
-          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday warning that armed groups linked to Sudan&#39;s Rapid Support Forces have crossed from Ethiopia into Sudan. They said the movement could raise fighting and threaten stability in Sudan and the Horn of Africa. The six countries reaffirmed support for Sudan&#39;s sovereignty, unity and territorial integrity and condemned any use of another country&#39;s land for attacks. They urged neighbours to secure borders, stop armed infiltrations and avoid actions that could widen the war, calling for a Sudan‑led political settlement.</p>
-<ul class="pts"><li>Six countries issued the statement on Sunday</li><li>RSF fighters entered Sudan from Ethiopia</li><li>Conflict has killed tens of thousands and displaced millions</li><li>They called for border security and respect for Sudan&#39;s sovereignty</li></ul>
-<p class="why">Why it matters: The cross‑border movement risks expanding Sudan&#39;s civil war and destabilising the wider region.</p>
+          <div class="top ui"><span class="num">1</span>Top story · Diplomacy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Six Nations Reject Sudan Interference</h2>
+          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday warning that armed groups linked to Sudan&#39;s Rapid Support Forces have crossed from Ethiopia into Sudan. They said the move could raise fighting and threaten stability in Sudan and the Horn of Africa. The six countries reaffirmed support for Sudan&#39;s sovereignty, unity and territorial integrity and urged neighbours to secure borders, stop cross‑border support and avoid actions that could widen the war. They called for cooperation to contain the escalation and achieve a Sudanese‑led political settlement.</p>
+<ul class="pts"><li>Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued the statement</li><li>RSF fighters entered Sudan from Ethiopia</li><li>Call for border security and non‑interference</li></ul>
+<p class="why">Why it matters: the incursion could expand the civil war and destabilise the wider region.</p>
           <div class="src ui">
   <span>Full story:</span>
   <a href="https://www.brecorder.com/news/40455620/pakistan-joins-five-countries-in-rejecting-interference-in-sudan" target="_blank" rel="noopener">Business Recorder</a>
@@ -367,166 +369,245 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       </article>
       
 
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Economy">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/cement1785811348-0/cement1785811348-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Rawalpindi Construction Costs Jump 50%</h2>
+          <p class="sum">Construction prices in Rawalpindi have risen up to 50% since early 2025, driven by higher costs for cement, bricks, steel, timber, gravel, sand and labour. A five‑marla double‑storey house now costs between Rs12 million and Rs12.5 million, up from Rs8.5 million, while a mason earns Rs3,000 a day and a labourer Rs1,700. Cement bags cost Rs1,650‑Rs1,700 and steel bars Rs286,000 per tonne. The surge makes home building harder for private buyers and has forced the suspension of several public‑sector projects.</p>
+<ul class="pts"><li>House cost rose to Rs12‑12.5 million</li><li>Mason wage now Rs3,000 daily</li><li>Cement bag Rs1,650‑Rs1,700</li></ul>
+<p class="why">Why it matters: higher building costs reduce housing affordability and strain government development schemes.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647748/construction-costs-surge-50-in-rawalpindi" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 1:41 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/28102631c21fc11.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Refinery Restarts After Fire</h2>
+          <p class="sum">Pakistan Refinery Limited announced on December 27 that it has resumed operations after a fire on December 18 forced the shutdown of its crude distillation unit and related units. The refinery, which processes 50,000 barrels of crude per day at its Korangi Creek complex, inspected the damaged furnace and cleared it for restart. PRL, owned by Pakistan State Oil, is also carrying out an expansion project to double capacity to 100,000 barrels per day and produce Euro‑V fuels using deep conversion technology. The restart restores fuel supply while the upgrade proceeds.</p>
+<ul class="pts"><li>Fire occurred Dec 18, shutdown of CDU</li><li>Operations resumed Dec 27</li><li>Current capacity 50,000 bpd, expansion to 100,000 bpd</li></ul>
+<p class="why">Why it matters: restarting the plant secures fuel supply and advances the refinery’s capacity‑doubling upgrade.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 10:27 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/KP-Police1704864549-0/KP-Police1704864549-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Security
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>K-P Police Claim 60% Terror Attack Foiled</h2>
+          <p class="sum">The Khyber-Pakhtunkhwa police reported 1,740 terrorism incidents up to Dec. 15, with 588 attacks on police. In these events 254 police officers died, 552 were injured, 295 civilians were killed and 847 wounded. Police say modern equipment and stronger stations helped foil 60% of attacks. The Counter Terrorism Department carried out over 3,500 intelligence operations, arresting 974 suspects, killing 504 terrorists and seizing more than 8,000 kg of explosives and other weapons. Seventeen suicide attacks and 187 bomb blasts were recorded, with eight suicide bombers killed before striking. Courts sentenced 43 terror cases, while 335 remain pending.</p>
+<ul class="pts"><li>1,740 terrorism incidents reported</li><li>588 attacks on police</li><li>254 police killed, 295 civilians killed</li><li>60% of attacks foiled</li></ul>
+<p class="why">Why it matters: It shows the scale of violence in K-P and the police’s claimed success in preventing many attacks.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647791/k-p-police-claim-foiling-60-per-cent-of-terror-attacks" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 3:58 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/flour-mills1783805301-0/flour-mills1783805301-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Punjab Seizes Subsidised Flour, Suspends Three Mill Licences</h2>
+          <p class="sum">Punjab&#39;s Food Department seized 1,800 bags of subsidised flour on Sunday and suspended licences of three mills for illegal sales. Officials say the flour was collected from city shops and moved to be sold at higher prices. A case was filed and show‑cause notices sent to 12 mills involved in irregularities. In Attock, authorities also seized 12 tonnes of flour being transported without permission and registered a case. The actions aim to stop misuse of subsidised food and enforce proper distribution rules.</p>
+<ul class="pts"><li>1,800 bags of flour seized</li><li>Three mill licences suspended</li><li>12 tonnes seized in Attock</li><li>Show‑cause notices to 12 mills</li></ul>
+<p class="why">Why it matters: It highlights enforcement against the illegal resale of subsidised food, protecting public subsidies.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647770/subsidised-flour-seized-3-mill-permits-suspended" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 2:47 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/police-protection1798428395-0/police-protection1798428395-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Security
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Police Order Strict Security for Foreigners During New Year</h2>
+          <p class="sum">City Police Officer Tanveer Hussain ordered heightened security for foreign nationals and the New Year celebrations. He instructed officers to boost patrols, prevent street crimes, and handle women’s cases quickly. The police were told to identify flashpoints to avoid clashes, increase road patrols in foggy weather, and assist travelers. Violators of New Year security rules will face strict action. Hussain also urged courteous treatment of citizens at police stations to build public confidence.</p>
+<ul class="pts"><li>Security ordered for foreign nationals</li><li>Increased patrols for fog and New Year</li><li>Priority handling of women’s cases</li><li>Strict action for violators</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647777/strict-security-of-foreigners-ordered" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 2:47 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/arrested1783635212-0/arrested1783635212-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Security
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Gujranwala police seize weapons, arrest 12</h2>
+          <p class="sum">Gujranwala police arrested twelve men and seized a large cache of illegal firearms after intelligence‑based raids in Nowshera Virkan, Kotwali, Satellite Town, Sabzi Mandi and Eminabad. The haul included a G3 rifle, nine Kalashnikovs, two repeaters, two 12‑bore rifles, three 9mm pistols, three .30‑bore pistols, 40 magazines, three ammunition pouches and hundreds of rounds. Police said the suspects had displayed weapons and frightened the public, and some have prior records. Investigators will check if they are linked to other crimes. Authorities urged citizens to surrender illegal arms and report weapon sales, promising confidentiality for informants.</p>
+<ul class="pts"><li>12 suspects arrested</li><li>Cache: G3 rifle, 9 Kalashnikovs, many pistols</li><li>Raids covered five city areas</li><li>Police urge public to surrender weapons</li></ul>
+<p class="why">Why it matters: Removing illegal guns helps protect public safety and deters crime.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647776/gujranwala-police-arrest-12-seize-cache-of-weapons" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 2:47 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/fia1783814520-0/fia1783814520-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>FIA arrests four in visa fraud scheme</h2>
+          <p class="sum">The Federal Investigation Agency (FIA) arrested four men—Muhammad Farooq, Waqar Ghauri, Ijaz Ahmed and Usman Zafar—accused of running a visa fraud and human‑smuggling operation. They allegedly collected large sums from citizens by promising work or study visas abroad. Farooq is said to have taken Rs3.4 million for a work visa, Ijaz Rs1.015 million for another work visa, and Usman about Rs1.4 million for a study visa. The arrests aim to curb illegal immigration and protect people from financial loss.</p>
+<ul class="pts"><li>Four suspects arrested</li><li>Fraud totals over Rs5.8 million</li><li>Victims duped with fake work/study visas</li><li>FIA targets human‑smuggling network</li></ul>
+<p class="why">Why it matters: Stopping visa scams protects citizens from financial loss and curbs illegal migration.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647773/fia-arrests-four-for-visa-fraud" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 2:47 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Economy">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/2023468-FlourmillsPh_1735799968/2023468-FlourmillsPh_1735799968.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Quetta subsidised flour offered as prices hit Rs4,000</h2>
+          <p class="sum">In Quetta, the market price of a 20‑kg bag of flour rose to Rs4,000, straining low‑ and middle‑income families. In response, the Balochistan Food Department, following the Chief Minister’s orders, began distributing subsidised flour at 25 points across the city at Rs2,465 per bag. Between 7,000 and 10,000 bags are supplied daily from 15 approved mills, with strict monitoring of transport and quality. Officials urged residents to report any issues with price, weight or quality, hoping the programme will ease household budgets amid rising food costs.</p>
+<ul class="pts"><li>Open‑market flour price Rs4,000 per 20 kg bag</li><li>Subsidised flour sold for Rs2,465 at 25 sites</li><li>7,000‑10,000 bags distributed daily</li><li>Quality and transport closely monitored</li></ul>
+<p class="why">Why it matters: Affordable flour helps families cope with inflation and prevents food insecurity.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647793/quetta-flour-price-reaches-rs400020kg" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 3:58 AM</span>
+</div>
+        </div>
+      </article>
+      
+
       
       <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
       
+      <article class="story row" id="s10" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/image-2026-12-03t200226-7361796310186-0/image-2026-12-03t200226-7361796310186-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>World</div>
+          <h2>Trump Claims US Precision Strike on Cuba</h2>
+          <p class="sum">President Donald Trump said the United States launched a precision strike on military facilities in Havana, targeting a naval shipyard and offensive drone and missile programs. He posted on Truth Social that the attack was successful, destroying many weapons, and warned that any further Cuban aggression would bring a stronger response. The strike began around 2 a.m., was limited, and no additional attacks are planned. U.S. officials, including Secretary of State Marco Rubio and Defense Secretary Pete Hegseth, supported the claim, while Iran condemned the action as aggression. The move raises concerns about escalating tensions with Cuba and the ongoing war with Iran.</p>
+<ul class="pts"><li>Strike occurred at 2 a.m., limited scope</li><li>Trump warned of harsher attacks if Cuba acts</li></ul>
+<p class="why">Why it matters: It could heighten U.S.-Cuba tensions and affect regional stability amid other conflicts.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647807/trump-says-us-military-launched-precision-strike-against-cuba" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 7:17 AM</span>
+</div>
+        </div>
+      </article>
+      
       <article class="story row" id="s11" data-cat="World">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/27075348579d209.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/33651798398519-0/33651798398519-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">11</span>World</div>
-          <h2>Russia Strikes Kyiv After Christmas Ceasefire Ends</h2>
-          <p class="sum">A day after a 48‑hour Christmas ceasefire ended, Russia launched missiles and drones at Ukraine&#39;s capital, Kyiv, killing one civilian and injuring 13. The attacks hit a power plant, high‑voltage substations in Kyiv and nearby regions, and caused power outages in parts of the city and in Volyn, Zhytomyr and Zaporizhzhia. Ukraine&#39;s air force shot down 56 of 73 drones and reported additional drones continuing to fly. Russia said it targeted temporary deployment sites of Ukrainian troops in 42 districts, while both sides accused each other of ceasefire violations.</p>
-<ul class="pts"><li>One person killed, 13 injured in Kyiv</li><li>56 of 73 drones were downed</li><li>Power plant and substations damaged</li><li>Ceasefire ended at 9:01 pm GMT Friday</li></ul>
-<p class="why">Why it matters: The strike shows Russia resuming large‑scale attacks on civilian infrastructure, worsening humanitarian conditions in Kyiv.</p>
+          <h2>13 Israeli Police Injured in Tel Aviv Protest Clash</h2>
+          <p class="sum">Thirteen police officers were injured and ten protesters arrested during a violent clash in Tel Aviv on Saturday. Thousands of right‑wing supporters of opposition leader Benjamin Netanyahu broke through police barricades, set fires and launched fireworks, blocking the Ayalon Highway. Prime Minister Gadi Eisenkot vowed to protect the right to protest but promised a crackdown on violence, calling it racist and incited. Netanyahu accused the government of undermining democracy. Police used stun grenades, water cannons and mounted units, deploying about 2,000 officers, double the previous week&#39;s force, to disperse the crowd.</p>
+<ul class="pts"><li>13 officers injured, 7 hospitalized</li><li>10 protesters arrested</li><li>2,000 police deployed, twice previous week</li></ul>
+<p class="why">Why it matters: The incident highlights deep political divisions in Israel and challenges to public order.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://tribune.com.pk/story/2647687/13-israeli-police-officers-injured-10-protesters-arrested-during-anti-government-rally-in-tel-aviv" target="_blank" rel="noopener">Express Tribune</a>
   
-  <span>· 7:54 AM</span>
+  <span>· 6:56 PM</span>
 </div>
         </div>
       </article>
       
       <article class="story row" id="s12" data-cat="World">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2803091266dfea6.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/01010101798396174-0/01010101798396174-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">12</span>World</div>
-          <h2>Ancient Silk Manuscript Returns to China</h2>
-          <p class="sum">The National Cultural Heritage Administration announced that Volume I of the 2,300‑year‑old Zidanku Silk Manuscript has been returned to China after 80 years abroad. The Arthur M. Sackler Foundation donated the volume in November, and it arrived in Beijing on November 11 before being placed in the Hunan Museum in Changsha. This completes the return of all three volumes, which were stolen in 1942, taken to the United States in 1946, and gradually repatriated since 2025. The manuscript, the oldest known Chinese silk text, contains over 900 characters and paintings that reveal ancient views on the universe, rituals and military practices.</p>
-<ul class="pts"><li>Volume I returned in November 2024</li><li>Manuscript dates to the Warring States period</li><li>Now housed in Hunan Museum, Changsha</li><li>All three volumes have been repatriated</li></ul>
-
+          <h2>At Least 21 Killed in Cameroon Concert Crowd Crush</h2>
+          <p class="sum">A crowd crush at a concert for French‑Congolese rapper Tiakola in Yaoundé, Cameroon, killed at least 21 people on Saturday, according to the prime minister’s office. The event was held at a military stadium, and thousands of fans tried to enter through narrow gates, causing a deadly pile‑up. Witnesses described people pushing from both ends and clinging to walls. The government reported 31 injuries, none serious, and urged calm, warning against false information online. Tiakola, 27, was on an African tour when the tragedy occurred.</p>
+<ul class="pts"><li>21 dead, 31 injured</li><li>Concert held at military stadium in Yaoundé</li><li>Thousands attempted entry through small gates</li></ul>
+<p class="why">Why it matters: The tragedy raises concerns about crowd safety standards at large public events in Cameroon.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054261/us-returns-2300-year-old-silk-manuscript-volume-to-china" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://tribune.com.pk/story/2647684/at-least-21-dead-in-crowd-crush-at-rappers-concert-in-cameroon" target="_blank" rel="noopener">Express Tribune</a>
   
-  <span>· 4:42 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s13" data-cat="World">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/27101134542b518.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">13</span>World</div>
-          <h2>Israeli strike kills Hezbollah commander near Beirut</h2>
-          <p class="sum">The Israeli military killed Hezbollah’s military commander Abu Issa, also known as Mohammed Ali Sharf, in a strike on Saturday in the Mount Lebanon area south of Beirut. It was the first senior Hezbollah figure killed under Israel’s new leadership and the closest strike to the capital since the US‑brokered ceasefire in June. Israel said the commander led efforts to rebuild Hezbollah’s forces, posing a threat to Israeli civilians. Hezbollah’s health workers searched a damaged apartment building for bodies. Prime Minister Gadi Eisenkot’s minority government has kept border safety rules unchanged despite the attack.</p>
-<ul class="pts"><li>Abu Issa killed in Mount Lebanon strike</li><li>First senior Hezbollah death under new Israeli leadership</li><li>Strike closest to Beirut since June ceasefire</li></ul>
-<p class="why">Why it matters: The killing shows Israel’s willingness to target high‑level Hezbollah leaders, raising tensions near the ceasefire line.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 10:14 AM</span>
+  <span>· 6:24 PM</span>
 </div>
         </div>
       </article>
       
       
 
-      
-      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
-      
-      <article class="story row op" id="s14" data-cat="Opinion">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/10/12064314e0055e0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">14</span>Opinion</div>
-          <h2>Emerging defence ties could reshape Pakistan’s future</h2>
-          <div class="writer ui"><span class="av">H</span>Huma Yusuf</div>
-          <p class="sum">The writer argues that shifting geopolitics will create new opportunities for Pakistan, especially through defence cooperation groups like the R4 (Pakistan, Turkey, Egypt, Saudi Arabia) and the E4 (UK, France, Germany, Italy). These alliances are forming as trust in US security guarantees wanes, prompting Europe and Gulf states to seek joint defence projects, such as drone technology transfers from Ukraine. Pakistan can join these supply chains, boosting its manufacturing sector and affecting income equality. The writer also notes stable US‑China relations after a Trump‑Xi dinner, but expects continued competition over AI chips and trade.</p>
-<ul class="pts"><li>R4 and E4 groups signal new defence cooperation</li><li>Ukraine’s drone deals open supply‑chain chances for Pakistan</li><li>US‑China ties remain stable but chip rivalry continues</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054312/coming-challenges" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:52 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s15" data-cat="Opinion">
-        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">15</span>Opinion</div>
-          <h2>Pope calls for end to civilian suffering worldwide</h2>
-          <div class="writer ui"><span class="av">E</span>Editorial</div>
-          <p class="sum">The writer says the Pope’s Christmas message highlighted civilian hardships in Gaza, Sudan and Ukraine, urging global powers to act for peace. It points out that major states, including the US supporting Israel and patrons of Sudan’s generals, enable ongoing violence. The writer stresses that the UN Charter already demands peaceful dispute resolution, yet powerful nations often break it. He argues that despite seeming idealism, a shift toward humane, peaceful policies is essential to protect future generations and allow ordinary people, like a mother in Zaporizhzhia, to celebrate safely.</p>
-<ul class="pts"><li>Pope urges end to civilian suffering in multiple wars</li><li>Major powers’ support fuels ongoing conflicts</li><li>UN Charter calls for peaceful dispute resolution</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054310/a-plea-for-peace" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:52 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s16" data-cat="Opinion">
-        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">16</span>Opinion</div>
-          <h2>Risk to turtles</h2>
-          <div class="writer ui"><span class="av">E</span>Editorial</div>
-          <p class="sum">The editorial argues that Pakistan’s wildlife, especially sea turtles near Karachi, faces growing threats from rapid city expansion and climate change. Construction encroaches on nesting beaches, and hotter weather harms egg hatching. Although the Sindh Wildlife Department and WWF‑Pakistan have released about 800,000 baby turtles since 1979, three of the four local species have largely disappeared, leaving only green turtles at risk. The piece says protecting turtles will require coastal clean‑ups, bans on building near nests, shaded hatcheries, and sustained public education, especially for schoolchildren, to ensure long‑term conservation.</p>
-<ul class="pts"><li>~800,000 baby turtles released since 1979</li><li>Three of four turtle species have vanished</li><li>Karachi’s population growth threatens nesting beaches</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054309/risk-to-turtles" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:52 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s17" data-cat="Opinion">
-        <div class="pic "><img src="https://i.dawn.com/large/2025/10/04081744c7d4603.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">17</span>Opinion</div>
-          <h2>Citizens’ assembly</h2>
-          <div class="writer ui"><span class="av">G</span>Ghazan Jamal</div>
-          <p class="sum">Ghazan Jamal argues that the debate over creating new administrative units in Pakistan stalls because both supporters and opponents distrust each other’s motives. Opponents claim poor governance stems from weak local bodies, democratic erosion, and unfair resource sharing, while supporters point to explosive population growth—Punjab rose from 18 million in 1951 to over 127 million—making provinces hard to manage and allowing elites to hoard resources. The writer suggests a citizens’ assembly could provide a neutral forum to discuss the proposal, helping to separate genuine concerns from political agendas and find a balanced solution.</p>
-<ul class="pts"><li>Punjab population grew from 18 m (1951) to 127 m</li><li>Three of four turtle species have vanished</li><li>Opponents cite weak local bodies, elites hoarding resources</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054314/citizens-assembly" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 8:59 AM</span>
-</div>
-        </div>
-      </article>
-      
       
     </main>
 
-    <aside>
+    <aside class="side">
       <div class="panel">
         <h3 class="ui">In 60 seconds</h3>
         <div class="brief">
           <div class="grp ui">Pakistan</div>
-          <a href="#s1"><b>1</b>SBP chief says Pakistan ready for sustainable growth</a><a href="#s2"><b>2</b>NHA mobilises teams to clear snow‑blocked highways</a><a href="#s3"><b>3</b>Six nations warn of Sudan‑Ethiopia border escalation</a><a href="#s4"><b>4</b>US Economic Pressure on Iran Strains Pakistan</a><a href="#s5"><b>5</b>Punjab Police Report 75% Drop in Major Crimes</a><a href="#s6"><b>6</b>Snowstorm Kills Three, Traps Hundreds in AJK</a><a href="#s7"><b>7</b>Pakistan Refinery Restarts After Fire Shutdown</a><a href="#s8"><b>8</b>Government to Formalise New Cotton Board in Early January</a><a href="#s9"><b>9</b>Daytime Power Gains from Solar, Nighttime Still a Challenge</a><a href="#s10"><b>10</b>Pakistan and Five Nations Reject Sudan Interference</a>
-          <div class="grp ui">World</div><a href="#s11"><b>11</b>Russia Strikes Kyiv After Christmas Ceasefire Ends</a><a href="#s12"><b>12</b>Ancient Silk Manuscript Returns to China</a><a href="#s13"><b>13</b>Israeli strike kills Hezbollah commander near Beirut</a>
-          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Emerging defence ties could reshape Pakistan’s future</a><a href="#s15"><b>15</b>Pope calls for end to civilian suffering worldwide</a><a href="#s16"><b>16</b>Risk to turtles</a><a href="#s17"><b>17</b>Citizens’ assembly</a>
+          <a href="#s1"><b>1</b>Six Nations Reject Sudan Interference</a><a href="#s2"><b>2</b>Rawalpindi Construction Costs Jump 50%</a><a href="#s3"><b>3</b>Pakistan Refinery Restarts After Fire</a><a href="#s4"><b>4</b>K-P Police Claim 60% Terror Attack Foiled</a><a href="#s5"><b>5</b>Punjab Seizes Subsidised Flour, Suspends Three Mill Licences</a><a href="#s6"><b>6</b>Police Order Strict Security for Foreigners During New Year</a><a href="#s7"><b>7</b>Gujranwala police seize weapons, arrest 12</a><a href="#s8"><b>8</b>FIA arrests four in visa fraud scheme</a><a href="#s9"><b>9</b>Quetta subsidised flour offered as prices hit Rs4,000</a>
+          <div class="grp ui">World</div><a href="#s10"><b>10</b>Trump Claims US Precision Strike on Cuba</a><a href="#s11"><b>11</b>13 Israeli Police Injured in Tel Aviv Protest Clash</a><a href="#s12"><b>12</b>At Least 21 Killed in Cameroon Concert Crowd Crush</a>
+          
         </div>
       </div>
       <div class="panel how">
         <h3>How this paper is made</h3>
-        Every morning an AI agent reads <b>209</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 1:08 PM PKT.<br><br>
+        Every morning an AI agent reads <b>92</b> articles from Business Recorder, Express Tribune. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 1:13 PM PKT.<br><br>
         AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
       </div>
     </aside>
   </div>
+</div>
+<div class="wrap">
   <footer class="ui">The Daily Brief · Published automatically every morning</footer>
 </div>
+<div class="scrim" onclick="past(false)"></div>
 <button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
 
 <script>
@@ -545,6 +626,8 @@ document.getElementById('chips').addEventListener('click',e=>{
   document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
   document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
 });
+function past(open){document.body.classList.toggle('past-open',open)}
+addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
 const prog=document.getElementById('prog'),top_=document.getElementById('totop');
 addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
 </script>
