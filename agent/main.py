@@ -8,7 +8,7 @@ import sys
 from datetime import datetime, timezone
 from zoneinfo import ZoneInfo
 
-from . import ai, build, clean, config, fetch, hadith
+from . import ai, build, clean, config, fetch, hadith, issb
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
@@ -102,12 +102,13 @@ def main():
     stories = [to_story(name, g, written.get(key)) for name, g, key in keys]
     today = datetime.now(ZoneInfo(config.TIMEZONE)).date()
     h = hadith.hadith_for(today)
+    talk = issb.topics_for(today)
 
     print("6) Building the newspaper...")
     stats = {"raw": len(items), "unique": len(news) + len(world) + len(opinions),
              "sources": sorted({i["source"] for i in items})}
     engine = engine2 or engine1 or "rule-based (no AI)"
-    build.build(stories, h, engine, stats)
+    build.build(stories, h, engine, stats, talk)
     print("Done.")
 
 
