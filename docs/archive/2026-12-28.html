@@ -1,0 +1,552 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Monday, 28 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Monday, 28 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>209</b> articles</span>
+      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
+        <option value="../archive/2026-12-28.html" selected>Today's edition</option><option value="../archive/2026-12-27.html" >2026-12-27</option><option value="../archive/2026-12-26.html" >2026-12-26</option><option value="../archive/2026-12-25.html" >2026-12-25</option><option value="../archive/2026-12-24.html" >2026-12-24</option><option value="../archive/2026-12-23.html" >2026-12-23</option><option value="../archive/2026-12-22.html" >2026-12-22</option><option value="../archive/2026-12-21.html" >2026-12-21</option><option value="../archive/2026-12-20.html" >2026-12-20</option><option value="../archive/2026-12-19.html" >2026-12-19</option><option value="../archive/2026-12-18.html" >2026-12-18</option><option value="../archive/2026-12-17.html" >2026-12-17</option><option value="../archive/2026-12-16.html" >2026-12-16</option><option value="../archive/2026-12-14.html" >2026-12-14</option>
+      </select>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Sa`id Al-Khudri: A bedouin came to the Prophet (ﷺ) and said, &#34;O Allah&#39;s Messenger (ﷺ)! Who is the best of mankind!&#34; The Prophet said, &#34;A man who strives for Allah&#39;s Cause with his life and property, and also a man who lives (all alone) in a mountain path among the mountain paths to worship his Lord and save the people from his evil.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6494 · Book 81, Hadith 83<a href="https://sunnah.com/bukhari:6494" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+  <div class="layout">
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2803590405497de.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>SBP chief says Pakistan ready for sustainable growth</h2>
+          <p class="sum">State Bank Governor Jameel Ahmed told Dawn Pakistan can sustain long‑term growth without harming macro stability. He said the economy must shift from consumption to investment, manufacturing and exports. Growth fell 0.3% in 2023 but rose to 2.6% in FY24, is projected at 3.1‑3.2% in FY25 and 3.7% in FY26, above the 3.5% historic average. Ahmed noted a manageable external account, rising remittances, improving exports and slower government borrowing as reasons for optimism. He warned that without growth, rising labour‑force numbers will raise unemployment. Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.</p>
+<ul class="pts"><li>Growth projected near 4% this year</li><li>External account manageable, remittances rising</li><li>Shift needed from consumption to investment</li></ul>
+<p class="why">Why it matters: Sustainable growth is needed to create jobs for a rapidly expanding population.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054298/economy-better-placed-to-sustain-growth-sbp-chief" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 7:25 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.dawn.com/large/2024/02/65d2bb3b1efba.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Diplomacy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>NHA mobilises teams to clear snow‑blocked highways</h2>
+          <p class="sum">The National Highway Authority, following orders from Federal Communications Minister Abdul Aleem Khan, deployed staff and machinery to clear snow on highways in Khyber Pakhtunkhwa and Gilgit‑Baltistan. Snowfall affected Lowari Tunnel, Chitral, Swat and Shangla, but N‑45, N‑145, N‑95 and N‑90 remain open. Teams are on high alert, coordinating with local officials, police and rescue services to keep traffic flowing and assist stranded travellers. The GB chief minister also ordered emergency measures to reopen roads and restore power after heavy snow and temperatures down to minus 20°C. Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.</p>
+<ul class="pts"><li>Snow affecting Lowari Tunnel, Chitral, Swat, Shangla</li><li>N‑45, N‑145, N‑95, N‑90 kept open</li><li>GB temperatures as low as -20°C</li></ul>
+<p class="why">Why it matters: Keeping roads open ensures safety and supplies for residents and tourists during severe winter weather.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054293/national-highway-authority-teams-mobilised-to-clear-roads" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:12 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/28105115a56cb85.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Security
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Six nations warn of Sudan‑Ethiopia border escalation</h2>
+          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkey issued a joint statement expressing concern over renewed fighting in Sudan near the Ethiopian border. They said the Rapid Support Forces had crossed from Ethiopia, heightening the three‑year civil war that has killed tens of thousands and displaced millions. The six countries reaffirmed full support for Sudan’s sovereignty, urged neighboring states to secure borders and stop using territory for attacks, and called for a Sudan‑led political settlement. Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.</p>
+<ul class="pts"><li>RSF crossed from Ethiopia into Sudan</li><li>Six countries issued joint warning</li><li>Conflict has killed tens of thousands</li></ul>
+<p class="why">Why it matters: The escalation threatens regional stability in the Horn of Africa and could draw neighboring countries into the conflict.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:00 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/04/25081343406baf3.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Security
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>US Economic Pressure on Iran Strains Pakistan</h2>
+          <p class="sum">The Trump administration has intensified sanctions on Iran, launching Operation Economic Outcast on August 24 and adding more targets on December 18, covering shipping, gold, aviation and digital assets. CIA Director John Ratcliffe said Iran could run out of oil export income by the end of December due to a naval blockade, ending 47 years of oil revenue. Iranian crude stocks on tankers in Southeast Asia are now almost empty, and analysts warned revenue could stop by mid‑December. While the US waits for Iran to concede, President Trump told reporters after meeting Israel’s new prime minister that the US will not resume combat, focusing on economic pressure. Pakistan must now balance US demands with its own strategic interests in the region.</p>
+<ul class="pts"><li>Operation Economic Outcast began August 24, expanding sanctions.</li><li>December 18 sanctions added shipping, gold, aviation targets.</li><li>Ratcliffe predicts Iran may lose oil income by end‑December.</li></ul>
+<p class="why">Why it matters: The sanctions could cripple Iran’s economy and force regional diplomatic shifts, putting Pakistan in a difficult position.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054086/us-squeeze-on-iran-puts-pakistan-in-a-bind" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:18 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Society">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/punjabpolicegeneric1660669675-0/punjabpolicegeneric1660669675-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Punjab Police Report 75% Drop in Major Crimes</h2>
+          <p class="sum">Punjab police say serious crimes have fallen sharply in 2026 compared with 2025. Robbery and dacoity cases dropped 75%, vehicle snatching 74% and vehicle theft 61%. Murders fell 30% overall and 65% in robbery‑related killings. The police recorded 65,000 fewer vehicle thefts and 1,294 fewer murders. Over 51,000 drug cases were logged and nearly 52,000 suspects arrested. The province introduced AI‑based “Safe City” surveillance and plans to expand technology, AI and a research centre in 2027 to improve crime prevention, traffic management and counter‑terrorism. New reporting tools include helplines, virtual stations and safety apps.</p>
+<ul class="pts"><li>Robbery and dacoity down 75% in 2026.</li><li>Vehicle theft down 61%; murders down 30%.</li><li>AI‑based Safe City system now in all districts.</li></ul>
+<p class="why">Why it matters: The sharp crime decline and new AI tools show a major shift in policing that could improve public safety and set a model for other regions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054245/punjab-police-claim-70pc-reduction-in-heinous-crimes-compared-to-2024" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2647772/punjab-police-claim-75-drop-in-crime" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 4:43 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Climate &amp; Weather">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/280806485f95975.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Climate &amp; Weather
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Snowstorm Kills Three, Traps Hundreds in AJK</h2>
+          <p class="sum">Heavy snowfall and landslides in Azad Jammu and Kashmir over 24 hours killed three people and injured six, while a bridge collapse left one missing. Two tourists were killed and one injured when a boulder hit their vehicle in Upper Neelum Valley. A 117‑metre bridge gave way under snow weight, dropping eight people into the Neelum River; seven were rescued, one remains missing. Snow also destroyed five houses, damaged another, and killed three livestock. Road blockages stranded 21 travelers, who were later rescued with army and local help. Authorities continue rescue and recovery operations.</p>
+<ul class="pts"><li>Two tourists killed, one injured by boulder in Neelum Valley.</li><li>Bridge collapse left eight in river, seven rescued, one missing.</li><li>Five houses destroyed, multiple road blockages rescued.</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:34 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/28102631c21fc11.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan Refinery Restarts After Fire Shutdown</h2>
+          <p class="sum">Pakistan Refinery Limited announced on December 27 that it restarted its crude distillation unit, ending a nine‑day shutdown caused by a fire on December 18 in furnace 103‑B1. The fire forced the CDU, platformer, hydrotreater and ISOM units to close for safety. After inspecting the second furnace and finding it satisfactory, the company resumed operations. PRL, a hydro‑skimming refinery in Karachi with a 50,000‑barrel‑per‑day capacity, is owned by Pakistan State Oil and is expanding to 100,000 barrels per day and Euro‑V fuels under its REUP project.</p>
+<ul class="pts"><li>Fire occurred Dec 18 in CDU furnace 103‑B1</li><li>Operations resumed Dec 27 after safety checks</li><li>Refinery processes 50,000 barrels daily</li><li>Expansion aims to double capacity to 100,000 barrels</li></ul>
+<p class="why">Why it matters: The restart restores fuel supply and supports the refinery’s plan to increase capacity and produce cleaner fuels.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 10:27 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/03/240810485f6de99.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Government to Formalise New Cotton Board in Early January</h2>
+          <p class="sum">Sources say Pakistan’s federal government will officially notify the newly formed Pakistan Cotton Board in the first week of January to revive the struggling cotton sector. The board will have 22 members: 12 private‑sector representatives (including six from Aptma and three from the Cotton Ginners Association), six public‑sector members, two farmer seats and two research seats. It will oversee the Pakistan Central Cotton Committee and the Cotton Standards Institute, channel cotton cess funds into research, and coordinate a restructuring of the Agricultural Research Council with Chinese experts. Successful experimental sowing in coastal Sindh could start the ginning season by mid‑April, potentially lowering import costs for raw cotton and edible oil.</p>
+<ul class="pts"><li>Board to be notified first week of Jan</li><li>22 members: 12 private, 6 public, 2 farmers, 2 researchers</li><li>Experimental sowing in Sindh may start ginning by mid‑April</li><li>Cess funds directed to cotton research</li></ul>
+<p class="why">Why it matters: The board aims to boost domestic cotton production, reduce imports and support the textile industry.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054240/govt-expected-to-notify-newly-formed-cotton-board-in-first-week-of-jan" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:12 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/280324191eac7b0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Daytime Power Gains from Solar, Nighttime Still a Challenge</h2>
+          <p class="sum">Pakistan’s energy planners learned in 2026 that external conflicts can affect gas supplies, as the Iran‑Houthi war cut LNG shipments through the Strait of Hormuz, reducing Qatar‑supplied cargoes from eight in February to none by April. Daytime load was eased by 6‑7 GW of rooftop solar, but night‑time demand still required gas‑fired, coal, furnace‑oil and diesel plants, pushing marginal electricity costs from Rs19 per unit in February to Rs94 at the crisis peak in July. The country’s REUP project and solar growth have lessened reliance on gas, but night‑time shortages remain unresolved.</p>
+<ul class="pts"><li>LNG cargoes fell to zero by April 2026</li><li>Solar cuts daytime load by 6‑7 GW</li><li>Marginal cost rose from Rs19 to Rs94 per unit</li><li>Night‑time demand still met by costly coal and diesel</li></ul>
+<p class="why">Why it matters: High night‑time power costs and reliance on expensive fuels threaten affordability and energy security.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054272/daytime-power-issue-solved-what-about-the-nights" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:32 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/281232523110046.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Diplomacy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan and Five Nations Reject Sudan Interference</h2>
+          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday warning that armed groups linked to Sudan&#39;s Rapid Support Forces have crossed from Ethiopia into Sudan. They said the movement could raise fighting and threaten stability in Sudan and the Horn of Africa. The six countries reaffirmed support for Sudan&#39;s sovereignty, unity and territorial integrity and condemned any use of another country&#39;s land for attacks. They urged neighbours to secure borders, stop armed infiltrations and avoid actions that could widen the war, calling for a Sudan‑led political settlement.</p>
+<ul class="pts"><li>Six countries issued the statement on Sunday</li><li>RSF fighters entered Sudan from Ethiopia</li><li>Conflict has killed tens of thousands and displaced millions</li><li>They called for border security and respect for Sudan&#39;s sovereignty</li></ul>
+<p class="why">Why it matters: The cross‑border movement risks expanding Sudan&#39;s civil war and destabilising the wider region.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455620/pakistan-joins-five-countries-in-rejecting-interference-in-sudan" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:34 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/27075348579d209.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Russia Strikes Kyiv After Christmas Ceasefire Ends</h2>
+          <p class="sum">A day after a 48‑hour Christmas ceasefire ended, Russia launched missiles and drones at Ukraine&#39;s capital, Kyiv, killing one civilian and injuring 13. The attacks hit a power plant, high‑voltage substations in Kyiv and nearby regions, and caused power outages in parts of the city and in Volyn, Zhytomyr and Zaporizhzhia. Ukraine&#39;s air force shot down 56 of 73 drones and reported additional drones continuing to fly. Russia said it targeted temporary deployment sites of Ukrainian troops in 42 districts, while both sides accused each other of ceasefire violations.</p>
+<ul class="pts"><li>One person killed, 13 injured in Kyiv</li><li>56 of 73 drones were downed</li><li>Power plant and substations damaged</li><li>Ceasefire ended at 9:01 pm GMT Friday</li></ul>
+<p class="why">Why it matters: The strike shows Russia resuming large‑scale attacks on civilian infrastructure, worsening humanitarian conditions in Kyiv.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054064/russia-bombards-kyiv-after-christmas-truce-expires" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:54 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2803091266dfea6.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Ancient Silk Manuscript Returns to China</h2>
+          <p class="sum">The National Cultural Heritage Administration announced that Volume I of the 2,300‑year‑old Zidanku Silk Manuscript has been returned to China after 80 years abroad. The Arthur M. Sackler Foundation donated the volume in November, and it arrived in Beijing on November 11 before being placed in the Hunan Museum in Changsha. This completes the return of all three volumes, which were stolen in 1942, taken to the United States in 1946, and gradually repatriated since 2025. The manuscript, the oldest known Chinese silk text, contains over 900 characters and paintings that reveal ancient views on the universe, rituals and military practices.</p>
+<ul class="pts"><li>Volume I returned in November 2024</li><li>Manuscript dates to the Warring States period</li><li>Now housed in Hunan Museum, Changsha</li><li>All three volumes have been repatriated</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054261/us-returns-2300-year-old-silk-manuscript-volume-to-china" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/27101134542b518.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Israeli strike kills Hezbollah commander near Beirut</h2>
+          <p class="sum">The Israeli military killed Hezbollah’s military commander Abu Issa, also known as Mohammed Ali Sharf, in a strike on Saturday in the Mount Lebanon area south of Beirut. It was the first senior Hezbollah figure killed under Israel’s new leadership and the closest strike to the capital since the US‑brokered ceasefire in June. Israel said the commander led efforts to rebuild Hezbollah’s forces, posing a threat to Israeli civilians. Hezbollah’s health workers searched a damaged apartment building for bodies. Prime Minister Gadi Eisenkot’s minority government has kept border safety rules unchanged despite the attack.</p>
+<ul class="pts"><li>Abu Issa killed in Mount Lebanon strike</li><li>First senior Hezbollah death under new Israeli leadership</li><li>Strike closest to Beirut since June ceasefire</li></ul>
+<p class="why">Why it matters: The killing shows Israel’s willingness to target high‑level Hezbollah leaders, raising tensions near the ceasefire line.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054124/israeli-military-kills-hezbollah-commander-group-says" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 10:14 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/12064314e0055e0.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Emerging defence ties could reshape Pakistan’s future</h2>
+          <div class="writer ui"><span class="av">H</span>Huma Yusuf</div>
+          <p class="sum">The writer argues that shifting geopolitics will create new opportunities for Pakistan, especially through defence cooperation groups like the R4 (Pakistan, Turkey, Egypt, Saudi Arabia) and the E4 (UK, France, Germany, Italy). These alliances are forming as trust in US security guarantees wanes, prompting Europe and Gulf states to seek joint defence projects, such as drone technology transfers from Ukraine. Pakistan can join these supply chains, boosting its manufacturing sector and affecting income equality. The writer also notes stable US‑China relations after a Trump‑Xi dinner, but expects continued competition over AI chips and trade.</p>
+<ul class="pts"><li>R4 and E4 groups signal new defence cooperation</li><li>Ukraine’s drone deals open supply‑chain chances for Pakistan</li><li>US‑China ties remain stable but chip rivalry continues</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054312/coming-challenges" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:52 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Pope calls for end to civilian suffering worldwide</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The writer says the Pope’s Christmas message highlighted civilian hardships in Gaza, Sudan and Ukraine, urging global powers to act for peace. It points out that major states, including the US supporting Israel and patrons of Sudan’s generals, enable ongoing violence. The writer stresses that the UN Charter already demands peaceful dispute resolution, yet powerful nations often break it. He argues that despite seeming idealism, a shift toward humane, peaceful policies is essential to protect future generations and allow ordinary people, like a mother in Zaporizhzhia, to celebrate safely.</p>
+<ul class="pts"><li>Pope urges end to civilian suffering in multiple wars</li><li>Major powers’ support fuels ongoing conflicts</li><li>UN Charter calls for peaceful dispute resolution</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054310/a-plea-for-peace" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:52 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Risk to turtles</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan’s wildlife, especially sea turtles near Karachi, faces growing threats from rapid city expansion and climate change. Construction encroaches on nesting beaches, and hotter weather harms egg hatching. Although the Sindh Wildlife Department and WWF‑Pakistan have released about 800,000 baby turtles since 1979, three of the four local species have largely disappeared, leaving only green turtles at risk. The piece says protecting turtles will require coastal clean‑ups, bans on building near nests, shaded hatcheries, and sustained public education, especially for schoolchildren, to ensure long‑term conservation.</p>
+<ul class="pts"><li>~800,000 baby turtles released since 1979</li><li>Three of four turtle species have vanished</li><li>Karachi’s population growth threatens nesting beaches</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054309/risk-to-turtles" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 4:52 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/10/04081744c7d4603.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>Citizens’ assembly</h2>
+          <div class="writer ui"><span class="av">G</span>Ghazan Jamal</div>
+          <p class="sum">Ghazan Jamal argues that the debate over creating new administrative units in Pakistan stalls because both supporters and opponents distrust each other’s motives. Opponents claim poor governance stems from weak local bodies, democratic erosion, and unfair resource sharing, while supporters point to explosive population growth—Punjab rose from 18 million in 1951 to over 127 million—making provinces hard to manage and allowing elites to hoard resources. The writer suggests a citizens’ assembly could provide a neutral forum to discuss the proposal, helping to separate genuine concerns from political agendas and find a balanced solution.</p>
+<ul class="pts"><li>Punjab population grew from 18 m (1951) to 127 m</li><li>Three of four turtle species have vanished</li><li>Opponents cite weak local bodies, elites hoarding resources</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054314/citizens-assembly" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:59 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside>
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>SBP chief says Pakistan ready for sustainable growth</a><a href="#s2"><b>2</b>NHA mobilises teams to clear snow‑blocked highways</a><a href="#s3"><b>3</b>Six nations warn of Sudan‑Ethiopia border escalation</a><a href="#s4"><b>4</b>US Economic Pressure on Iran Strains Pakistan</a><a href="#s5"><b>5</b>Punjab Police Report 75% Drop in Major Crimes</a><a href="#s6"><b>6</b>Snowstorm Kills Three, Traps Hundreds in AJK</a><a href="#s7"><b>7</b>Pakistan Refinery Restarts After Fire Shutdown</a><a href="#s8"><b>8</b>Government to Formalise New Cotton Board in Early January</a><a href="#s9"><b>9</b>Daytime Power Gains from Solar, Nighttime Still a Challenge</a><a href="#s10"><b>10</b>Pakistan and Five Nations Reject Sudan Interference</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>Russia Strikes Kyiv After Christmas Ceasefire Ends</a><a href="#s12"><b>12</b>Ancient Silk Manuscript Returns to China</a><a href="#s13"><b>13</b>Israeli strike kills Hezbollah commander near Beirut</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Emerging defence ties could reshape Pakistan’s future</a><a href="#s15"><b>15</b>Pope calls for end to civilian suffering worldwide</a><a href="#s16"><b>16</b>Risk to turtles</a><a href="#s17"><b>17</b>Citizens’ assembly</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>209</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 1:08 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>
