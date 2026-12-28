@@ -111,6 +111,9 @@ select.pill{height:auto;cursor:pointer}
 .talk .fact small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:4px}
 .talk .other{margin:0;line-height:1.55}
 .talk .close-line{margin:0;font-weight:600;line-height:1.5}
+.talk .para{margin:0 0 14px;line-height:1.7}
+.talk .para:first-of-type{font-size:calc(var(--fs) + 1px)}
+.talk .src-note{margin:4px 0 0;padding-top:10px;border-top:1px dashed var(--rule);font-size:12.5px;color:var(--muted)}
 .sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
 .sec:after{content:"";flex:1;height:1px;background:var(--rule)}
 .sec span{color:var(--accent)}
@@ -230,36 +233,16 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
 
   {% if issb %}
   <section class="issb" id="issb">
-    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it, then say it in your own words.</span></div>
+    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it once, then explain it in your own words.</span></div>
     <div class="issb-grid">
-      {% if issb.lecturette %}{% set t = issb.lecturette %}
-      <article class="talk">
-        <div class="kind ui">Lecturette · 3-minute talk<span>Topic {{ t.number }} of {{ t.total }}</span></div>
+      {% for kind, label in [('lecturette', 'Lecturette · 3-minute talk'), ('gd', 'Group discussion')] %}{% set t = issb[kind] %}{% if t %}
+      <article class="talk{% if kind == 'gd' %} gd{% endif %}">
+        <div class="kind ui">{{ label }}<span>Topic {{ t.number }} of {{ t.total }}</span></div>
         <h2>{{ t.title }}</h2>
-        <div class="lab ui">Start with</div>
-        <p class="open">{{ t.opening }}</p>
-        <div class="lab ui">Three main points</div>
-        <ol>{% for p in t.points %}<li><b>{{ p.head }}</b>{{ p.text }}</li>{% endfor %}</ol>
-        {% if t.fact %}<p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>{{ t.fact }}<small>{{ t.fact_source }}</small></p>{% endif %}
-        <div class="lab ui">End with</div>
-        <p class="close-line">{{ t.closing }}</p>
+        {% for para in t.talk %}<p class="para">{{ para }}</p>{% endfor %}
+        {% if t.fact_source %}<p class="src-note ui">Fact source: {{ t.fact_source }}</p>{% endif %}
       </article>
-      {% endif %}
-      {% if issb.gd %}{% set t = issb.gd %}
-      <article class="talk gd">
-        <div class="kind ui">Group discussion<span>Topic {{ t.number }} of {{ t.total }}</span></div>
-        <h2>{{ t.title }}</h2>
-        <div class="lab ui">Your stand</div>
-        <p class="open">{{ t.opening }}</p>
-        <div class="lab ui">Three main points</div>
-        <ol>{% for p in t.points %}<li><b>{{ p.head }}</b>{{ p.text }}</li>{% endfor %}</ol>
-        {% if t.other_side %}<div class="lab ui">If someone disagrees</div>
-        <p class="other">{{ t.other_side }}</p>{% endif %}
-        {% if t.fact %}<p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>{{ t.fact }}<small>{{ t.fact_source }}</small></p>{% endif %}
-        <div class="lab ui">Close with</div>
-        <p class="close-line">{{ t.closing }}</p>
-      </article>
-      {% endif %}
+      {% endif %}{% endfor %}
     </div>
   </section>
   {% endif %}
