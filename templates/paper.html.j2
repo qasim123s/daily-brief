@@ -33,6 +33,7 @@ body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 News
 a{color:inherit}
 .ui{font-family:Inter,system-ui,sans-serif}
 .wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.wrap.wide{max-width:1440px}
 
 /* top bar */
 .bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
@@ -68,7 +69,48 @@ select.pill{height:auto;cursor:pointer}
 .chip:hover{border-color:var(--ink)}
 .chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
 
-.layout{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:34px;align-items:start}
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:30px;align-items:start}
+
+/* past editions (left) */
+#past{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin;padding-right:4px}
+#past h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+#past .close{display:none;background:none;border:0;color:var(--muted);font:700 22px Inter,sans-serif;cursor:pointer}
+#past .mon{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:16px 0 6px}
+#past .mon:first-of-type{margin-top:0}
+.ed{display:block;text-decoration:none;padding:10px 12px;border-radius:10px;border:1px solid transparent;margin-bottom:4px}
+.ed:hover{background:var(--card);border-color:var(--rule)}
+.ed.on{background:var(--card);border-color:var(--accent);box-shadow:var(--shadow)}
+.ed .d{font:700 13px Inter,sans-serif;display:flex;justify-content:space-between;gap:6px}
+.ed .d span{font-weight:500;color:var(--muted)}
+.ed .h{font-size:14.5px;line-height:1.35;color:var(--soft);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pastbtn{display:none}
+.scrim{display:none}
+
+/* ISSB corner */
+.issb{max-width:1180px;margin:26px auto 4px}
+.issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
+.issb-head b{font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.issb-head span{font:500 13px Inter,sans-serif;color:var(--muted)}
+.issb-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.talk{background:var(--card);border:1px solid var(--rule);border-radius:16px;box-shadow:var(--shadow);padding:22px 26px 20px;border-top:4px solid var(--accent)}
+.talk.gd{border-top-color:var(--gold)}
+.talk .kind{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;justify-content:space-between}
+.talk.gd .kind{color:var(--gold)}
+.talk .kind span{color:var(--muted);letter-spacing:.04em;font-weight:600}
+.talk h2{font:700 25px/1.2 Newsreader,serif;margin:8px 0 12px}
+.talk .lab{font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.talk .open{margin:0;font-style:italic;font-size:calc(var(--fs) + 1px);line-height:1.55}
+.talk ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:p}
+.talk ol li{counter-increment:p;position:relative;padding:6px 0 6px 34px;line-height:1.5;border-top:1px dashed var(--rule)}
+.talk ol li:first-child{border-top:0}
+.talk ol li:before{content:counter(p);position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;background:var(--accent-bg);color:var(--accent)}
+.talk.gd ol li:before{background:var(--gold-bg);color:var(--gold)}
+.talk ol li b{display:block}
+.talk .fact{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--accent-bg);line-height:1.5;font-size:calc(var(--fs) - 1px)}
+.talk.gd .fact{background:var(--gold-bg)}
+.talk .fact small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.talk .other{margin:0;line-height:1.55}
+.talk .close-line{margin:0;font-weight:600;line-height:1.5}
 .sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
 .sec:after{content:"";flex:1;height:1px;background:var(--rule)}
 .sec span{color:var(--accent)}
@@ -112,7 +154,7 @@ ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;heigh
 .op .sum{font-style:italic}
 
 /* sidebar */
-aside{position:sticky;top:76px}
+aside.side{position:sticky;top:76px}
 .panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
 .panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
 .brief{margin:0;padding:0;list-style:none}
@@ -128,10 +170,19 @@ aside{position:sticky;top:76px}
 footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
 .hide{display:none!important}
 
-@media(max-width:980px){.layout{grid-template-columns:1fr}aside{position:static}.nav{display:none}}
+@media(max-width:1199px){
+  .layout{grid-template-columns:minmax(0,1fr) 300px}
+  .pastbtn{display:inline-block}
+  #past{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);max-height:none;z-index:70;background:var(--bg);padding:18px 16px;border-right:1px solid var(--rule);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  #past .close{display:block}
+  body.past-open #past{transform:none}
+  body.past-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:65}
+}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside.side{position:static}.nav{display:none}.issb-grid{grid-template-columns:1fr}}
 @media(max-width:640px){
   .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
   .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .talk{padding:18px 18px 16px}.talk h2{font-size:22px}
   .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
   .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
   .chips::-webkit-scrollbar{display:none}.chip{flex:none}
@@ -145,9 +196,10 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   <div class="wrap">
     <a class="brand" href="{{ base }}index.html">The Daily <b>Brief</b></a>
     <nav class="nav">
-      <a href="#pakistan">Pakistan</a>{% if world %}<a href="#world">World</a>{% endif %}{% if opinion %}<a href="#opinion">Opinion</a>{% endif %}
+      {% if issb %}<a href="#issb">ISSB</a>{% endif %}<a href="#pakistan">Pakistan</a>{% if world %}<a href="#world">World</a>{% endif %}{% if opinion %}<a href="#opinion">Opinion</a>{% endif %}
     </nav>
     <div class="tools">
+      <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
       <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
       <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
       <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
@@ -165,9 +217,6 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       <span class="pill"><b>{{ stats.chosen }}</b> stories</span>
       <span class="pill"><b>{{ stats.read_min }}</b> min read</span>
       <span class="pill">from <b>{{ stats.raw }}</b> articles</span>
-      <select class="pill" onchange="if(this.value)location.href=this.value" aria-label="Past editions">
-        {% for d in archive %}<option value="{{ base }}archive/{{ d }}.html" {% if d == day %}selected{% endif %}>{% if d == day %}Today's edition{% else %}{{ d }}{% endif %}</option>{% endfor %}
-      </select>
     </div>
   </header>
 
@@ -179,6 +228,42 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   </section>
   {% endif %}
 
+  {% if issb %}
+  <section class="issb" id="issb">
+    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it, then say it in your own words.</span></div>
+    <div class="issb-grid">
+      {% if issb.lecturette %}{% set t = issb.lecturette %}
+      <article class="talk">
+        <div class="kind ui">Lecturette · 3-minute talk<span>Topic {{ t.number }} of {{ t.total }}</span></div>
+        <h2>{{ t.title }}</h2>
+        <div class="lab ui">Start with</div>
+        <p class="open">{{ t.opening }}</p>
+        <div class="lab ui">Three main points</div>
+        <ol>{% for p in t.points %}<li><b>{{ p.head }}</b>{{ p.text }}</li>{% endfor %}</ol>
+        {% if t.fact %}<p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>{{ t.fact }}<small>{{ t.fact_source }}</small></p>{% endif %}
+        <div class="lab ui">End with</div>
+        <p class="close-line">{{ t.closing }}</p>
+      </article>
+      {% endif %}
+      {% if issb.gd %}{% set t = issb.gd %}
+      <article class="talk gd">
+        <div class="kind ui">Group discussion<span>Topic {{ t.number }} of {{ t.total }}</span></div>
+        <h2>{{ t.title }}</h2>
+        <div class="lab ui">Your stand</div>
+        <p class="open">{{ t.opening }}</p>
+        <div class="lab ui">Three main points</div>
+        <ol>{% for p in t.points %}<li><b>{{ p.head }}</b>{{ p.text }}</li>{% endfor %}</ol>
+        {% if t.other_side %}<div class="lab ui">If someone disagrees</div>
+        <p class="other">{{ t.other_side }}</p>{% endif %}
+        {% if t.fact %}<p class="fact"><b class="ui" style="font-size:12px;letter-spacing:.08em;text-transform:uppercase">Fact to use: </b>{{ t.fact }}<small>{{ t.fact_source }}</small></p>{% endif %}
+        <div class="lab ui">Close with</div>
+        <p class="close-line">{{ t.closing }}</p>
+      </article>
+      {% endif %}
+    </div>
+  </section>
+  {% endif %}
+
   <nav class="chips ui" id="chips">
     <button class="chip on" data-cat="all">All</button>
     {% for c in cats %}<button class="chip" data-cat="{{ c }}">{{ c }}</button>{% endfor %}
@@ -186,7 +271,20 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
     {% if opinion %}<button class="chip" data-cat="Opinion">Opinion</button>{% endif %}
   </nav>
 
+</div>
+<div class="wrap wide">
   <div class="layout">
+    <aside id="past" class="ui" aria-label="Past editions">
+      <h3>Past days <button class="close" onclick="past(false)" aria-label="Close">×</button></h3>
+      {% set ns = namespace(m='') %}
+      {% for e in archive %}
+        {% if e.month != ns.m %}{% set ns.m = e.month %}<div class="mon">{{ e.month }}</div>{% endif %}
+        <a class="ed{% if e.date == day %} on{% endif %}" href="{% if e.today %}{{ base }}index.html{% else %}{{ base }}archive/{{ e.date }}.html{% endif %}">
+          <div class="d">{% if e.today %}Today{% else %}{{ e.weekday }} {{ e.label }}{% endif %}<span>{% if e.count %}{{ e.count }} stories{% endif %}</span></div>
+          {% if e.headline %}<div class="h">{{ e.headline }}</div>{% endif %}
+        </a>
+      {% endfor %}
+    </aside>
     <main>
       <div id="pakistan"></div>
       {% if lead %}
@@ -250,7 +348,7 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       {% endif %}
     </main>
 
-    <aside>
+    <aside class="side">
       <div class="panel">
         <h3 class="ui">In 60 seconds</h3>
         <div class="brief">
@@ -267,8 +365,11 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       </div>
     </aside>
   </div>
+</div>
+<div class="wrap">
   <footer class="ui">{{ paper }} · Published automatically every morning</footer>
 </div>
+<div class="scrim" onclick="past(false)"></div>
 <button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
 
 <script>
@@ -287,6 +388,8 @@ document.getElementById('chips').addEventListener('click',e=>{
   document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
   document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
 });
+function past(open){document.body.classList.toggle('past-open',open)}
+addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
 const prog=document.getElementById('prog'),top_=document.getElementById('totop');
 addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
 </script>
