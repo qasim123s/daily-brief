@@ -3,15 +3,15 @@
   "engine": "Groq (openai/gpt-oss-120b)",
   "stats": {
     "raw": 208,
-    "unique": 173,
+    "unique": 174,
     "sources": [
       "Business Recorder",
       "Dawn",
       "Express Tribune",
       "Geo News"
     ],
-    "chosen": 12,
-    "read_min": 7
+    "chosen": 17,
+    "read_min": 9
   },
   "hadith": {
     "collection": "Sahih al-Bukhari",
@@ -27,48 +27,25 @@
   "issb": {
     "lecturette": {
       "title": "Is a shortcut necessary for success?",
-      "opening": "When I think about shortcuts, the question for me is not whether they save time. The real question is what we lose when we take them.",
-      "points": [
-        {
-          "head": "Shortcuts break trust",
-          "text": "Cheating in exams or lying in business may work once. When it is caught, everything is lost."
-        },
-        {
-          "head": "Hard work builds skill",
-          "text": "The person who does the work learns. The person who takes a shortcut only gets a result, not ability."
-        },
-        {
-          "head": "Smart work is different",
-          "text": "Using better methods and planning is not a shortcut. It is working wisely and honestly."
-        }
-      ],
       "fact": "Thomas Edison's team tested thousands of materials before they found one that made a light bulb work for long.",
       "fact_source": "History of the light bulb",
-      "closing": "So for me, success means getting better step by step. If I work honestly and also look for smarter ways, I may be slower at first, but what I build will last.",
+      "talk": [
+        "When I think about shortcuts, the question for me is not whether they save time. The real question is what we gain and what we miss when we take them.",
+        "In my experience, the real value of working through something properly is what you learn on the way. When I prepare thoroughly for a task, I don't just get the result, I also build the skill and confidence to do it again. That said, I think there is a difference between a shortcut and smart work. Finding a better method, planning well or learning from someone more experienced is not a shortcut; it is working wisely. Even great inventors went through many attempts. Thomas Edison's team tested thousands of materials before they found one that made a light bulb last.",
+        "So for me, success means steady progress through honest effort and smart methods. It may take longer at first, but what we build this way stays with us."
+      ],
       "number": 1,
       "total": 20
     },
     "gd": {
       "title": "Discipline is a must for success",
-      "opening": "I agree with this topic. When I look at people who have done well, the common thing is usually not talent. It is that they kept doing the right things regularly, even when no one was watching.",
-      "points": [
-        {
-          "head": "It turns goals into habits",
-          "text": "Everyone has goals. A disciplined person does the small daily work even on days he does not feel like it."
-        },
-        {
-          "head": "It builds trust",
-          "text": "When you are on time and keep your word, people give you responsibility. That is how leaders are chosen."
-        },
-        {
-          "head": "Nations need it too",
-          "text": "A country with rules that are followed grows faster than a country with good laws that nobody respects."
-        }
-      ],
-      "other_side": "Some will say luck and contacts matter more. They do help sometimes, but luck without discipline does not last. Discipline is the one thing fully in our control.",
       "fact": "Quaid-e-Azam gave Pakistan three words: Unity, Faith and Discipline. And Arshad Nadeem won Olympic gold in Paris 2024 with a record throw of 92.97 metres after years of steady training with very few facilities.",
       "fact_source": "Pakistan's national motto; Paris 2024 Olympic results",
-      "closing": "So for me, discipline is what turns a good plan into a real result. If our youth build this habit early, I think a lot of our bigger problems as a nation would start to get easier.",
+      "talk": [
+        "I agree with this topic. When I look at people who have done well in any field, the common thing is usually not talent. It is that they kept doing the right things regularly, even on days when they did not feel like it. Discipline is what turns a goal into a daily habit, and habits are what finally produce results.",
+        "I also think discipline builds trust. When a person is on time, prepared and keeps his word, others start giving him responsibility, and that is how leaders grow. The same is true for a nation. Quaid-e-Azam gave us the words Unity, Faith and Discipline, and Arshad Nadeem's Olympic gold in Paris 2024, with a record throw of 92.97 metres, came after years of steady training with limited facilities.",
+        "Some may say that luck and contacts matter more. They can help at times, but they do not last without effort. Discipline is the one thing fully in our own control, so for me it is the most reliable path to success, for individuals and for Pakistan."
+      ],
       "number": 1,
       "total": 26
     }
@@ -76,86 +53,17 @@
   "stories": [
     {
       "section": "pakistan",
-      "category": "Security",
-      "importance": 8,
-      "headline": "Six Nations Warn of Sudan Escalation Near Ethiopia",
-      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday expressing deep concern over renewed fighting in Sudan near the Ethiopian border. They said the Rapid Support Forces (RSF) crossed from Ethiopia into Sudan, risking further escalation in a war that has killed tens of thousands and displaced millions. The six countries reaffirmed full support for Sudan’s sovereignty, condemned any use of foreign territory for attacks, and urged neighbours to secure borders and stop cross‑border military aid. They called for a Sudanese‑led political settlement to restore stability in the Horn of Africa.",
-      "points": [
-        "Six countries issued the statement on Sunday",
-        "RSF crossed from Ethiopia into Sudan",
-        "War has killed tens of thousands and displaced millions"
-      ],
-      "why": "Why it matters: The cross‑border fighting could widen the conflict and destabilise the Horn of Africa, affecting regional security and humanitarian conditions.",
-      "image": "https://i.dawn.com/large/2026/12/28105115a56cb85.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
-        },
-        {
-          "source": "Business Recorder",
-          "url": "https://www.brecorder.com/news/40455620/pakistan-joins-five-countries-in-rejecting-interference-in-sudan"
-        }
-      ],
-      "sources": [
-        "Business Recorder",
-        "Dawn"
-      ],
-      "parts": 2,
-      "writer": "BR Web Desk",
-      "published": "2026-12-28T07:34:18+00:00",
-      "time": "12:34 PM",
-      "n": 1
-    },
-    {
-      "section": "pakistan",
-      "category": "Climate & Weather",
-      "importance": 7,
-      "headline": "Pakistan PM Pledges Federal Help After Snow Disasters in AJK",
-      "summary": "Prime Minister Shehbaz Sharif told Azad Jammu and Kashmir (AJK) leaders on Monday that the federal government will fully support relief after heavy snowfall caused deadly landslides and a bridge collapse. At least three people died, six were injured and one remains missing after a bridge fell into the Neelum River. Other incidents killed tourists and a road worker, and rescued eight people from the river. The PM expressed grief, ordered expedited rescue operations, and asked the AJK premier to visit affected sites. President Zardari also voiced sorrow and urged emergency measures.",
-      "points": [
-        "Three dead, six injured, one missing after bridge collapse",
-        "Tourists killed and road worker found dead in snow",
-        "PM Sharif promised full federal assistance"
-      ],
-      "why": "Why it matters: The disasters highlight the vulnerability of mountainous regions to extreme weather and the need for coordinated emergency response.",
-      "image": "https://i.dawn.com/large/2026/12/280806485f95975.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054347/pm-shehbaz-assures-ajk-of-centres-support-amid-heavy-snowfall-landslides"
-        },
-        {
-          "source": "Express Tribune",
-          "url": "https://tribune.com.pk/story/2647808/pm-shehbaz-calls-ajk-premier-assures-federal-support-after-snowfall-deaths"
-        },
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054292/3-killed-over-290-rescued-amid-ajk-snowfall"
-        }
-      ],
-      "sources": [
-        "Dawn",
-        "Express Tribune"
-      ],
-      "parts": 3,
-      "writer": "Syed Irfan Raza",
-      "published": "2026-12-28T07:52:03+00:00",
-      "time": "12:52 PM",
-      "n": 2
-    },
-    {
-      "section": "pakistan",
       "category": "Economy",
-      "importance": 8,
-      "headline": "SBP Governor Says Pakistan Ready for Sustainable Growth",
-      "summary": "State Bank of Pakistan Governor Jameel Ahmed told Dawn that Pakistan is better positioned than three years ago to sustain long‑term growth without sacrificing macro‑stability. He said growth must shift from consumption to investment, manufacturing and exports, noting the population adds 2.25‑2.55% each year. After a 0.3% contraction in 2023, the economy rebounded to 2.6% in FY24 and is projected near 4% this year, above IMF forecasts. Ahmed cited manageable external accounts, rising remittances, improving exports and slower government borrowing as reasons for confidence, while warning that unchecked escalation could reverse gains.",
+      "importance": 9,
+      "headline": "SBP chief says Pakistan ready for sustained growth",
+      "summary": "State Bank Governor Jameel Ahmed told Dawn Pakistan can sustain long‑term growth without harming macro stability. He said the economy must shift from consumption to investment, manufacturing and exports. Growth fell 0.3% in 2023 but rose to 2.6% in FY24, is projected at 3.1‑3.2% in FY25 and 3.7% in FY26, above the 3.5% historic average. Ahmed cited a manageable external account, rising remittances, improving exports and slower government borrowing as reasons for a better position. He warned that without growth unemployment will rise as the population grows 2.3‑2.5% yearly.",
       "points": [
-        "Growth projected close to 4% this year",
-        "Population adds 2.25‑2.55% annually",
-        "External accounts, remittances and exports improving"
+        "Growth projected near 4% this year",
+        "Population growing 2.3‑2.5% annually",
+        "External account manageable, remittances rising",
+        "Fiscal discipline slowed government borrowing"
       ],
-      "why": "Why it matters: Sustained growth is crucial for job creation and preventing rising unemployment in a rapidly expanding population.",
+      "why": "Why it matters: Sustained growth can create jobs and keep inflation low as Pakistan’s population expands.",
       "image": "https://i.dawn.com/large/2026/12/2803590405497de.webp",
       "links": [
         {
@@ -165,11 +73,119 @@
         {
           "source": "Dawn",
           "url": "https://www.dawn.com/news/2054316/sbp-chief-says-pakistans-economy-now-better-placed-to-sustain-growth"
-        },
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Nasir Jamal",
+      "published": "2026-12-28T02:25:16+00:00",
+      "time": "7:25 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Gold prices fall in Pakistan as international rates drop",
+      "summary": "International gold prices slipped $36 to $3,600 per ounce, prompting a drop in Pakistan’s market on Monday. The price of a tola fell to Rs382,536, down Rs3,600 from the previous day, while 10‑gram gold fell to Rs327,962, a Rs3,087 decline. The All‑Pakistan Gems and Jewellers Sarafa Association reported the changes. On Saturday the tola price had been Rs386,136 after a Rs1,000 loss. Silver also fell, reaching Rs4,652 per tola, down Rs100.",
+      "points": [
+        "International gold at $3,600/oz",
+        "Tola price Rs382,536, down Rs3,600",
+        "10‑gram gold Rs327,962, down Rs3,087",
+        "Silver Rs4,652 per tola, down Rs100"
+      ],
+      "why": "Why it matters: Lower gold prices reduce costs for buyers and affect the earnings of local jewelers.",
+      "image": "https://i.brecorder.com/large/2026/12/281242273108d05.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455624/gold-price-drops-by-rs2700-per-tola-in-pakistan"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-28T07:43:12+00:00",
+      "time": "12:43 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Karachi families revert to wood stoves amid gas and LPG crisis",
+      "summary": "Gas loadshedding and soaring LPG prices have forced many low‑income households in Karachi to use traditional wood‑fired stoves for cooking. The Sui Southern Gas Company has failed to supply gas reliably, and LPG cylinders have become unaffordable. Residents in areas such as Manghopir, New Karachi and Orangi are buying firewood at Rs50 per kilogram, spending about Rs2,000‑Rs2,300 a month. The shift affects even lower‑middle‑income families, prompting calls for LPG subsidies as cooking costs rise sharply.",
+      "points": [
+        "Gas loadshedding widespread in Karachi",
+        "LPG price surge makes cylinders unaffordable",
+        "Firewood costs Rs50/kg, monthly Rs2,000‑2,300",
+        "Residents demand LPG subsidies"
+      ],
+      "why": "Why it matters: Rising cooking costs strain household budgets and highlight energy supply failures in the city.",
+      "image": "https://i.dawn.com/large/2026/12/28024059dd66102.webp",
+      "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054284/the-imf-love-affair-till-debt-do-us-part"
-        },
+          "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Dawar Shoaib",
+      "published": "2026-12-28T07:54:48+00:00",
+      "time": "12:54 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Pakistan Refinery Restarts After Fire Shutdown",
+      "summary": "Pakistan Refinery Limited announced on December 27 that it resumed operations after a fire forced a shutdown on December 18. The blaze hit furnace 103-B1 in the crude distillation unit, leading to the safe shutdown of the CDU, platformer, hydrotreater and ISOM units. After inspecting the second CDU furnace and finding it satisfactory, the company restarted the plant. PRL, a hydro‑skimming refinery in Karachi with a 50,000‑barrel‑per‑day capacity, is part of a project to double capacity to 100,000 barrels and produce Euro‑V fuels. The restart restores production of diesel, gasoline, jet fuel and other products.",
+      "points": [
+        "Fire occurred Dec 18 in CDU furnace 103‑B1",
+        "Operations resumed Dec 27, 2026",
+        "Refinery capacity 50,000 barrels per day",
+        "Expansion project aims to reach 100,000 barrels per day"
+      ],
+      "why": "Why it matters: Restarting the refinery restores fuel supply and moves the expansion plan toward higher capacity and cleaner fuels.",
+      "image": "https://i.brecorder.com/large/2026/12/28102631c21fc11.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455609/pakistan-refinery-restarts-operations-after-fire-shutdown"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-28T05:27:13+00:00",
+      "time": "10:27 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 7,
+      "headline": "Pakistan Pushes for Vaccine Self‑Reliance Amid Rising Costs",
+      "summary": "Pakistan’s cabinet committee on indigenous vaccine manufacturing will meet this week to advance a policy that could reduce the country’s reliance on imports. Imports now cost about $340 million a year and are projected to rise to $1.2 billion by 2030, straining foreign exchange and risking supply disruptions, as seen when India refused vaccines during the 2025 conflict. The government has approved a draft policy labeling locally made vaccines as regulated items. The pharmaceutical industry, represented by PPMA, wants ten‑year purchase contracts, transparent selection and WHO pre‑qualification to boost production and possibly export. The move aims to secure national health and regional supply.",
+      "points": [
+        "Current vaccine imports $340 million annually",
+        "Projected imports $1.2 billion by 2030",
+        "Cabinet committee meeting this week",
+        "Industry seeks 10‑year purchase contracts"
+      ],
+      "why": "Why it matters: Reducing import dependence secures vaccine supply, saves foreign exchange and strengthens health security.",
+      "image": "https://i.dawn.com/large/2021/10/616d0aa06e82f.png",
+      "links": [
         {
           "source": "Dawn",
           "url": "https://www.dawn.com/news/2054285/govt-eyes-vaccine-self-reliance-amid-supply-concerns"
@@ -178,25 +194,86 @@
       "sources": [
         "Dawn"
       ],
-      "parts": 4,
-      "writer": "Nasir Jamal",
+      "parts": 1,
+      "writer": "Ikram Junaidi",
       "published": "2026-12-28T04:10:39+00:00",
       "time": "9:10 AM",
-      "n": 3
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 6,
+      "headline": "Six Nations Warn of Sudan Escalation Near Ethiopia Border",
+      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye issued a joint statement on Sunday expressing concern over renewed fighting in Sudan near the Ethiopian border. The clash followed accusations that the Rapid Support Forces launched an attack from Ethiopian territory, prompting Sudan’s army to warn of an RSF buildup inside Ethiopia. The six countries condemned any use of foreign soil for military actions, reaffirmed support for Sudan’s sovereignty, and called for neighboring states to secure borders and stop cross‑border support. They urged a Sudan‑led political settlement to preserve stability in the Horn of Africa.",
+      "points": [
+        "Six countries issued joint concern statement",
+        "Clashes occurred near Ethiopia‑Sudan border",
+        "RSF accused of using Ethiopian territory",
+        "Call for Sudan‑led political settlement"
+      ],
+      "why": "Why it matters: The warning highlights regional risks of the Sudan conflict spilling over borders, threatening Horn of Africa stability.",
+      "image": "https://i.dawn.com/large/2026/12/28105115a56cb85.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-28T06:00:52+00:00",
+      "time": "11:00 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "PM Shehbaz pledges federal aid after AJK snow disaster",
+      "summary": "Prime Minister Shehbaz Sharif told Azad Jammu and Kashmir (AJK) leaders that the federal government will fully support relief after heavy snowfall and landslides killed at least three people, injured six and left one missing when a bridge collapsed into the Neelum River. He expressed grief, sent condolences, and asked AJK premier Syed Iftikhar Ali Gillani to visit the affected villages. The prime minister ordered fast rescue and relief work and promised all needed facilities. President Asif Ali Zardari also voiced sorrow and urged emergency measures, calling protection of lives and property the top priority.",
+      "points": [
+        "3 dead, 6 injured, 1 missing in AJK snow incidents",
+        "Bridge collapse in Neelum River caused missing person",
+        "PM Shehbaz promised full federal cooperation for relief"
+      ],
+      "why": "Why it matters: The disaster highlights the need for coordinated government response to protect lives in remote, snow‑prone regions.",
+      "image": "https://i.dawn.com/large/2026/12/281239489a6fdb5.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054347/pm-shehbaz-assures-ajk-of-centres-support-amid-heavy-snowfall-landslides"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647808/pm-shehbaz-calls-ajk-premier-assures-federal-support-after-snowfall-deaths"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Syed Irfan Raza",
+      "published": "2026-12-28T07:52:03+00:00",
+      "time": "12:52 PM",
+      "n": 7
     },
     {
       "section": "pakistan",
       "category": "Security",
       "importance": 6,
-      "headline": "Punjab Police Report 75% Drop in Major Crimes",
-      "summary": "The Punjab Police say serious crimes fell sharply in 2026 compared with 2025. Robbery and dacoity cases dropped 75%, vehicle snatching 74% and vehicle theft 61%. Murders fell 30% overall and 65% in robbery‑related killings. The police recorded 65,000 fewer vehicle thefts and snatching incidents and 1,294 fewer murders this year. They also logged over 51,000 drug cases, arrested 51,897 suspects and filed challans in more than 92% of rape cases. For 2027 the force will expand AI‑driven surveillance, a research centre and traffic‑safety projects, while continuing to fight organised crime, drug trafficking and terrorism.",
+      "headline": "Punjab police report sharp fall in serious crimes in 2026",
+      "summary": "Punjab Police announced that serious crimes have dropped sharply in 2026 compared with 2025. Robbery and dacoity fell 75%, vehicle snatching 74% and vehicle theft 61%. Murders declined 30%, with robbery‑related murders down 65%, saving 1,294 lives. The force recorded 65,000 fewer vehicle thefts and snatching incidents. Over 51,000 drug cases were filed and 51,897 suspects arrested. Police plan to expand AI‑based surveillance, safe‑city projects and traffic safety measures in 2027, aiming to further curb organized crime, drug trafficking and terrorism.",
       "points": [
-        "Robbery and dacoity down 75%",
-        "Vehicle theft down 61%",
-        "1,294 fewer murders in 2026",
-        "AI system now cross‑checks multiple law‑enforcement databases"
+        "Robbery/dacoity down 75%, vehicle theft down 61%",
+        "Murders fell 30%, saving 1,294 lives",
+        "AI system now traces suspects across databases"
       ],
-      "why": "Why it matters: The steep crime decline shows the impact of new technology and could improve public safety across Punjab.",
+      "why": "Why it matters: The decline shows effective policing and new technology could further improve public safety in Punjab.",
       "image": "https://i.tribune.com.pk/media/images/punjabpolicegeneric1660669675-0/punjabpolicegeneric1660669675-0.jpg",
       "links": [
         {
@@ -216,50 +293,76 @@
       "writer": "Our Staff Reporter",
       "published": "2026-12-27T23:43:05+00:00",
       "time": "4:43 AM",
-      "n": 4
+      "n": 8
     },
     {
       "section": "pakistan",
-      "category": "Economy",
+      "category": "Education",
       "importance": 6,
-      "headline": "Karachi Residents Return to Wood Stoves Amid Gas Shortages",
-      "summary": "Gas loadshedding and rising LPG prices have forced many low‑income families in Karachi to revert to wood‑fired stoves for cooking. The city’s gas supply is unreliable, with the utility often unable to deliver gas during peak meal times. As LPG becomes too costly, households in areas such as Manghopir, Orangi and Lyari are buying firewood, spending about Rs2,000‑Rs2,300 a month. Even middle‑income families in concrete homes are using wood, saying they cannot afford both LPG and the high cost of firewood. Residents are demanding subsidies for LPG to ease the financial burden of cooking.",
+      "headline": "11,039 out‑of‑school children enrolled in KP non‑formal schools",
+      "summary": "The Elementary and Secondary Education Foundation (ESEF) has enrolled 11,039 out‑of‑school children in non‑formal education centres under the Alternative Learning Pathway (ALP) project in Khyber Pakhtunkhwa. The centres serve 8‑12‑year‑olds at primary level and 12‑16‑year‑olds at middle level, offering a condensed curriculum that enables students to re‑enter regular schools. Funding comes from UNICEF for middle‑level centres and the World Bank for primary centres. So far, 395 ALP centres operate in 20 districts, with 7,980 middle‑level students (5,027 girls) and 3,059 primary‑level students (2,050 girls).",
       "points": [
-        "Gas loadshedding widespread in Karachi",
-        "LPG prices soaring, many cannot afford",
-        "Firewood cost about Rs2,000‑Rs2,300 monthly",
-        "Calls for LPG subsidies from residents"
+        "11,039 children enrolled in ALP centres",
+        "395 centres across 20 KP districts",
+        "UNICEF funds middle level, World Bank funds primary level"
       ],
-      "why": "Why it matters: The shift back to wood stoves highlights a deepening energy crisis that threatens health, safety and household budgets in Pakistan’s largest city.",
-      "image": "https://i.dawn.com/large/2026/12/28024059dd66102.webp",
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/28100551100a15a.webp",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054225/wood-fired-stoves-return-as-gas-loadshedding-rising-lpg-rate-push-karachi-households-back-in-time"
+          "url": "https://www.dawn.com/news/2054216/over-11000-out-of-school-children-in-kp-enrolled-in-non-formal-education-centres"
         }
       ],
       "sources": [
         "Dawn"
       ],
       "parts": 1,
-      "writer": "Dawar Shoaib",
-      "published": "2026-12-28T07:54:48+00:00",
-      "time": "12:54 PM",
-      "n": 5
+      "writer": "Mohammad Ashfaq",
+      "published": "2026-12-28T05:06:10+00:00",
+      "time": "10:06 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "IMF-Pakistan ties persist despite debt worries",
+      "summary": "Pakistan has met with the International Monetary Fund 24 times since 1965, seeking loans to cover fiscal and trade deficits. The IMF, a multilateral lender, provides money but expects repayment and imposes conditions on taxation and spending. Pakistan asks for help because its own financial management is weak, and the IMF’s terms act as financial housekeeping. Critics say the arrangement offers short‑term fixes while long‑term reforms are lacking, yet it prevents default, as seen in the 2023 crisis. The partnership continues, benefiting banks, businesses and the military, but genuine reform remains absent.",
+      "points": [
+        "24 IMF meetings since 1965",
+        "IMF loans tied to fiscal and spending conditions",
+        "Pakistan avoided default in 2023"
+      ],
+      "why": "Why it matters: The IMF relationship shapes Pakistan’s economic stability and the future of reforms affecting citizens.",
+      "image": "https://i.dawn.com/large/2026/01/12072304a3a31cc.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054284/the-imf-love-affair-till-debt-do-us-part"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Samir Ahmed",
+      "published": "2026-12-28T03:42:52+00:00",
+      "time": "8:42 AM",
+      "n": 10
     },
     {
       "section": "world",
       "category": "World",
       "importance": 9,
-      "headline": "Russia Hits Kyiv After Christmas Ceasefire Ends",
-      "summary": "A day after a 48‑hour Christmas ceasefire expired, Russia launched missiles and drones at Kyiv, killing one person and injuring 13. The attacks damaged a power plant, high‑voltage substations in the capital and nearby regions, cutting electricity to parts of Kyiv, Volyn, Zhytomyr and Zaporizhzhia. Ukraine’s air force shot down 56 of 73 drones, but some continued to fly. Two people were also wounded in Vinnytsia. Russia said it targeted temporary deployment sites of Ukrainian troops in 42 districts. The strike follows earlier violations during the ceasefire and adds to the city’s power woes.",
+      "headline": "Russia attacks Kyiv after holiday ceasefire ends",
+      "summary": "A 48‑hour Christmas ceasefire ended at 9:01 pm GMT on Friday, and within an hour Russian missiles and drones struck Kyiv, killing one person and injuring 13. The attacks hit a power plant, high‑voltage substations in the capital and nearby regions, cutting electricity for parts of Kyiv, Volyn, Zhytomyr and Zaporizhzhia. Ukraine’s air force downed 56 of 73 drones and reported additional strikes elsewhere, including two wounded in Vinnytsia. Russia said it targeted temporary Ukrainian troop sites in 42 districts. The strike follows earlier missile hits before the ceasefire began.",
       "points": [
-        "One dead, 13 injured in Kyiv attack",
-        "56 of 73 drones shot down",
-        "Power outages in Kyiv and three regions",
-        "Russia claims targeting troop deployment sites"
+        "One dead, 13 injured in Kyiv",
+        "Power plant and substations damaged",
+        "56 of 73 drones shot down"
       ],
-      "why": "Why it matters: The renewed strike undermines the holiday ceasefire, worsening civilian hardship and highlighting the fragility of any pause in the Ukraine war.",
+      "why": "Why it matters: The breach of the ceasefire shows the fragility of holiday pauses and worsens civilian hardship in Ukraine’s capital.",
       "image": "https://i.dawn.com/large/2026/12/27075348579d209.webp",
       "links": [
         {
@@ -274,48 +377,20 @@
       "writer": "",
       "published": "2026-12-27T02:54:26+00:00",
       "time": "7:54 AM",
-      "n": 6
+      "n": 11
     },
     {
       "section": "world",
       "category": "World",
-      "importance": 9,
-      "headline": "Israeli strikes kill child and eight others in Gaza",
-      "summary": "Israeli air strikes on Saturday killed nine Palestinians, including a small child, in Gaza, according to the Palestinian Civil Defence. The Israeli military said the attacks targeted fighters and were part of several operations that morning. Since Prime Minister Gadi Eisenkot took office on Dec 10, at least 57 Palestinians have been killed, including seven children and four women. The U.S. Board of Peace, backed by President Trump, is pressing Hamas to disarm, linking any Israeli withdrawal and Gaza reconstruction to verified demilitarisation. Hamas criticised the board for ignoring ongoing Israeli attacks that breach a 2025 ceasefire.",
+      "importance": 8,
+      "headline": "Israel kills senior Hezbollah commander near Beirut",
+      "summary": "Israel’s military struck Mount Lebanon, killing Hezbollah’s military commander Abu Issa, also known as Mohammed Ali Sharf, marking the first senior Hezbollah death under Israel’s new leadership. The strike, the closest to Beirut since the June US‑brokered ceasefire, followed Israel’s claim that the commander was rebuilding Hezbollah’s capabilities and threatening Israeli civilians. Hezbollah confirmed his death, while Israeli officials noted previous killings of his predecessors. Despite the attack, Israel’s civilian safety instructions near the Lebanon border remain unchanged, and the broader conflict between Israel and Hezbollah continues with occasional strikes in southern Lebanon.",
       "points": [
-        "9 Palestinians killed, including a child",
-        "57 total deaths since Dec 10",
-        "U.S. Board of Peace ties demilitarisation to reconstruction"
+        "Abu Issa killed in Mount Lebanon",
+        "First senior Hezbollah death under new Israeli leadership",
+        "Strike closest to Beirut since June ceasefire"
       ],
-      "why": "Why it matters: The deaths highlight the rising civilian toll as diplomatic pressure on Hamas intensifies and could affect future ceasefire and reconstruction plans.",
-      "image": "https://i.dawn.com/large/2026/12/270757162267396.webp",
-      "links": [
-        {
-          "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054063/israeli-strikes-kill-child-eight-others-in-gaza"
-        }
-      ],
-      "sources": [
-        "Dawn"
-      ],
-      "parts": 1,
-      "writer": "",
-      "published": "2026-12-27T02:57:52+00:00",
-      "time": "7:57 AM",
-      "n": 7
-    },
-    {
-      "section": "world",
-      "category": "World",
-      "importance": 9,
-      "headline": "Israeli strike kills Hezbollah commander near Beirut",
-      "summary": "Israel announced that a strike in the Mount Lebanon area south of Beirut on Saturday killed Hezbollah’s military commander, Abu Issa (Mohammed Ali Sharf). It is the first senior Hezbollah figure killed under Israel’s new leadership since Prime Minister Gadi Eisenkot took office on Dec 10. The strike hit a low‑rise apartment building, and witnesses saw civil‑defence workers searching for bodies. Israel said the target was rebuilding Hezbollah’s capabilities and posed a direct threat to Israeli civilians. Despite the attack, Israel’s safety instructions for border residents remain unchanged, and the June U.S.-brokered ceasefire in Lebanon still holds overall calm.",
-      "points": [
-        "Hezbollah commander Abu Issa killed",
-        "Strike hit apartment building near Beirut",
-        "Israel’s border safety rules unchanged"
-      ],
-      "why": "Why it matters: The killing shows Israel’s willingness to target senior Hezbollah leaders, raising the risk of escalation along the Lebanon border.",
+      "why": "",
       "image": "https://i.dawn.com/large/2026/12/27101134542b518.webp",
       "links": [
         {
@@ -330,18 +405,46 @@
       "writer": "",
       "published": "2026-12-27T05:14:54+00:00",
       "time": "10:14 AM",
-      "n": 8
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "US lawmakers warn Trump against Cuba intervention",
+      "summary": "On Sunday, Democratic and Republican lawmakers warned President Donald Trump not to launch military action against Cuba. They cited recent U.S. moves such as a Navy ship near Cuba, more than a dozen Air Force refueling planes in Florida and plans to send hundreds of Marines to Guantanamo Bay for drills. Leaders like House Democrat Hakeem Jeffries, Senators Chris Van Hollen, Ruben Gallego and Republican Bill Cassidy said any attack without congressional approval would be illegal and could start another costly regime‑change war. They urged Congress to act before any pre‑emptive strike is considered.",
+      "points": [
+        "Navy vessel spotted off Cuba’s coast",
+        "Dozen Air Force refuelers deployed to Florida",
+        "Hundreds of Marines slated for Guantanamo drills"
+      ],
+      "why": "Why it matters: A U.S. war without Congress could be illegal and spark a costly regime‑change conflict.",
+      "image": "https://i.dawn.com/large/2026/12/270256599896d09.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054332/us-lawmakers-oppose-cuba-action-amid-growing-signs-of-a-possible-us-intervention"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "()",
+      "published": "2026-12-28T04:47:52+00:00",
+      "time": "9:47 AM",
+      "n": 13
     },
     {
       "section": "opinion",
       "category": "Opinion",
       "importance": 7,
-      "headline": "Citizens’ assembly could settle province split debate",
-      "summary": "The writer argues that the debate over creating new administrative units in Pakistan stalls because both sides distrust each other’s motives. Opponents say poor governance stems from weak local bodies, democratic erosion, and unfair resource sharing, not population size, citing Punjab’s strong performance despite its large population. Proponents claim rapid population growth—Punjab rose from 18 million in 1951 to over 127 million—makes provinces hard to manage and lets elites hoard resources, leaving remote areas underserved. The writer suggests a citizens’ assembly could provide an honest, balanced forum to evaluate the proposal without partisan bias.",
+      "headline": "Citizens’ assembly",
+      "summary": "The writer argues that the debate over creating new administrative units in Pakistan stalls because both sides distrust each other's motives. Opponents say poor local empowerment, weakened democracy and unfair resource sharing, not population size, cause governance failures. Proponents claim exploding provincial populations make administration hard and let elites hoard resources, leaving remote areas underserved. To move past the deadlock, the writer suggests forming a citizens’ assembly to discuss the proposal openly and fairly.",
       "points": [
-        "Opponents blame weak local governance, not size",
-        "Proponents cite massive population growth",
-        "A citizens’ assembly could enable unbiased discussion"
+        "Opponents blame weak local bodies, not size",
+        "Proponents cite rapid population growth, elite capture",
+        "A citizens’ assembly could enable honest dialogue"
       ],
       "why": "",
       "image": "https://i.dawn.com/large/2025/10/04081744c7d4603.webp",
@@ -358,46 +461,46 @@
       "writer": "Ghazan Jamal",
       "published": "2026-12-28T03:59:55+00:00",
       "time": "8:59 AM",
-      "n": 9
+      "n": 14
     },
     {
       "section": "opinion",
       "category": "Opinion",
       "importance": 7,
-      "headline": "Pakistan's Future in Shifting Global Alliances",
-      "summary": "The writer argues that Pakistan will face new opportunities and challenges as global power dynamics change toward 2027. AI will dominate discussions, but geopolitical shifts are more immediate for Pakistan. A security meeting of Pakistan, Turkey, Egypt and Saudi Arabia (R4) with Europe’s UK, France, Germany and Italy (E4) reflects growing mistrust of US guarantees and a push for defence cooperation. Europe and the Gulf seek drone expertise from Ukraine, and Pakistan could join these supply chains, boosting its manufacturing sector and affecting income equality. A private dinner between Trump and Xi shows stable US‑China ties, yet trade and AI chip tensions persist, shaping Pakistan’s strategic choices.",
+      "headline": "Stalled projects",
+      "summary": "The writer contends that the planning ministry’s admission that most federal projects are delayed reflects a broader failure of the government’s reform promises. Of 778 projects, 596 are late, with an average overrun of over three years and the worst at 19 years. The ministry blames poor studies, staffing and financing, but the writer says these are internal failings that should be prevented before approval. With a Rs9.7 trillion backlog and only Rs1 trillion budgeted for FY27, delays increase costs and strain limited funds, urging the government to freeze non‑essential schemes and focus on priority infrastructure.",
       "points": [
-        "R4 and E4 security talks signal reduced US reliance",
-        "Ukraine’s drone deals with Gulf open supply‑chain chances for Pakistan",
-        "Trump plans US bill limiting Chinese AI chip access"
+        "596 of 778 projects are behind schedule",
+        "Average delay is 40.6 months, worst 228 months",
+        "Backlog needs Rs9.7 trillion, budget only Rs1 trillion"
       ],
       "why": "",
-      "image": "https://i.dawn.com/large/2026/10/12064314e0055e0.webp",
+      "image": "https://i.dawn.com/large/2026/06/18075410d4c7168.webp",
       "links": [
         {
           "source": "Dawn",
-          "url": "https://www.dawn.com/news/2054312/coming-challenges"
+          "url": "https://www.dawn.com/news/2054311/stalled-projects"
         }
       ],
       "sources": [
         "Dawn"
       ],
       "parts": 1,
-      "writer": "Huma Yusuf",
-      "published": "2026-12-27T23:52:41+00:00",
-      "time": "4:52 AM",
-      "n": 10
+      "writer": "Editorial",
+      "published": "2026-12-28T03:39:21+00:00",
+      "time": "8:39 AM",
+      "n": 15
     },
     {
       "section": "opinion",
       "category": "Opinion",
       "importance": 7,
-      "headline": "Pope Calls for Global Ceasefire at Christmas",
-      "summary": "The writer highlights the Pope’s Christmas appeal for an end to civilian suffering in wars such as Ukraine, Gaza and Sudan. He notes that ordinary people, like a mother in Zaporizhzhia and a Palestinian woman in Bethlehem, simply want safe holiday celebrations. The writer blames major powers, especially the US for supporting Israel’s war in Gaza and foreign backers of Sudan’s generals, for prolonging conflict. He reminds that the UN Charter already demands peaceful dispute resolution, yet powerful states often break it. The writer urges leaders to act now so future generations can enjoy peace without needing ceasefire timetables.",
+      "headline": "A plea for peace",
+      "summary": "The editorial argues that the Pope’s Christmas appeal for civilians in Gaza, Sudan and Ukraine highlights the need for world powers to end their support for wars. It says the United States, Russia and Gulf states enable conflict by supplying arms and diplomatic cover, while the UN Charter already demands peaceful dispute resolution. The piece claims that without these powers changing their policies, civilians like a mother in Zaporizhzhia or a Palestinian woman cannot enjoy simple holidays. It concludes that a humane, law‑based order is essential for future generations.",
       "points": [
-        "Pope urges end to civilian bloodshed in Gaza, Sudan, Ukraine",
-        "US arms support to Israel cited as war‑sustaining factor",
-        "UN Charter calls for peaceful dispute settlement"
+        "Pope Leo XIV called for aid to Gaza, Sudan, Ukraine",
+        "US, Russia, Gulf states cited as war enablers",
+        "UN Charter demands peaceful dispute settlement"
       ],
       "why": "",
       "image": "https://www.dawn.com/_img/social-default.jpg",
@@ -414,18 +517,18 @@
       "writer": "Editorial",
       "published": "2026-12-27T23:52:55+00:00",
       "time": "4:52 AM",
-      "n": 11
+      "n": 16
     },
     {
       "section": "opinion",
       "category": "Opinion",
       "importance": 7,
-      "headline": "Karachi’s Turtle Nesting Sites Under Threat",
-      "summary": "The writer reports that wildlife in Pakistan, especially sea turtles on Karachi’s beaches, is under pressure from rapid city growth, construction near nesting sites, and rising temperatures. Since 1979, the Sindh Wildlife Department and WWF‑Pakistan have released about 800,000 baby turtles, but three of four local species have vanished, leaving only green turtles vulnerable. Climate‑induced heat harms egg hatching, and development encroaches on habitats. The writer suggests regular beach clean‑ups, construction bans near nests, shaded hatcheries, and education programs for children to protect the remaining turtles and preserve marine biodiversity.",
+      "headline": "Risk to turtles",
+      "summary": "The editorial argues that Pakistan’s turtles face severe threats from rapid urban growth in Karachi and climate change, which damage nesting beaches and raise sand temperatures. It notes that three of four local turtle species have vanished, leaving only green turtles at risk. The piece praises the Sindh Wildlife Department and WWF‑Pakistan for releasing 800,000 hatchlings since 1979 but says conservation is now harder. It calls for bans on construction near nests, shaded hatcheries, beach clean‑ups and public education to protect the remaining turtles.",
       "points": [
-        "800,000 baby turtles released since 1979 program start",
-        "Three of four Karachi turtle species have disappeared",
-        "Construction and heat threaten remaining green turtle nests"
+        "Karachi’s expansion endangers turtle nesting sites",
+        "Three of four turtle species have disappeared",
+        "800,000 baby turtles released since 1979"
       ],
       "why": "",
       "image": "https://www.dawn.com/_img/social-default.jpg",
@@ -442,7 +545,7 @@
       "writer": "Editorial",
       "published": "2026-12-27T23:52:55+00:00",
       "time": "4:52 AM",
-      "n": 12
+      "n": 17
     }
   ]
 }
