@@ -1,0 +1,585 @@
+{
+  "note": "Daily ISSB topics. Ayaan's own topics come first in each list, then the most repeated ISSB topics. One lecturette and one group discussion are shown per day, in order. Facts were checked in December 2026; update them when newer data comes out.",
+  "gd": [
+    {
+      "title": "Discipline is a must for success",
+      "opening": "I agree with this topic. Talent opens the door, but discipline is what keeps you inside the room.",
+      "points": [
+        {"head": "It turns goals into habits", "text": "Everyone has goals. A disciplined person does the small daily work even on days he does not feel like it."},
+        {"head": "It builds trust", "text": "When you are on time and keep your word, people give you responsibility. That is how leaders are chosen."},
+        {"head": "Nations need it too", "text": "A country with rules that are followed grows faster than a country with good laws that nobody respects."}
+      ],
+      "other_side": "Some will say luck and contacts matter more. They do help sometimes, but luck without discipline does not last. Discipline is the one thing fully in our control.",
+      "fact": "Quaid-e-Azam gave Pakistan three words: Unity, Faith and Discipline. And Arshad Nadeem won Olympic gold in Paris 2024 with a record throw of 92.97 metres after years of steady training with very few facilities.",
+      "fact_source": "Pakistan's national motto; Paris 2024 Olympic results",
+      "closing": "So success is not one big jump. It is many small steps taken on time. That is discipline."
+    },
+    {
+      "title": "Challenges faced by youth",
+      "opening": "Pakistan is a young country, so the problems of youth are really the problems of the whole nation.",
+      "points": [
+        {"head": "Jobs and skills", "text": "Many young people have degrees but not the skills that employers need. Education and industry are not talking to each other."},
+        {"head": "Guidance", "text": "Most students choose careers by pressure or by trend, not by ability. Proper career counselling is missing in most schools."},
+        {"head": "Distraction", "text": "Phones give us knowledge, but also hours of wasted time. Self-control has become a real challenge."}
+      ],
+      "other_side": "Some say youth are lazy and only complain. I don't agree. Give them a fair chance and they do well, as we see from Pakistanis succeeding all over the world.",
+      "fact": "Pakistan's population is over 257 million in 2026, and nearly two-thirds of people are under the age of 30.",
+      "fact_source": "UNDP Pakistan, 2026",
+      "closing": "If we invest in our youth today, this young population becomes our biggest strength instead of our biggest worry."
+    },
+    {
+      "title": "Women's rights, gender equality and women's empowerment",
+      "opening": "No country can move forward if half of its people are left behind. Empowering women is not a favour, it is good sense.",
+      "points": [
+        {"head": "Islam gives women rights", "text": "Islam gave women the right to education, property, inheritance and work 1,400 years ago. Hazrat Khadija (RA) was a successful businesswoman."},
+        {"head": "Education is the first step", "text": "An educated mother raises an educated family. Girls' education pays back for generations."},
+        {"head": "Safety and opportunity", "text": "Women need safe transport, safe workplaces and fair pay to take part fully in the economy."}
+      ],
+      "other_side": "Some fear empowerment means copying Western culture. It does not. We can give women their full rights within our own values, as Islam itself does.",
+      "fact": "Pakistan ranked 148th out of 148 countries in the Global Gender Gap Report 2025, and women are only about 23 percent of the labour force.",
+      "fact_source": "World Economic Forum, Global Gender Gap Report 2025; World Bank",
+      "closing": "Pakistan has produced leaders like Fatima Jinnah and Benazir Bhutto. With equal chances, many more women can lead."
+    },
+    {
+      "title": "Social media and its impact on society",
+      "opening": "Social media is like a knife. In a doctor's hand it saves life, in the wrong hand it hurts. The tool is not the problem, the use is.",
+      "points": [
+        {"head": "Positive side", "text": "It gives a voice to ordinary people, helps small businesses sell online and spreads knowledge quickly."},
+        {"head": "Negative side", "text": "Fake news, hate speech and wasted time spread just as fast. Many young people compare their life with others and feel unhappy."},
+        {"head": "The solution", "text": "We need digital literacy: check before you share, respect privacy and control your screen time."}
+      ],
+      "other_side": "Some say ban it. Banning is not practical and also stops the good side. Better laws against fake news and better awareness are the real answer.",
+      "fact": "Pakistan had about 94.1 million social media user identities in October 2026, around 36 percent of the population.",
+      "fact_source": "DataReportal, Digital 2027: Pakistan",
+      "closing": "Social media will not leave us, so we must learn to use it wisely, and teach our families to do the same."
+    },
+    {
+      "title": "Co-education",
+      "opening": "I believe co-education can be useful at the right level and in the right environment, but it should not be forced everywhere.",
+      "points": [
+        {"head": "Prepares for real life", "text": "In offices and universities, men and women work together. Learning together teaches respect and confidence."},
+        {"head": "Saves resources", "text": "In villages, one good mixed school is better than no school at all for girls."},
+        {"head": "Culture matters", "text": "Many parents feel safer with separate schools, especially for teenagers. Their concerns must be respected."}
+      ],
+      "other_side": "Those against it worry about moral problems. That is a fair worry, so the answer is good supervision and a respectful school culture, not keeping girls out of school.",
+      "fact": "Of about 26 million out-of-school children in Pakistan, around 13.4 million are girls.",
+      "fact_source": "Pakistan Institute of Education report, February 2026",
+      "closing": "The real debate is not mixed or separate. The real goal is that every girl and boy gets a good education."
+    },
+    {
+      "title": "Corruption",
+      "opening": "Corruption is like termites in wood. From outside the building looks fine, but inside it becomes weak.",
+      "points": [
+        {"head": "It steals from the poor", "text": "Money meant for hospitals, schools and roads goes into private pockets. The poorest suffer most."},
+        {"head": "It kills merit", "text": "When jobs are given by bribe or contacts, talented people lose hope and some leave the country."},
+        {"head": "Technology can help", "text": "Online payments, e-tendering and digital records reduce the human contact where bribes happen."}
+      ],
+      "other_side": "Some say corruption is only at the top. But small bribes, fake bills and jumping queues are also corruption. Change must start with each of us.",
+      "fact": "Pakistan scored 28 out of 100 and ranked 136th out of 182 countries in the Corruption Perceptions Index 2025.",
+      "fact_source": "Transparency International, CPI 2025",
+      "closing": "Strong institutions, quick punishment and personal honesty together can beat corruption. One alone is not enough."
+    },
+    {
+      "title": "Brain drain",
+      "opening": "When a country's best doctors and engineers leave, it is like a farmer exporting his seeds instead of planting them.",
+      "points": [
+        {"head": "Why people leave", "text": "Better salaries, merit, security and a clear future abroad. It is usually a push from home, not only a pull from outside."},
+        {"head": "What we lose", "text": "Hospitals lose doctors, universities lose teachers and the country loses the money it spent training them."},
+        {"head": "What we can do", "text": "Reward merit, improve working conditions and create links so overseas Pakistanis can invest and teach back home."}
+      ],
+      "other_side": "Some call it brain gain, because overseas Pakistanis send money home. That is true, but remittances cannot replace the doctor who is missing in a village hospital.",
+      "fact": "In 2025, about 762,000 Pakistanis went abroad for jobs, including around 3,800 doctors and 5,900 engineers.",
+      "fact_source": "Bureau of Emigration and Overseas Employment, 2025",
+      "closing": "We cannot stop people from dreaming. We can make Pakistan a place where those dreams can come true at home."
+    },
+    {
+      "title": "Economy of Pakistan",
+      "opening": "Pakistan's economy has great potential, but it has been running on loans and short-term fixes for too long.",
+      "points": [
+        {"head": "The core problem", "text": "We import more than we export and collect too little tax. So we keep borrowing to fill the gap."},
+        {"head": "Our strengths", "text": "A young workforce, agriculture, IT talent and overseas Pakistanis who support the country."},
+        {"head": "The way forward", "text": "Widen the tax net, increase exports, and keep policies stable so investors can trust us."}
+      ],
+      "other_side": "Some say the economy can only be fixed by outside help. Help is useful, but no country has become rich on loans. Real change must come from inside.",
+      "fact": "Overseas Pakistanis sent a record 41.6 billion dollars in remittances in FY26, while Pakistan is in its 25th IMF programme since 1958.",
+      "fact_source": "State Bank of Pakistan, July 2026; IMF programme record",
+      "closing": "If we produce more, export more and waste less, Pakistan will not need to ask anyone for money."
+    },
+    {
+      "title": "Islamic vs Western culture",
+      "opening": "I don't see this as a fight. Every culture has good things. The wise choice is to keep our identity and learn what is useful.",
+      "points": [
+        {"head": "Our strength", "text": "Islamic culture gives strong family ties, respect for elders, charity and clear moral values."},
+        {"head": "What the West does well", "text": "Discipline in time, respect for law, research and accountability of leaders. These are also Islamic values in fact."},
+        {"head": "The danger", "text": "Blind copying of fashion and lifestyle, while ignoring the hard work and discipline behind Western progress."}
+      ],
+      "other_side": "Some say any Western influence is harmful. But science, medicine and technology came from many cultures, including Muslim scholars. Knowledge has no religion.",
+      "fact": "The word 'algorithm' comes from the name of the Muslim mathematician Al-Khwarizmi, whose work on algebra shaped modern mathematics.",
+      "fact_source": "History of mathematics",
+      "closing": "Let us keep our values, take good ideas from everywhere, and remember that Muslims once led the world in knowledge."
+    },
+    {
+      "title": "Leaders are born or made",
+      "opening": "Some qualities may come by birth, but I believe most leaders are made by training, experience and character.",
+      "points": [
+        {"head": "Skills can be learned", "text": "Decision-making, public speaking and teamwork improve with practice. That is why armies train officers."},
+        {"head": "Hard times shape leaders", "text": "Responsibility and difficulty teach a person more than any book."},
+        {"head": "Character comes first", "text": "Honesty and courage are choices we make daily. People follow those they trust."}
+      ],
+      "other_side": "Others will say some people have natural confidence. True, but natural talent without training is like a raw stone. It needs cutting to shine.",
+      "fact": "Research on twins suggests only about 30 percent of leadership comes from genes; the rest is shaped by life and learning.",
+      "fact_source": "Arvey and colleagues, The Leadership Quarterly, 2006",
+      "closing": "Quaid-e-Azam was first a lawyer. Years of work made him a leader. So leaders are mostly made, and anyone willing to learn can become one."
+    },
+    {
+      "title": "Democracy in Pakistan",
+      "opening": "Democracy is the system Pakistan was created through, by votes, not by force. The question is how to make it work better.",
+      "points": [
+        {"head": "Why it matters", "text": "It gives people a voice and a peaceful way to change their government."},
+        {"head": "Why it struggles", "text": "Low literacy, weak political parties, and leaders who serve themselves instead of voters."},
+        {"head": "How to improve it", "text": "Strong local governments, free and fair elections, and parties that choose leaders on merit."}
+      ],
+      "other_side": "Some say Pakistan needs a strong single ruler. Short-term results may come, but without accountability problems come back. Weak democracy needs repair, not removal.",
+      "fact": "Since 1947, no elected prime minister of Pakistan has completed a full five-year term.",
+      "fact_source": "Pakistan's political history",
+      "closing": "Democracy is like a young tree. It grows strong only if we let it grow and keep watering it with good education and honest votes."
+    },
+    {
+      "title": "Climate change and water crisis",
+      "opening": "Pakistan did very little to cause climate change, but we are among the countries paying the highest price.",
+      "points": [
+        {"head": "The threat", "text": "Floods, heatwaves, melting glaciers and falling groundwater. Our farms and cities both depend on water."},
+        {"head": "Water waste", "text": "Old irrigation methods, leaking pipes and few dams mean much of our water is lost."},
+        {"head": "Solutions", "text": "Build small dams, plant trees, use drip irrigation and stop wasting water at home."}
+      ],
+      "other_side": "Some say this is the rich countries' problem to fix. They must help, but we cannot wait. Saving water is something we can start today.",
+      "fact": "Pakistan produces less than 1 percent of global emissions, yet the 2022 floods put about a third of the country under water and caused around 30 billion dollars in damage and losses.",
+      "fact_source": "Government of Pakistan Post-Disaster Needs Assessment, 2022",
+      "closing": "Water is life. If we treat every drop with care, we protect our farms, our health and our future."
+    },
+    {
+      "title": "CPEC and Pakistan's economy",
+      "opening": "CPEC is a big opportunity for Pakistan, but an opportunity only becomes success when it is used well.",
+      "points": [
+        {"head": "What it gave", "text": "New roads, motorways and power plants that reduced load-shedding."},
+        {"head": "What is missing", "text": "Special economic zones and industry are slow. Roads alone do not create jobs; factories do."},
+        {"head": "What we need", "text": "Security, transparency and local skills, so that Pakistanis get the jobs and benefits."}
+      ],
+      "other_side": "Some say CPEC only increases debt. Some projects are costly, so the answer is careful planning and transparency, not giving up a long-term chance.",
+      "fact": "About 45 CPEC projects worth 25.6 billion dollars have been completed, including 17 energy projects and the 392-kilometre Multan-Sukkur motorway.",
+      "fact_source": "Government documents reported by ProPakistani, August 2026",
+      "closing": "CPEC can be a game changer, but only if Pakistan builds industry on the roads that CPEC has built."
+    },
+    {
+      "title": "Terrorism in Pakistan",
+      "opening": "Pakistan has suffered from terrorism more than most countries, and our people and soldiers have given great sacrifices.",
+      "points": [
+        {"head": "Causes", "text": "Unstable borders, extremist thinking, poverty and lack of education give terrorists room to grow."},
+        {"head": "Force is needed", "text": "Strong security operations are necessary to stop attacks and protect people."},
+        {"head": "Force is not enough", "text": "Education, jobs and a clear counter-narrative are needed so young people are not misled."}
+      ],
+      "other_side": "Some think talks alone will solve it, others think only force. Experience shows we need both: strength against those who attack, and dialogue and development for the rest.",
+      "fact": "Pakistan ranked first in the Global Terrorism Index 2026 for the first time, with 1,139 deaths from terrorism in 2025.",
+      "fact_source": "Institute for Economics and Peace, Global Terrorism Index 2026",
+      "closing": "Terrorism is defeated when the gun is answered by the army and the idea is answered by the classroom."
+    },
+    {
+      "title": "AI and its future in Pakistan",
+      "opening": "Artificial intelligence is the next big change in the world, like electricity was. Pakistan should not miss this train.",
+      "points": [
+        {"head": "Opportunity", "text": "Our young, tech-friendly population can earn through freelancing, software and AI services."},
+        {"head": "Use at home", "text": "AI can help farmers predict weather, help doctors in rural areas and make government services faster."},
+        {"head": "Risks", "text": "Job loss in some fields, fake videos and misuse of data. We need skills and laws together."}
+      ],
+      "other_side": "Some fear AI will take jobs. It will change jobs. People who learn AI will replace people who don't. So the answer is training, not fear.",
+      "fact": "Pakistan's National AI Policy 2025 aims to train one million AI professionals by 2030 and offer 3,000 scholarships every year.",
+      "fact_source": "Federal cabinet, National AI Policy 2025",
+      "closing": "If we prepare our youth today, AI can become Pakistan's next big export."
+    },
+    {
+      "title": "How space technology can improve Pakistan's economy and benefit youth",
+      "opening": "Space technology may sound far away, but it helps with things on the ground: farming, weather, maps and communication.",
+      "points": [
+        {"head": "Economy", "text": "Satellites help track crops, floods and water, and support banking, mobile networks and navigation."},
+        {"head": "Youth", "text": "It creates high-skill jobs for engineers and scientists, and inspires students to study science."},
+        {"head": "Security and prestige", "text": "Our own satellites mean less dependence on others and a stronger position in the world."}
+      ],
+      "other_side": "Some say a poor country should not spend on space. But space spending often pays back through better farming, disaster warning and technology.",
+      "fact": "In November 2026, Muhammad Zeeshan Ali became Pakistan's first astronaut and the first foreign astronaut to board China's Tiangong space station.",
+      "fact_source": "SUPARCO; Al Jazeera and Arab News, November 2026",
+      "closing": "When our youth look at the sky, they should not only see stars. They should see careers and a stronger Pakistan."
+    },
+    {
+      "title": "Should Pakistan take loans from the IMF?",
+      "opening": "In an emergency, an IMF loan is like medicine. But medicine is not food. We cannot live on it forever.",
+      "points": [
+        {"head": "Why we take it", "text": "It saves us from default and gives other lenders confidence in Pakistan."},
+        {"head": "The cost", "text": "Strict conditions, higher taxes and prices, and less freedom in our own policies."},
+        {"head": "The real cure", "text": "More exports, a wider tax base and less waste, so we stop needing loans."}
+      ],
+      "other_side": "Some say refuse the IMF completely. Without a plan, that could cause default and much more pain. First fix the economy, then we can say goodbye to loans.",
+      "fact": "The 7 billion dollar loan approved in September 2024 is Pakistan's 25th IMF programme since 1958.",
+      "fact_source": "IMF; Dawn, September 2024",
+      "closing": "Taking a loan is not shameful. Needing one again and again is the real problem we must solve."
+    },
+    {
+      "title": "Justice delayed is justice denied: Pakistan's judicial system",
+      "opening": "Justice is the foundation of any society. If people wait years for a decision, they lose faith in the system.",
+      "points": [
+        {"head": "The backlog", "text": "Too many cases and too few judges mean simple cases can take years."},
+        {"head": "The effects", "text": "People turn to bribes, influence or even revenge when they cannot get quick justice."},
+        {"head": "The solutions", "text": "More judges, digital case management, time limits and mediation for small disputes."}
+      ],
+      "other_side": "Some say courts must be slow to be careful. Care is important, but fairness also means speed. A decision after ten years helps nobody.",
+      "fact": "At the end of 2025, about 2.22 million cases were pending in Pakistan's courts, around 1.9 million of them in district courts.",
+      "fact_source": "Law and Justice Commission of Pakistan, reported in The Express Tribune, September 2026",
+      "closing": "A strong nation is built where even the weakest person can get justice on time."
+    },
+    {
+      "title": "What is the biggest problem of Pakistan?",
+      "opening": "Pakistan has many problems, but I believe most of them grow from one root: weak education.",
+      "points": [
+        {"head": "Education affects everything", "text": "Poverty, population growth, extremism and poor health all reduce when people are educated."},
+        {"head": "Quality, not only schools", "text": "Many children go to school but don't learn basic reading and maths. We need good teachers."},
+        {"head": "Skills for jobs", "text": "Technical and vocational training can turn young people into earners quickly."}
+      ],
+      "other_side": "Others may say corruption or the economy is the biggest problem. They are serious, but an educated public demands honesty and builds the economy. Education fixes the rest.",
+      "fact": "About 26 million children in Pakistan are out of school, the second-highest number in the world.",
+      "fact_source": "Pakistan Institute of Education, 2026; UNICEF",
+      "closing": "If we fix education, we will slowly fix almost everything else."
+    },
+    {
+      "title": "Women in the armed forces",
+      "opening": "I fully support women serving in the armed forces. Ability, not gender, should decide who can serve the nation.",
+      "points": [
+        {"head": "Many roles", "text": "Medicine, engineering, aviation, IT, intelligence and administration all need talented officers."},
+        {"head": "Proven success", "text": "Pakistani women have already flown fighter jets and reached the rank of general."},
+        {"head": "Inspiration", "text": "Women in uniform inspire girls across the country to be confident and serve."}
+      ],
+      "other_side": "Some say the military is too tough for women. The standards should be the same for everyone, and those who meet them, man or woman, deserve the chance.",
+      "fact": "Lt Gen Nigar Johar became the first woman in Pakistan to reach the rank of three-star general in 2020.",
+      "fact_source": "ISPR, 2020",
+      "closing": "A strong army uses all the talent of its nation, and that includes its daughters."
+    },
+    {
+      "title": "Population growth: blessing or burden?",
+      "opening": "People can be a nation's greatest asset, but only if they are educated, healthy and skilled. Otherwise, numbers become a burden.",
+      "points": [
+        {"head": "The pressure", "text": "More people need more schools, hospitals, jobs, food and water every single year."},
+        {"head": "The opportunity", "text": "A large, young workforce can power the economy, as it did in China."},
+        {"head": "The balance", "text": "Family planning awareness, girls' education and better health services slow growth naturally."}
+      ],
+      "other_side": "Some say a big population is always strength. That is true only with planning. Without planning, it means more unemployment and poverty.",
+      "fact": "The 2023 census counted about 241 million people in Pakistan, growing around 2.55 percent a year, one of the fastest rates in Asia.",
+      "fact_source": "Pakistan Bureau of Statistics, Census 2023",
+      "closing": "The question is not how many we are, but how prepared each one of us is."
+    },
+    {
+      "title": "Rising inflation (mehngai) in Pakistan",
+      "opening": "Inflation is a silent tax. It takes money from the pockets of the poor without asking.",
+      "points": [
+        {"head": "Causes", "text": "Imported fuel, a weak rupee, high government borrowing and low production at home."},
+        {"head": "Effects", "text": "Families cut food, education and health spending. Savings lose value."},
+        {"head": "Solutions", "text": "Produce more food and goods locally, control government spending and keep policies stable."}
+      ],
+      "other_side": "Some blame only shopkeepers and hoarders. They are part of it, but the bigger reasons are in the economy itself. Price checks alone cannot fix it.",
+      "fact": "Inflation was 9.74 percent in November 2026, and average inflation in July to November was almost double the same period last year.",
+      "fact_source": "Pakistan Bureau of Statistics, November 2026",
+      "closing": "The best cure for inflation is simple to say and hard to do: produce more than we consume."
+    },
+    {
+      "title": "What is more important for Pakistan: education or weapons?",
+      "opening": "Pakistan needs both, but in the right order. Weapons protect a nation; education builds it.",
+      "points": [
+        {"head": "Defence is necessary", "text": "Given our region and history, strong defence keeps us safe and gives us peace to grow."},
+        {"head": "Education is the base", "text": "Even weapons need educated engineers, scientists and soldiers to make and use them."},
+        {"head": "Balance", "text": "Security without education gives safety but no progress. Education without security can be destroyed."}
+      ],
+      "other_side": "Some say only education matters. In our region, a weak defence invites aggression. We should strengthen both, not choose one.",
+      "fact": "Quaid-e-Azam said in 1947 that education is a matter of life and death for Pakistan.",
+      "fact_source": "Quaid-e-Azam's message to the All Pakistan Educational Conference, November 1947",
+      "closing": "A well-defended border with an uneducated nation inside is not true strength. We need both, and education is the foundation."
+    },
+    {
+      "title": "Should students take part in politics?",
+      "opening": "Students should understand politics and raise their voice, but their first duty is their studies.",
+      "points": [
+        {"head": "History", "text": "Students played a big role in the Pakistan Movement. They have energy and new ideas."},
+        {"head": "Healthy politics", "text": "Debates, student councils and awareness teach leadership and responsibility."},
+        {"head": "The danger", "text": "When parties use students for violence and strikes, education suffers and campuses become unsafe."}
+      ],
+      "other_side": "Some say keep students completely out of politics. But then young people don't learn how democracy works. The answer is peaceful, rule-based student unions.",
+      "fact": "The All India Muslim Students Federation, formed in 1937, worked closely with Quaid-e-Azam for the Pakistan Movement. Student unions in Pakistan were banned in 1984.",
+      "fact_source": "History of the Pakistan Movement",
+      "closing": "Students should be aware citizens and future leaders, not tools in someone else's hands."
+    },
+    {
+      "title": "Mobile phone: necessity or addiction?",
+      "opening": "A mobile phone is a necessity today. It becomes an addiction only when it controls us instead of us controlling it.",
+      "points": [
+        {"head": "Necessity", "text": "Banking, learning, business, emergency calls and staying in touch with family all depend on it."},
+        {"head": "Addiction", "text": "Endless scrolling, late nights and less family time hurt health and studies."},
+        {"head": "Balance", "text": "Fixed screen times, phone-free meals and using it for a purpose, not out of habit."}
+      ],
+      "other_side": "Some want phones banned for students. Better is to teach responsible use, because they will need phones in every job later.",
+      "fact": "Facebook alone has around 70 million users in Pakistan in 2026.",
+      "fact_source": "NapoleonCat, 2026",
+      "closing": "Use the phone like a tool: pick it up for a job, then put it down."
+    },
+    {
+      "title": "The Kashmir issue",
+      "opening": "Kashmir is not only a land dispute. It is about the right of people to decide their own future.",
+      "points": [
+        {"head": "Pakistan's position", "text": "Kashmiris should decide through a free and fair vote, as promised by the United Nations."},
+        {"head": "Human rights", "text": "The people of occupied Kashmir have faced curfews, restrictions and violence for decades."},
+        {"head": "The way forward", "text": "Peaceful diplomacy, raising the issue at world forums and keeping the dialogue alive."}
+      ],
+      "other_side": "Some say war is the only solution. Both countries have nuclear weapons, so war would destroy the region. Diplomacy and world pressure are the realistic path.",
+      "fact": "UN Security Council Resolution 47 of 1948 called for a plebiscite so the people of Kashmir could decide their future.",
+      "fact_source": "United Nations Security Council, Resolution 47 (1948)",
+      "closing": "Pakistan's support for Kashmir is a principle: people's right to choose. Peace in South Asia depends on solving it fairly."
+    }
+  ],
+  "lecturette": [
+    {
+      "title": "Is a shortcut necessary for success?",
+      "opening": "Shortcuts may save time today, but they often cost us more tomorrow. Real success has no lift; you have to take the stairs.",
+      "points": [
+        {"head": "Shortcuts break trust", "text": "Cheating in exams or lying in business may work once. When it is caught, everything is lost."},
+        {"head": "Hard work builds skill", "text": "The person who does the work learns. The person who takes a shortcut only gets a result, not ability."},
+        {"head": "Smart work is different", "text": "Using better methods and planning is not a shortcut. It is working wisely and honestly."}
+      ],
+      "fact": "Thomas Edison's team tested thousands of materials before they found one that made a light bulb work for long.",
+      "fact_source": "History of the light bulb",
+      "closing": "So I believe success needs smart, honest work, not shortcuts. What comes quickly, usually goes quickly."
+    },
+    {
+      "title": "If I become Prime Minister of Pakistan",
+      "opening": "If I became Prime Minister, I would not try to do everything. I would focus on three things that change everything else.",
+      "points": [
+        {"head": "Education first", "text": "Every child in school, good teachers, and technical skills for young people."},
+        {"head": "An honest system", "text": "Digital government services, merit in jobs and quick punishment for corruption."},
+        {"head": "A self-reliant economy", "text": "Support for exports, farmers and IT, and a fair tax system so we stop depending on loans."}
+      ],
+      "fact": "About 26 million children in Pakistan are out of school today. Bringing them to school would be my first target.",
+      "fact_source": "Pakistan Institute of Education, 2026",
+      "closing": "A leader's job is not to make promises, but to build systems that keep working after he leaves. That would be my aim."
+    },
+    {
+      "title": "Can online friends become real friends?",
+      "opening": "Yes, online friends can become real friends, but real friendship needs more than chat. It needs trust, time and truth.",
+      "points": [
+        {"head": "How it starts", "text": "Shared interests online, like studies, games or work, can connect good people across cities and countries."},
+        {"head": "The risk", "text": "Online, people can hide their real identity. Fake profiles and scams are common, so we must be careful."},
+        {"head": "How it becomes real", "text": "When we meet safely, help each other in difficult times and stay honest, it becomes real friendship."}
+      ],
+      "fact": "Scientist Robin Dunbar found that a person can keep only about 150 stable relationships, and only around five very close friends.",
+      "fact_source": "Robin Dunbar, Oxford University",
+      "closing": "The place where we meet does not matter much. The quality of the person does. Choose friends carefully, online or offline."
+    },
+    {
+      "title": "Is a rich friend better than a poor friend?",
+      "opening": "A friend is not measured by his wallet, but by his heart. A true friend is rich in loyalty, whatever his bank balance.",
+      "points": [
+        {"head": "What friendship needs", "text": "Honesty, support and good advice. Money cannot buy these."},
+        {"head": "The danger of choosing by money", "text": "Friendship based on money ends when the money ends."},
+        {"head": "Good company matters most", "text": "A poor friend with good character can make you a better person. A rich friend with bad habits can ruin you."}
+      ],
+      "fact": "A Harvard study that has followed people since 1938 found that good relationships, not wealth or fame, keep people happier and healthier.",
+      "fact_source": "Harvard Study of Adult Development",
+      "closing": "So choose friends by character. The best friend is the one who stays with you in bad times."
+    },
+    {
+      "title": "Social media reduces physical activities",
+      "opening": "Yes, I believe social media has reduced physical activity, especially among young people. Our thumbs are working more than our legs.",
+      "points": [
+        {"head": "Time is limited", "text": "Hours spent scrolling are hours not spent on sports, walking or outdoor games."},
+        {"head": "Health effects", "text": "Less activity means weight gain, weak fitness, poor sleep and stress."},
+        {"head": "The solution", "text": "Set screen limits, play at least one sport, and use apps that encourage exercise."}
+      ],
+      "fact": "The World Health Organization says 31 percent of adults and 80 percent of adolescents worldwide do not get enough physical activity.",
+      "fact_source": "World Health Organization, 2024",
+      "closing": "Social media is not the enemy, but our body needs movement. One hour on the ground is worth more than three hours on the screen."
+    },
+    {
+      "title": "If I were the Army Chief for one day",
+      "opening": "If I were the Army Chief for one day, I would focus on the people who make the army strong: the soldiers and their families.",
+      "points": [
+        {"head": "Soldiers' welfare", "text": "I would review the welfare of martyrs' families and the wounded, to make sure no one is forgotten."},
+        {"head": "Modern training", "text": "Technology, cyber security and AI are the new frontlines. I would push training in these areas."},
+        {"head": "Bond with the nation", "text": "I would increase the army's role in disaster relief and education, to keep the trust of the people."}
+      ],
+      "fact": "Pakistan has been one of the largest contributors of troops to United Nations peacekeeping missions since 1960.",
+      "fact_source": "United Nations Peacekeeping",
+      "closing": "One day is short, but a leader can set a direction. My direction would be people first, then technology."
+    },
+    {
+      "title": "Patriotism",
+      "opening": "Patriotism is not only shouting slogans on national days. It is doing our daily duty honestly.",
+      "points": [
+        {"head": "In daily life", "text": "Paying taxes, following traffic rules and keeping streets clean are acts of patriotism."},
+        {"head": "In our work", "text": "A teacher who teaches well, a doctor who treats fairly and a student who studies hard all serve the country."},
+        {"head": "In hard times", "text": "Helping others in floods and earthquakes shows our real love for the nation."}
+      ],
+      "fact": "Abdul Sattar Edhi built the world's largest volunteer ambulance network, recognised by Guinness World Records.",
+      "fact_source": "Guinness World Records; Edhi Foundation",
+      "closing": "We may not all be soldiers, but we can all be honest citizens. That is true patriotism."
+    },
+    {
+      "title": "My best friend",
+      "opening": "My best friend is someone who tells me the truth, even when it is hard to hear.",
+      "points": [
+        {"head": "How we met", "text": "Talk briefly about where you met and what you share, like studies, sports or values."},
+        {"head": "What I learned", "text": "Mention one quality, such as patience or honesty, that you learned from your friend."},
+        {"head": "A real moment", "text": "Share one short example when your friend supported you in a difficult time."}
+      ],
+      "fact": "The Prophet (peace be upon him) said that a person follows the way of his close friend, so each of us should look at whom we befriend.",
+      "fact_source": "Sunan Abi Dawud",
+      "closing": "A good friend makes you a better person. I am thankful for mine, and I try to be the same for him."
+    },
+    {
+      "title": "My father",
+      "opening": "My father is the first leader I ever knew. I learned discipline from him before I knew the word.",
+      "points": [
+        {"head": "His hard work", "text": "Describe how he works for the family and what sacrifices he makes."},
+        {"head": "His lessons", "text": "Share one or two lessons he taught you, like honesty, punctuality or respect."},
+        {"head": "His influence on me", "text": "Explain how his example shapes your goals and why you want to make him proud."}
+      ],
+      "fact": "",
+      "fact_source": "",
+      "closing": "Whatever I become in life, a big part of it will be because of my father."
+    },
+    {
+      "title": "Character building of the young generation",
+      "opening": "Degrees give us jobs, but character gives us respect. A nation is strong when its youth have strong character.",
+      "points": [
+        {"head": "Home is the first school", "text": "Parents teach honesty and respect by example, not only by words."},
+        {"head": "Schools must teach values", "text": "Sports, debates, scouting and community service build teamwork and responsibility."},
+        {"head": "Self-effort", "text": "Good company, reading good books and keeping promises shape a person over time."}
+      ],
+      "fact": "Allama Iqbal used the image of the shaheen, the falcon, for youth: a bird that flies high, works hard and does not live on others' leftovers.",
+      "fact_source": "Poetry of Allama Iqbal",
+      "closing": "If we build character in our youth, we will not need to build so many prisons and courts later."
+    },
+    {
+      "title": "Role of youth in nation building",
+      "opening": "Youth are not only the future of Pakistan. With our numbers, we are also its present.",
+      "points": [
+        {"head": "Learn skills", "text": "IT, technical trades and entrepreneurship let young people earn and also create jobs for others."},
+        {"head": "Serve the community", "text": "Volunteering in floods, teaching children and cleaning drives show real citizenship."},
+        {"head": "Be honest citizens", "text": "Voting wisely, paying taxes and following rules make the nation strong."}
+      ],
+      "fact": "Arfa Karim from Faisalabad became the world's youngest Microsoft Certified Professional at age nine, in 2004.",
+      "fact_source": "Microsoft, 2004",
+      "closing": "If each young Pakistani improves just one thing around him, the whole country will change."
+    },
+    {
+      "title": "Interference of parents in children's lives",
+      "opening": "Parents guide us because they care. The real question is where guidance ends and control begins.",
+      "points": [
+        {"head": "Guidance is needed", "text": "Parents have experience. Their advice can save young people from many mistakes."},
+        {"head": "Too much control hurts", "text": "Forcing careers or every decision can kill confidence and create stress."},
+        {"head": "The balance", "text": "Open talk, trust and respect on both sides. Children listen, parents also listen."}
+      ],
+      "fact": "",
+      "fact_source": "",
+      "closing": "The best parents are not drivers who hold the steering wheel forever, but teachers who teach us how to drive."
+    },
+    {
+      "title": "Importance of time",
+      "opening": "Time is the only wealth that everyone gets equally, 24 hours a day. The difference is how we use it.",
+      "points": [
+        {"head": "Time cannot return", "text": "Money lost can be earned again. Time lost is gone forever."},
+        {"head": "Planning", "text": "A simple daily plan and fixed priorities help us finish important work first."},
+        {"head": "Punctuality", "text": "Being on time shows respect for others. In the armed forces, being late is not accepted."}
+      ],
+      "fact": "The Quran has a whole short surah, Al-Asr, that begins with an oath by time, reminding us that people are at a loss except those who use it well.",
+      "fact_source": "Quran, Surah Al-Asr (103)",
+      "closing": "If we value our minutes, our hours and years will take care of themselves."
+    },
+    {
+      "title": "Hard work or luck?",
+      "opening": "Luck may open a door once, but hard work keeps us ready for when the door opens.",
+      "points": [
+        {"head": "Luck is not in our hands", "text": "We cannot control chance, so it is unwise to depend on it."},
+        {"head": "Hard work creates chances", "text": "The more prepared we are, the more 'lucky' we seem to become."},
+        {"head": "Both together", "text": "Opportunity plus preparation is what people call luck."}
+      ],
+      "fact": "Squash legend Jahangir Khan of Pakistan went unbeaten for 555 matches in a row in the 1980s, through relentless training.",
+      "fact_source": "Squash history",
+      "closing": "I believe in working as if everything depends on me, and praying as if everything depends on Allah."
+    },
+    {
+      "title": "Tourism in Pakistan",
+      "opening": "Pakistan has mountains, deserts, beaches and history in one country. Tourism could be a gold mine for us.",
+      "points": [
+        {"head": "What we have", "text": "Northern valleys, ancient sites like Mohenjo-daro and Taxila, religious sites and a beautiful coast."},
+        {"head": "What stops us", "text": "Weak roads, few good hotels, security worries and poor promotion abroad."},
+        {"head": "What we can do", "text": "Better roads, clean facilities, easy visas, and training locals as guides."}
+      ],
+      "fact": "Pakistan has 5 of the world's 14 mountains above 8,000 metres, including K2, the second-highest peak on Earth.",
+      "fact_source": "Geography of Pakistan",
+      "closing": "Each tourist brings money, jobs and a better image of Pakistan. We should welcome them well."
+    },
+    {
+      "title": "Self-help is the best help",
+      "opening": "Waiting for others to solve our problems is easy, but it rarely works. Change starts with us.",
+      "points": [
+        {"head": "Responsibility", "text": "Blaming others gives comfort but no solution. Taking responsibility gives power."},
+        {"head": "Confidence", "text": "When we solve our own problems, we grow in skill and confidence."},
+        {"head": "For nations too", "text": "Countries that rely on aid stay weak. Countries that work hard become strong."}
+      ],
+      "fact": "The Quran says that Allah does not change the condition of a people until they change what is in themselves.",
+      "fact_source": "Quran, Surah Ar-Ra'd (13:11)",
+      "closing": "Help from others is a blessing, but our own effort is the foundation."
+    },
+    {
+      "title": "Dowry system",
+      "opening": "Dowry has turned a happy event into a heavy burden for many families. It is a social evil we must end.",
+      "points": [
+        {"head": "The burden", "text": "Poor parents take loans or delay their daughters' marriages because they cannot afford dowry."},
+        {"head": "Not from Islam", "text": "Islam asks the groom to give mehr to the bride. It does not ask the bride's family for goods."},
+        {"head": "The solution", "text": "Simple marriages, awareness, and families who refuse to ask for or give dowry."}
+      ],
+      "fact": "Pakistan has a law on it: the Dowry and Bridal Gifts (Restriction) Act of 1976 limits dowry and gifts.",
+      "fact_source": "Dowry and Bridal Gifts (Restriction) Act, 1976",
+      "closing": "Real change will come when young men say clearly: I will marry without dowry."
+    },
+    {
+      "title": "Child labour",
+      "opening": "A child's hands should hold books and toys, not tools. Child labour steals a child's future.",
+      "points": [
+        {"head": "Why it happens", "text": "Poverty, large families and lack of nearby schools push children into work."},
+        {"head": "The harm", "text": "Children miss education, face health risks and often suffer abuse."},
+        {"head": "The solution", "text": "Free schools, support for poor families, and strict action against employers who hire children."}
+      ],
+      "fact": "Article 25-A of Pakistan's Constitution promises free and compulsory education to all children aged 5 to 16.",
+      "fact_source": "Constitution of Pakistan, Article 25-A",
+      "closing": "When every child is in school instead of a workshop, Pakistan will truly progress."
+    },
+    {
+      "title": "Why I want to join the armed forces",
+      "opening": "I want to join the armed forces because I want my life to have a purpose bigger than myself.",
+      "points": [
+        {"head": "Service", "text": "Protecting the country and helping people in floods and disasters is the most meaningful work I can imagine."},
+        {"head": "Discipline and growth", "text": "The forces turn a young man into a leader through training, responsibility and teamwork."},
+        {"head": "Pride", "text": "Wearing the uniform means carrying the trust of millions. I want to earn that trust."}
+      ],
+      "fact": "Quaid-e-Azam reminded the armed forces that they are the custodians of the life, property and honour of the people of Pakistan.",
+      "fact_source": "Quaid-e-Azam's speeches to the armed forces, 1948",
+      "closing": "For me, it is not just a career. It is a way of life I am ready to live with honesty and courage."
+    },
+    {
+      "title": "Are girls more responsible than boys?",
+      "opening": "Responsibility does not depend on gender. It depends on upbringing and character. But we can learn from what girls are achieving.",
+      "points": [
+        {"head": "What we see", "text": "In many schools and boards, girls are topping results, which shows focus and hard work."},
+        {"head": "Why", "text": "Often girls are given duties at home from an early age, which teaches responsibility early."},
+        {"head": "The lesson", "text": "If we give boys and girls the same duties and the same trust, both become responsible."}
+      ],
+      "fact": "In Pakistan's National Achievement Test 2023, girls performed better than boys.",
+      "fact_source": "Pakistan Institute of Education report, February 2026",
+      "closing": "Instead of comparing, let us raise all children to be responsible. That is what a strong nation needs."
+    }
+  ]
+}
