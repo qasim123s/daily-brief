@@ -1,0 +1,729 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Tuesday, 29 December 2026</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.wrap.wide{max-width:1440px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:30px;align-items:start}
+
+/* past editions (left) */
+#past{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin;padding-right:4px}
+#past h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+#past .close{display:none;background:none;border:0;color:var(--muted);font:700 22px Inter,sans-serif;cursor:pointer}
+#past .mon{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:16px 0 6px}
+#past .mon:first-of-type{margin-top:0}
+.ed{display:block;text-decoration:none;padding:10px 12px;border-radius:10px;border:1px solid transparent;margin-bottom:4px}
+.ed:hover{background:var(--card);border-color:var(--rule)}
+.ed.on{background:var(--card);border-color:var(--accent);box-shadow:var(--shadow)}
+.ed .d{font:700 13px Inter,sans-serif;display:flex;justify-content:space-between;gap:6px}
+.ed .d span{font-weight:500;color:var(--muted)}
+.ed .h{font-size:14.5px;line-height:1.35;color:var(--soft);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pastbtn{display:none}
+.scrim{display:none}
+
+/* ISSB corner */
+.issb{max-width:1180px;margin:26px auto 4px}
+.issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
+.issb-head b{font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.issb-head span{font:500 13px Inter,sans-serif;color:var(--muted)}
+.issb-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.talk{background:var(--card);border:1px solid var(--rule);border-radius:16px;box-shadow:var(--shadow);padding:22px 26px 20px;border-top:4px solid var(--accent)}
+.talk.gd{border-top-color:var(--gold)}
+.talk .kind{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;justify-content:space-between}
+.talk.gd .kind{color:var(--gold)}
+.talk .kind span{color:var(--muted);letter-spacing:.04em;font-weight:600}
+.talk h2{font:700 25px/1.2 Newsreader,serif;margin:8px 0 12px}
+.talk .lab{font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.talk .open{margin:0;font-style:italic;font-size:calc(var(--fs) + 1px);line-height:1.55}
+.talk ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:p}
+.talk ol li{counter-increment:p;position:relative;padding:6px 0 6px 34px;line-height:1.5;border-top:1px dashed var(--rule)}
+.talk ol li:first-child{border-top:0}
+.talk ol li:before{content:counter(p);position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;background:var(--accent-bg);color:var(--accent)}
+.talk.gd ol li:before{background:var(--gold-bg);color:var(--gold)}
+.talk ol li b{display:block}
+.talk .fact{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--accent-bg);line-height:1.5;font-size:calc(var(--fs) - 1px)}
+.talk.gd .fact{background:var(--gold-bg)}
+.talk .fact small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.talk .other{margin:0;line-height:1.55}
+.talk .close-line{margin:0;font-weight:600;line-height:1.5}
+.talk .para{margin:0 0 14px;line-height:1.7}
+.talk .para:first-of-type{font-size:calc(var(--fs) + 1px)}
+.talk .src-note{margin:4px 0 0;padding-top:10px;border-top:1px dashed var(--rule);font-size:12.5px;color:var(--muted)}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside.side{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:1199px){
+  .layout{grid-template-columns:minmax(0,1fr) 300px}
+  .pastbtn{display:inline-block}
+  #past{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);max-height:none;z-index:70;background:var(--bg);padding:18px 16px;border-right:1px solid var(--rule);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  #past .close{display:block}
+  body.past-open #past{transform:none}
+  body.past-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:65}
+}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside.side{position:static}.nav{display:none}.issb-grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .talk{padding:18px 18px 16px}.talk h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#issb">ISSB</a><a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Tuesday, 29 December 2026</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>218</b> articles</span>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated Abu Huraira: The Prophet (ﷺ) said, &#34;The truest poetic verse ever said by a poet, is: Indeed! Everything except Allah, is perishable.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6489 · Book 81, Hadith 78<a href="https://sunnah.com/bukhari:6489" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  
+  <section class="issb" id="issb">
+    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it once, then explain it in your own words.</span></div>
+    <div class="issb-grid">
+      
+      <article class="talk">
+        <div class="kind ui">Lecturette · 3-minute talk<span>Topic 2 of 20</span></div>
+        <h2>If I become Prime Minister of Pakistan</h2>
+        <p class="para">If I became Prime Minister, I know I could not fix everything at once. So I would focus on three areas that I believe affect almost everything else.</p><p class="para">The first would be education. About 26 million children in Pakistan are out of school, and bringing them into classrooms, with good teachers and technical skills for older students, would be my first target. The second would be an efficient and honest system, with digital government services and merit in every appointment, so people can get their work done without difficulty. The third would be a self-reliant economy, supporting exports, farmers and the IT sector, and building a fair tax system so we depend less on loans.</p><p class="para">In the end, I would want to be judged by the systems I leave behind rather than by speeches. If schools, offices and the economy worked better after my time, I would feel I had done my duty.</p>
+        <p class="src-note ui">Fact source: Pakistan Institute of Education, 2026</p>
+      </article>
+      
+      <article class="talk gd">
+        <div class="kind ui">Group discussion<span>Topic 2 of 26</span></div>
+        <h2>Challenges faced by youth</h2>
+        <p class="para">I think this topic matters for all of us, because most Pakistanis are young. Nearly two-thirds of our population is under thirty, so whatever young people face today will shape the country for the next twenty years.</p><p class="para">In my view, the biggest challenge is the gap between education and jobs. Many young people have degrees but not the practical skills employers are looking for. Career guidance is also missing in most schools, so students often choose subjects by pressure or trend rather than ability. And while phones give us a lot of knowledge, managing our time and focus has become a real challenge too.</p><p class="para">Some say young people only complain. I see it differently. When young Pakistanis get a fair chance, at home or abroad, they do very well. If we link education with real skills and give proper guidance, this young population can become Pakistan&#39;s biggest strength.</p>
+        <p class="src-note ui">Fact source: UNDP Pakistan, 2026</p>
+      </article>
+      
+    </div>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Diplomacy">Diplomacy</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+</div>
+<div class="wrap wide">
+  <div class="layout">
+    <aside id="past" class="ui" aria-label="Past editions">
+      <h3>Past days <button class="close" onclick="past(false)" aria-label="Close">×</button></h3>
+      
+      
+        <div class="mon">December 2026</div>
+        <a class="ed on" href="../index.html">
+          <div class="d">Today<span>17 stories</span></div>
+          <div class="h">Food Prices Rise in Pakistan as Wheat Costs Stay High</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-28.html">
+          <div class="d">Mon 28 Dec<span>17 stories</span></div>
+          <div class="h">SBP chief says Pakistan ready for sustained growth</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-27.html">
+          <div class="d">Sun 27 Dec<span>15 stories</span></div>
+          <div class="h">549 Killed in 1,740 Terror Incidents in KP, 2026</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-26.html">
+          <div class="d">Sat 26 Dec<span>17 stories</span></div>
+          <div class="h">Sindh Marks Quaid’s 150th Birth Anniversary with Ceremonies and Pledges</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-25.html">
+          <div class="d">Fri 25 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz honors Jinnah on 150th birth anniversary</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-24.html">
+          <div class="d">Thu 24 Dec<span>15 stories</span></div>
+          <div class="h">US and China Extend Trade Truce Amid Chip Tensions</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-23.html">
+          <div class="d">Wed 23 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan rejects India&#39;s unilateral changes to Kashmir delimitation</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-22.html">
+          <div class="d">Tue 22 Dec<span>17 stories</span></div>
+          <div class="h">Oman delegation to visit Pakistan in January for trade talks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-21.html">
+          <div class="d">Mon 21 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz Sharif visits Oman for business forum</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-20.html">
+          <div class="d">Sun 20 Dec<span>15 stories</span></div>
+          <div class="h">Pakistan Secures $6.3bn in Loans in First Five Months</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-19.html">
+          <div class="d">Sat 19 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan Sets Five New IMF Benchmarks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-18.html">
+          <div class="d">Fri 18 Dec<span>15 stories</span></div>
+          <div class="h">Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-17.html">
+          <div class="d">Thu 17 Dec<span>16 stories</span></div>
+          <div class="h">ECP says no extra certificates needed for Punjab local polls</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-16.html">
+          <div class="d">Wed 16 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan receives $1.2bn IMF disbursement</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-14.html">
+          <div class="d">Mon 14 Dec<span>13 stories</span></div>
+          <div class="h">Two polio workers killed in K-P attack, another injured in Bannu drone strike</div>
+        </a>
+      
+    </aside>
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/04/1805154230c057b.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Economy
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Food Prices Rise in Pakistan as Wheat Costs Stay High</h2>
+          <p class="sum">In 2026 Pakistani consumers faced higher food costs despite a 4.3% rise in wheat production to 29.61 million tonnes and ongoing grain imports. A 20 kg wheat flour bag now costs Rs2,520‑4,000, up from Rs1,810‑2,773 at the start of the year, and the 10 kg wheat price jumped to Rs1,611 from Rs1,092. Beef with bones and mutton also rose, reaching Rs1,000‑1,600 and Rs1,800‑3,000 per kilogram respectively. Cooking oil and ghee prices increased, pushing overall food inflation to about 9.6% in November, while sugar fell. The State Bank raised its policy rate to 12% to curb inflation, but freight costs stayed high and wheat procurement delays left private buyers in control of the crop.</p>
+<ul class="pts"><li>Wheat production up 4.3% to 29.61 million tonnes</li><li>Food inflation about 9.6% in November</li><li>Policy rate increased to 12%</li><li>Wheat flour bag price now Rs2,520‑4,000</li></ul>
+<p class="why">Why it matters: Higher food prices strain household budgets and signal persistent inflation pressures in Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054468/costly-food-squeezes-pakistani-consumers-in-2026" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:11 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Security">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/iol1791924456-0/iol1791924456-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Security
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Oil Prices Edge Higher Amid Hormuz Shipping Attacks</h2>
+          <p class="sum">Oil prices rose slightly in early Asian trading on Tuesday as attacks on two tankers in the Strait of Hormuz kept supply worries alive after a brief boost from U.S. airstrikes on Cuba faded. Brent crude was up 41 cents to $90.56 a barrel and U.S. WTI rose 44 cents to $80.33. Analysts said the market remains focused on unresolved conflicts involving Iran and other oil producers, while the U.S. strikes on Cuba did not significantly shift sentiment. Iran has refused talks without lifted sanctions, and U.S. strategic petroleum reserves fell to a record low of 255.7 million barrels, adding to the tight supply backdrop.</p>
+<ul class="pts"><li>Brent at $90.56 per barrel</li><li>Two tankers hit near Oman</li><li>U.S. strategic reserves at 255.7 million barrels</li><li>Iran refuses talks without sanction lift</li></ul>
+<p class="why">Why it matters: Ongoing geopolitical tensions keep oil markets volatile, affecting global energy costs.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647960/oil-edges-up-as-hormuz-attacks-stoke-supply-concern" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/29100948049def4.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Stock Exchange Gains as Buying Interest Returns</h2>
+          <p class="sum">The Pakistan Stock Exchange saw buying interest on Tuesday, with the KSE‑100 index rising 1,074 points to 167,813.34, a 0.64% gain. Investors bought shares in autos, cement, banks, oil‑marketing companies and refineries, lifting stocks like ARL, PRL, PSO, MCB, MEBL and UBL. Analysts expect a range‑bound market amid geopolitical tensions, domestic political uncertainty and lack of fresh triggers. The rise follows a previous week’s decline when oil, gas and banking stocks fell. Global Asian markets also edged higher after the U.S. strike on Cuba did not provoke retaliation, while investors await the Federal Reserve’s minutes on upcoming rate policy.</p>
+<ul class="pts"><li>KSE‑100 up 1,074 points to 167,813.34</li><li>Buying in autos, cement, banks, OMCs, refineries</li><li>Analysts see cautious, range‑bound market</li><li>Global Asian markets rise after Cuba strike</li></ul>
+<p class="why">Why it matters: Strengthening equity markets signal investor confidence despite regional uncertainties, influencing capital flows in Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-nearly-1100-points" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 11:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/06/0611484061f0250.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>SECP orders TRG to hold five overdue AGMs within 45 days</h2>
+          <p class="sum">The Securities and Exchange Commission of Pakistan told TRG Pakistan Ltd and its board to hold five missed Annual General Meetings for the years 2022 to 2026 within 45 days. The company’s last AGM was on 28 October 2021 and a 2022 meeting was delayed after a court restraining order, which was later withdrawn in July 2025. Because the AGMs have not been held, the financial statements for 2022‑2025 are still unapproved. SECP required weekly progress reports and the submission of notices, attendance lists, minutes and resolutions within seven days of each meeting, and may issue further orders.</p>
+<ul class="pts"><li>Five AGMs for 2022‑2026 must be held within 45 days</li><li>Last AGM was on 28 Oct 2021</li><li>Weekly progress reports required by SECP</li></ul>
+<p class="why">Why it matters: Delayed AGMs prevent shareholders from reviewing and approving the company’s financial results, harming corporate governance.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054464/secp-directs-trg-pakistan-ltd-to-hold-overdue-agms" target="_blank" rel="noopener">Dawn</a><a href="https://www.brecorder.com/news/40455716/secp-directs-trg-to-hold-overdue-agms-within-45-days" target="_blank" rel="noopener">Business Recorder</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 7:56 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2025/02/210212174784ab2.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>SECP mandates gender‑focused protection for 3.7 million microfinance borrowers</h2>
+          <p class="sum">The Securities and Exchange Commission of Pakistan issued Circular No. 30 of 2026, requiring all non‑bank microfinance companies to protect borrowers from harassment, coercive recovery, gender bias and irresponsible lending. The rules cover more than 3.7 million borrowers, 82 % of whom are women, and ban abusive language, physical force, sexual harassment and public humiliation during loan collection. Companies must offer flexible repayment options, gender‑balanced loan approval monitoring, and clear, local‑language loan documents. Non‑compliance can lead to fines or licence cancellation, and staff training on consumer protection must be tied to annual performance reviews.</p>
+<ul class="pts"><li>Applies to over 3.7 million borrowers, 82% women</li><li>Prohibits abusive recovery practices and gender discrimination</li><li>Penalties include fines or licence cancellation</li></ul>
+<p class="why">Why it matters: Strengthening consumer protection safeguards vulnerable borrowers, especially women, and promotes fair lending practices.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40455802/secp-enhances-protection-for-3mn-women-microfinance-borrowers" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:44 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/10/12183801c136a58.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>KP governor orders creation of Sugarcane Control Board</h2>
+          <p class="sum">Khyber Pakhtunkhwa Governor Faisal Karim Kundi directed officials to immediately set up a Sugarcane Control Board, enforce the federally fixed support price of Rs 425 per 40 kg, and ensure timely payments to farmers. The order was given at a meeting on sugarcane growers’ issues in Dera Ismail Khan, attended by provincial advisers, assembly members and senior food‑department officials. The governor also banned unauthorized roadside buying points and warned that any exploitation of growers would not be tolerated. The measures aim to protect farmers from price manipulation and payment delays.</p>
+<ul class="pts"><li>Support price fixed at Rs 425 per 40 kg</li><li>Board to be formed immediately</li><li>Ban on unauthorised roadside purchases</li></ul>
+<p class="why">Why it matters: Prompt implementation protects sugarcane farmers from exploitation and ensures they receive fair, timely compensation.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054441/kp-governor-kundi-orders-formation-of-sugarcane-control-board" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2647953/kundi-orders-sugarcane-rate-compliance" target="_blank" rel="noopener">Express Tribune</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 10:04 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/29095911d24fc35.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Sindh CM Orders Ghotki-Kandhkot Bridge Done by June 2027</h2>
+          <p class="sum">Sindh Chief Minister Syed Murad Ali Shah told the Works and Services Department and the contractor to speed up the Ghotki‑Kandhkot Bridge project and finish it by June 30, 2027. He visited the site, heard a briefing on physical and financial progress, and warned that further delays would not be accepted. The bridge and its approach roads cost about Rs32 billion under a PPP model. So far the overall work is 59.37% complete, the main bridge 34.78%, and financial spending is 65.20% of the revised Rs24.94 billion cost. The CM ordered faster work during the low‑water season to close the gap before the 2026 flood period ends.</p>
+<ul class="pts"><li>Project cost Rs32 billion under PPP</li><li>Overall physical progress 59.37%</li><li>Main bridge 34.78% complete</li></ul>
+<p class="why">Why it matters: The bridge will improve trade and connectivity in northern Sindh, boosting the regional economy.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054391/sindh-cm-murad-orders-completion-of-ghotki-kandhkot-bridge-by-june-2027" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:59 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/06/0817023563f09e8.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Society
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>BISP Gives 10 Million Women Digital Wallets</h2>
+          <p class="sum">The Benazir Income Support Programme has opened digital wallet accounts for 10 million women beneficiaries, said BISP Chairperson Senator Rubina Khalid. The wallets let women receive cash assistance anytime and anywhere, removing the need for fixed payment centres. Free SIM cards are provided, and the programme warns against paying anyone for the service, promising legal action for fraud. Khalid said the aid supports women’s economic empowerment and, according to a World Bank study, each rupee spent creates Rs2.43 in economic activity, countering claims that the programme burdens the economy.</p>
+<ul class="pts"><li>10 million women now have digital wallets</li><li>Free SIM cards supplied by BISP</li><li>World Bank says each rupee spent generates Rs2.43</li></ul>
+<p class="why">Why it matters: Digital wallets increase financial inclusion for women and stimulate local economies across Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054515/bisp-enables-10m-women-to-get-digital-wallet-accounts" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054528/bisp-enables-10m-women-to-get-digital-wallet-accounts-says-chairman" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 8:13 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Diplomacy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2911041779b1871.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Diplomacy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan Tracks US Strike on Cuba Amid Rising Tensions</h2>
+          <p class="sum">Pakistan’s foreign office said it is closely monitoring the situation after the United States bombed a naval shipyard in Havana. The strike, ordered by President Donald Trump, was justified as a response to a Cuban drone programme and involved 32 bombs, injuring one person. Cuban President Miguel Díaz‑Canel vowed not to surrender and rallied citizens outside the US embassy. Russia and China called for an emergency UN Security Council meeting, condemning the attack as the first direct US military action against Cuba since 1961. Pakistan’s comment reflects its interest in regional stability amid broader US‑Cuba tensions.</p>
+<ul class="pts"><li>US dropped 32 bombs on Havana shipyard</li><li>Cuban president vows no surrender</li><li>Russia and China seek UN emergency meeting</li></ul>
+<p class="why">Why it matters: The strike raises the risk of wider conflict and draws international condemnation, affecting global security dynamics.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/04/050846012869c0f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Political uncertainty weighs as PSX volume dips</h2>
+          <p class="sum">Investor sentiment stayed low on Monday as the Pakistan Stock Exchange index fell below 167,000 amid regional security worries and a debate over creating new provinces. The KSE-100 moved between 167,556 and 166,605 before closing at 166,739, down 0.29%. Trading volume dropped 21% to 238 million shares and turnover fell 25% to Rs 8.27 billion, the lowest value since March 2024. Positive contributors like MCB Bank added 173 points, while oil and gas stocks pulled the index down 253 points. Analysts said the market lacked fresh triggers and remained cautious ahead of year‑end positioning.</p>
+<ul class="pts"><li>Index closed at 166,739, down 0.29%</li><li>Volume fell 21% to 238 million shares</li><li>Turnover dropped 25% to Rs 8.27 billion</li><li>Debate on new provinces added political uncertainty</li></ul>
+<p class="why">Why it matters: The weak market reflects investor caution over political and security risks, limiting capital flow to Pakistan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054461/political-uncertainty-weighs-as-psx-volume-dips" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:50 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/israeli-attack-on-palestine1798476059-0/israeli-attack-on-palestine1798476059-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Gaza death toll reaches 75,000 as nurse killed</h2>
+          <p class="sum">The Gaza Health Ministry reported that the death toll from Israel&#39;s war rose to 75,000 on Monday, after Israeli forces killed a nurse and a woman and injured three others. The nurse, Anwar Abu Rayala, was shot in the Sudaniya area northwest of Gaza City, while the woman, Iman al‑Ghandour, died after being shot in Khan Younis. The ministry said total injuries now total 176,810. Despite a ceasefire that began on October 10, 2025, Israel continues daily attacks, killing 1,850 Palestinians and injuring 6,659 in the latest period. The conflict has destroyed about 90% of Gaza’s infrastructure, with UN reconstruction costs estimated at $71.4 billion, and the International Court of Justice is hearing a genocide case against Israel.</p>
+<ul class="pts"><li>Deaths rise to 75,000</li><li>Injured total 176,810</li><li>Ceasefire in place since Oct 10, 2025</li><li>UN estimates $71.4 billion reconstruction cost</li></ul>
+<p class="why">Why it matters: The rising casualties and infrastructure loss intensify the humanitarian crisis and international legal scrutiny of Israel&#39;s actions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 4:34 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/29090806527a9ec.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Putin admits Russian missile entered Finnish airspace</h2>
+          <p class="sum">Finnish President Alexander Stubb said Russian President Vladimir Putin confirmed that a Russian cruise missile that was shot down over Finland on Dec 23 entered Finnish airspace because of a technical malfunction. Stubb demanded a full explanation and cooperation from Russia and informed NATO, the EU and other allies. He also briefed Ukrainian President Volodymyr Zelensky, who offered assistance. Finnish authorities had identified the downed object as a Russian missile, prompting diplomatic outrage across Europe. The incident highlights tensions over NATO borders and raises concerns about missile safety and regional security.</p>
+<ul class="pts"><li>Missile entered Finland on Dec 23 due to malfunction</li><li>Finland demanded full Russian account</li><li>NATO and EU condemned the incident</li><li>Zelensky offered help with investigation</li></ul>
+<p class="why">Why it matters: The breach underscores risks of accidental incursions near NATO borders, potentially escalating regional security tensions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054513/putin-admits-russian-missile-entered-finland" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:09 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/28105115a56cb85.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>Six Nations Warn of Sudan Escalation Near Ethiopia</h2>
+          <p class="sum">Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye said on Sunday they are worried about new fighting in Sudan near the Ethiopian border. They said the Sudanese army and the Rapid Support Forces (RSF) clashed after the RSF entered Sudan from Ethiopia. The six countries warned that the crossing of RSF fighters could raise the conflict and hurt Sudan&#39;s stability. They said they fully support Sudan&#39;s sovereignty, reject any attempts to weaken its institutions, and call on neighbours to secure borders and stop any cross‑border military support. They urged a Sudan‑led political settlement to keep the country united and stable.</p>
+<ul class="pts"><li>Six countries issued the joint warning on Sunday</li><li>RSF fighters entered Sudan from Ethiopia</li><li>Conflict has killed tens of thousands and displaced millions</li><li>They called for respecting Sudan&#39;s sovereignty</li></ul>
+<p class="why">Why it matters: The escalation could widen the war, threaten regional security and undermine efforts for a political solution in Sudan.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:00 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/29114050f4e8828.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Border Closures Cut Afghan Access to Life‑Saving Care</h2>
+          <div class="writer ui"><span class="av">M</span>Mukhtar A. Khan</div>
+          <p class="sum">The writer says Afghan families have lost their main route to medical treatment in Pakistan after the Torkham crossing was closed in October 2025 because of cross‑border clashes. An Afghan woman named Gulalai cannot get her diabetic father and kidney‑failure mother to hospitals in Peshawar, and attempts to get visas for treatment in India failed. The writer links the border shutdown to a broader health crisis: UNICEF funding for 546 primary facilities, 14 hospitals and 46 services ends on Jan 1 2027, and overall health aid for Afghanistan will fall from $200 million in 2025 to $150 million in 2027 and $100 million in 2028. Over 700 health facilities closed between 2025‑2026, cutting about 40% of the network, worsening care for women, children and rural people.</p>
+<ul class="pts"><li>Torkham closed since Oct 2025</li><li>UNICEF health funding ends Jan 1 2027</li><li>Aid drops from $200 m to $150 m by 2027</li><li>700+ facilities closed 2025‑2026</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054496/quiet-health-crisis" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:32 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/2911415849da4b2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Modi’s ambitions</h2>
+          <div class="writer ui"><span class="av">K</span>Khizar Niazi</div>
+          <p class="sum">PRIME Minister Narendra Modi is the longest serving PM of India after Jawaharlal Nehru and Indira Gandhi. He is a charismatic, populist leader, with a strong nationalist appeal, espoused by religion and an assertive vision of India’s place in the world. He nurtures grand ambitions to see India as a global power, with eyes eagerly set on the UNSC. Yet, his ambitious dreams remain elusive for a number of reasons: China and Pakistan, as well as India’s policy choices — strategic hedging between the US, Russia and China. Multi-alignment, being pursued by him, is a double-edged sword which cuts both ways. Non-alignment is moribund.</p>
+
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054497/modis-ambitions" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:32 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>Attack on Cuba</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that President Donald Trump’s claimed strike on Cuban military sites is an illegal overreach that breaches the UN Charter and lacks congressional approval. It says the attack contradicts America’s claim to defend freedom while undermining another nation’s sovereignty. The piece suggests the strike may be a distraction from other foreign policy failures and notes that both Democrats and Republicans condemn it. It places the action within a broader pattern of U.S. military interventions, arguing that such force‑first policies damage America’s global image.</p>
+<ul class="pts"><li>Trump said the strike occurred on Monday</li><li>No congressional approval was obtained</li><li>The attack violates the UN Charter</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054490/attack-on-cuba" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:32 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/272115121153efe.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>No shortcuts</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that President Asif Ali Zardari’s vow not to sign any deal against Karachi reflects the need for a constitutional, parliamentary solution to Sindh’s proposed division. It says a referendum cannot alter provincial borders because the law requires two‑thirds assembly consent, and a vote would not bind the government. The piece urges the ruling PML‑N to present a clear policy and the PPP to address Karachi’s service failures, suggesting real devolution is the best defence against new‑province demands.</p>
+<ul class="pts"><li>Zardari vowed not to sign against Karachi</li><li>Referendum cannot change provincial boundaries</li><li>PPP must fix Karachi’s service problems</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054491/no-shortcuts" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 11:18 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside class="side">
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Food Prices Rise in Pakistan as Wheat Costs Stay High</a><a href="#s2"><b>2</b>Oil Prices Edge Higher Amid Hormuz Shipping Attacks</a><a href="#s3"><b>3</b>Pakistan Stock Exchange Gains as Buying Interest Returns</a><a href="#s4"><b>4</b>SECP orders TRG to hold five overdue AGMs within 45 days</a><a href="#s5"><b>5</b>SECP mandates gender‑focused protection for 3.7 million microfinance borrowers</a><a href="#s6"><b>6</b>KP governor orders creation of Sugarcane Control Board</a><a href="#s7"><b>7</b>Sindh CM Orders Ghotki-Kandhkot Bridge Done by June 2027</a><a href="#s8"><b>8</b>BISP Gives 10 Million Women Digital Wallets</a><a href="#s9"><b>9</b>Pakistan Tracks US Strike on Cuba Amid Rising Tensions</a><a href="#s10"><b>10</b>Political uncertainty weighs as PSX volume dips</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>Gaza death toll reaches 75,000 as nurse killed</a><a href="#s12"><b>12</b>Putin admits Russian missile entered Finnish airspace</a><a href="#s13"><b>13</b>Six Nations Warn of Sudan Escalation Near Ethiopia</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Border Closures Cut Afghan Access to Life‑Saving Care</a><a href="#s15"><b>15</b>Modi’s ambitions</a><a href="#s16"><b>16</b>Attack on Cuba</a><a href="#s17"><b>17</b>No shortcuts</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>218</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 1:22 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+</div>
+<div class="wrap">
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<div class="scrim" onclick="past(false)"></div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+function past(open){document.body.classList.toggle('past-open',open)}
+addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+</body>
+</html>

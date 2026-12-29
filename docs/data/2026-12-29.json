@@ -1,0 +1,554 @@
+{
+  "date": "2026-12-29",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 218,
+    "unique": 175,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6489",
+    "book": 81,
+    "in_book": 78,
+    "chapter": "To make the Heart Tender (Ar-Riqaq)",
+    "text": "Narrated Abu Huraira: The Prophet (ﷺ) said, \"The truest poetic verse ever said by a poet, is: Indeed! Everything except Allah, is perishable.\"",
+    "url": "https://sunnah.com/bukhari:6489",
+    "reference": "Sahih al-Bukhari 6489",
+    "in_book_ref": "Book 81, Hadith 78"
+  },
+  "issb": {
+    "lecturette": {
+      "title": "If I become Prime Minister of Pakistan",
+      "fact": "About 26 million children in Pakistan are out of school today. Bringing them to school would be my first target.",
+      "fact_source": "Pakistan Institute of Education, 2026",
+      "talk": [
+        "If I became Prime Minister, I know I could not fix everything at once. So I would focus on three areas that I believe affect almost everything else.",
+        "The first would be education. About 26 million children in Pakistan are out of school, and bringing them into classrooms, with good teachers and technical skills for older students, would be my first target. The second would be an efficient and honest system, with digital government services and merit in every appointment, so people can get their work done without difficulty. The third would be a self-reliant economy, supporting exports, farmers and the IT sector, and building a fair tax system so we depend less on loans.",
+        "In the end, I would want to be judged by the systems I leave behind rather than by speeches. If schools, offices and the economy worked better after my time, I would feel I had done my duty."
+      ],
+      "number": 2,
+      "total": 20
+    },
+    "gd": {
+      "title": "Challenges faced by youth",
+      "fact": "Pakistan's population is over 257 million in 2026, and nearly two-thirds of people are under the age of 30.",
+      "fact_source": "UNDP Pakistan, 2026",
+      "talk": [
+        "I think this topic matters for all of us, because most Pakistanis are young. Nearly two-thirds of our population is under thirty, so whatever young people face today will shape the country for the next twenty years.",
+        "In my view, the biggest challenge is the gap between education and jobs. Many young people have degrees but not the practical skills employers are looking for. Career guidance is also missing in most schools, so students often choose subjects by pressure or trend rather than ability. And while phones give us a lot of knowledge, managing our time and focus has become a real challenge too.",
+        "Some say young people only complain. I see it differently. When young Pakistanis get a fair chance, at home or abroad, they do very well. If we link education with real skills and give proper guidance, this young population can become Pakistan's biggest strength."
+      ],
+      "number": 2,
+      "total": 26
+    }
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 9,
+      "headline": "Food Prices Rise in Pakistan as Wheat Costs Stay High",
+      "summary": "In 2026 Pakistani consumers faced higher food costs despite a 4.3% rise in wheat production to 29.61 million tonnes and ongoing grain imports. A 20 kg wheat flour bag now costs Rs2,520‑4,000, up from Rs1,810‑2,773 at the start of the year, and the 10 kg wheat price jumped to Rs1,611 from Rs1,092. Beef with bones and mutton also rose, reaching Rs1,000‑1,600 and Rs1,800‑3,000 per kilogram respectively. Cooking oil and ghee prices increased, pushing overall food inflation to about 9.6% in November, while sugar fell. The State Bank raised its policy rate to 12% to curb inflation, but freight costs stayed high and wheat procurement delays left private buyers in control of the crop.",
+      "points": [
+        "Wheat production up 4.3% to 29.61 million tonnes",
+        "Food inflation about 9.6% in November",
+        "Policy rate increased to 12%",
+        "Wheat flour bag price now Rs2,520‑4,000"
+      ],
+      "why": "Why it matters: Higher food prices strain household budgets and signal persistent inflation pressures in Pakistan.",
+      "image": "https://i.dawn.com/large/2026/04/1805154230c057b.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054468/costly-food-squeezes-pakistani-consumers-in-2026"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Aamir Shafaat Khan",
+      "published": "2026-12-29T03:11:26+00:00",
+      "time": "8:11 AM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 8,
+      "headline": "Oil Prices Edge Higher Amid Hormuz Shipping Attacks",
+      "summary": "Oil prices rose slightly in early Asian trading on Tuesday as attacks on two tankers in the Strait of Hormuz kept supply worries alive after a brief boost from U.S. airstrikes on Cuba faded. Brent crude was up 41 cents to $90.56 a barrel and U.S. WTI rose 44 cents to $80.33. Analysts said the market remains focused on unresolved conflicts involving Iran and other oil producers, while the U.S. strikes on Cuba did not significantly shift sentiment. Iran has refused talks without lifted sanctions, and U.S. strategic petroleum reserves fell to a record low of 255.7 million barrels, adding to the tight supply backdrop.",
+      "points": [
+        "Brent at $90.56 per barrel",
+        "Two tankers hit near Oman",
+        "U.S. strategic reserves at 255.7 million barrels",
+        "Iran refuses talks without sanction lift"
+      ],
+      "why": "Why it matters: Ongoing geopolitical tensions keep oil markets volatile, affecting global energy costs.",
+      "image": "https://i.tribune.com.pk/media/images/iol1791924456-0/iol1791924456-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647960/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455779/oil-edges-up-as-hormuz-attacks-stoke-supply-concern"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-29T03:44:30+00:00",
+      "time": "8:44 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Pakistan Stock Exchange Gains as Buying Interest Returns",
+      "summary": "The Pakistan Stock Exchange saw buying interest on Tuesday, with the KSE‑100 index rising 1,074 points to 167,813.34, a 0.64% gain. Investors bought shares in autos, cement, banks, oil‑marketing companies and refineries, lifting stocks like ARL, PRL, PSO, MCB, MEBL and UBL. Analysts expect a range‑bound market amid geopolitical tensions, domestic political uncertainty and lack of fresh triggers. The rise follows a previous week’s decline when oil, gas and banking stocks fell. Global Asian markets also edged higher after the U.S. strike on Cuba did not provoke retaliation, while investors await the Federal Reserve’s minutes on upcoming rate policy.",
+      "points": [
+        "KSE‑100 up 1,074 points to 167,813.34",
+        "Buying in autos, cement, banks, OMCs, refineries",
+        "Analysts see cautious, range‑bound market",
+        "Global Asian markets rise after Cuba strike"
+      ],
+      "why": "Why it matters: Strengthening equity markets signal investor confidence despite regional uncertainties, influencing capital flows in Pakistan.",
+      "image": "https://i.brecorder.com/large/2026/12/29100948049def4.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455797/psx-buying-at-equities-kse-100-up-nearly-1100-points"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-29T06:44:31+00:00",
+      "time": "11:44 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "SECP orders TRG to hold five overdue AGMs within 45 days",
+      "summary": "The Securities and Exchange Commission of Pakistan told TRG Pakistan Ltd and its board to hold five missed Annual General Meetings for the years 2022 to 2026 within 45 days. The company’s last AGM was on 28 October 2021 and a 2022 meeting was delayed after a court restraining order, which was later withdrawn in July 2025. Because the AGMs have not been held, the financial statements for 2022‑2025 are still unapproved. SECP required weekly progress reports and the submission of notices, attendance lists, minutes and resolutions within seven days of each meeting, and may issue further orders.",
+      "points": [
+        "Five AGMs for 2022‑2026 must be held within 45 days",
+        "Last AGM was on 28 Oct 2021",
+        "Weekly progress reports required by SECP"
+      ],
+      "why": "Why it matters: Delayed AGMs prevent shareholders from reviewing and approving the company’s financial results, harming corporate governance.",
+      "image": "https://i.brecorder.com/large/2026/06/0611484061f0250.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054464/secp-directs-trg-pakistan-ltd-to-hold-overdue-agms"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455716/secp-directs-trg-to-hold-overdue-agms-within-45-days"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-29T02:56:06+00:00",
+      "time": "7:56 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "SECP mandates gender‑focused protection for 3.7 million microfinance borrowers",
+      "summary": "The Securities and Exchange Commission of Pakistan issued Circular No. 30 of 2026, requiring all non‑bank microfinance companies to protect borrowers from harassment, coercive recovery, gender bias and irresponsible lending. The rules cover more than 3.7 million borrowers, 82 % of whom are women, and ban abusive language, physical force, sexual harassment and public humiliation during loan collection. Companies must offer flexible repayment options, gender‑balanced loan approval monitoring, and clear, local‑language loan documents. Non‑compliance can lead to fines or licence cancellation, and staff training on consumer protection must be tied to annual performance reviews.",
+      "points": [
+        "Applies to over 3.7 million borrowers, 82% women",
+        "Prohibits abusive recovery practices and gender discrimination",
+        "Penalties include fines or licence cancellation"
+      ],
+      "why": "Why it matters: Strengthening consumer protection safeguards vulnerable borrowers, especially women, and promotes fair lending practices.",
+      "image": "https://i.brecorder.com/large/2025/02/210212174784ab2.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455802/secp-enhances-protection-for-3mn-women-microfinance-borrowers"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-29T07:44:43+00:00",
+      "time": "12:44 PM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "KP governor orders creation of Sugarcane Control Board",
+      "summary": "Khyber Pakhtunkhwa Governor Faisal Karim Kundi directed officials to immediately set up a Sugarcane Control Board, enforce the federally fixed support price of Rs 425 per 40 kg, and ensure timely payments to farmers. The order was given at a meeting on sugarcane growers’ issues in Dera Ismail Khan, attended by provincial advisers, assembly members and senior food‑department officials. The governor also banned unauthorized roadside buying points and warned that any exploitation of growers would not be tolerated. The measures aim to protect farmers from price manipulation and payment delays.",
+      "points": [
+        "Support price fixed at Rs 425 per 40 kg",
+        "Board to be formed immediately",
+        "Ban on unauthorised roadside purchases"
+      ],
+      "why": "Why it matters: Prompt implementation protects sugarcane farmers from exploitation and ensures they receive fair, timely compensation.",
+      "image": "https://i.dawn.com/large/2026/10/12183801c136a58.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054441/kp-governor-kundi-orders-formation-of-sugarcane-control-board"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647953/kundi-orders-sugarcane-rate-compliance"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Bureau Report",
+      "published": "2026-12-29T05:04:08+00:00",
+      "time": "10:04 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "Sindh CM Orders Ghotki-Kandhkot Bridge Done by June 2027",
+      "summary": "Sindh Chief Minister Syed Murad Ali Shah told the Works and Services Department and the contractor to speed up the Ghotki‑Kandhkot Bridge project and finish it by June 30, 2027. He visited the site, heard a briefing on physical and financial progress, and warned that further delays would not be accepted. The bridge and its approach roads cost about Rs32 billion under a PPP model. So far the overall work is 59.37% complete, the main bridge 34.78%, and financial spending is 65.20% of the revised Rs24.94 billion cost. The CM ordered faster work during the low‑water season to close the gap before the 2026 flood period ends.",
+      "points": [
+        "Project cost Rs32 billion under PPP",
+        "Overall physical progress 59.37%",
+        "Main bridge 34.78% complete"
+      ],
+      "why": "Why it matters: The bridge will improve trade and connectivity in northern Sindh, boosting the regional economy.",
+      "image": "https://i.dawn.com/large/2026/12/29095911d24fc35.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054391/sindh-cm-murad-orders-completion-of-ghotki-kandhkot-bridge-by-june-2027"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-29T04:59:46+00:00",
+      "time": "9:59 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "BISP Gives 10 Million Women Digital Wallets",
+      "summary": "The Benazir Income Support Programme has opened digital wallet accounts for 10 million women beneficiaries, said BISP Chairperson Senator Rubina Khalid. The wallets let women receive cash assistance anytime and anywhere, removing the need for fixed payment centres. Free SIM cards are provided, and the programme warns against paying anyone for the service, promising legal action for fraud. Khalid said the aid supports women’s economic empowerment and, according to a World Bank study, each rupee spent creates Rs2.43 in economic activity, countering claims that the programme burdens the economy.",
+      "points": [
+        "10 million women now have digital wallets",
+        "Free SIM cards supplied by BISP",
+        "World Bank says each rupee spent generates Rs2.43"
+      ],
+      "why": "Why it matters: Digital wallets increase financial inclusion for women and stimulate local economies across Pakistan.",
+      "image": "https://i.dawn.com/large/2026/06/0817023563f09e8.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054515/bisp-enables-10m-women-to-get-digital-wallet-accounts"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054528/bisp-enables-10m-women-to-get-digital-wallet-accounts-says-chairman"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Amin Ahmed",
+      "published": "2026-12-29T03:13:22+00:00",
+      "time": "8:13 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 6,
+      "headline": "Pakistan Tracks US Strike on Cuba Amid Rising Tensions",
+      "summary": "Pakistan’s foreign office said it is closely monitoring the situation after the United States bombed a naval shipyard in Havana. The strike, ordered by President Donald Trump, was justified as a response to a Cuban drone programme and involved 32 bombs, injuring one person. Cuban President Miguel Díaz‑Canel vowed not to surrender and rallied citizens outside the US embassy. Russia and China called for an emergency UN Security Council meeting, condemning the attack as the first direct US military action against Cuba since 1961. Pakistan’s comment reflects its interest in regional stability amid broader US‑Cuba tensions.",
+      "points": [
+        "US dropped 32 bombs on Havana shipyard",
+        "Cuban president vows no surrender",
+        "Russia and China seek UN emergency meeting"
+      ],
+      "why": "Why it matters: The strike raises the risk of wider conflict and draws international condemnation, affecting global security dynamics.",
+      "image": "https://i.dawn.com/large/2026/12/2911041779b1871.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054537/pakistan-monitors-developments-in-cuba-as-havana-remains-defiant-despite-threats-of-further-us-attacks"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ameer Hamza, AFP",
+      "published": "2026-12-29T06:57:42+00:00",
+      "time": "11:57 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Political uncertainty weighs as PSX volume dips",
+      "summary": "Investor sentiment stayed low on Monday as the Pakistan Stock Exchange index fell below 167,000 amid regional security worries and a debate over creating new provinces. The KSE-100 moved between 167,556 and 166,605 before closing at 166,739, down 0.29%. Trading volume dropped 21% to 238 million shares and turnover fell 25% to Rs 8.27 billion, the lowest value since March 2024. Positive contributors like MCB Bank added 173 points, while oil and gas stocks pulled the index down 253 points. Analysts said the market lacked fresh triggers and remained cautious ahead of year‑end positioning.",
+      "points": [
+        "Index closed at 166,739, down 0.29%",
+        "Volume fell 21% to 238 million shares",
+        "Turnover dropped 25% to Rs 8.27 billion",
+        "Debate on new provinces added political uncertainty"
+      ],
+      "why": "Why it matters: The weak market reflects investor caution over political and security risks, limiting capital flow to Pakistan.",
+      "image": "https://i.dawn.com/large/2026/04/050846012869c0f.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054461/political-uncertainty-weighs-as-psx-volume-dips"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Muhammad Kashif",
+      "published": "2026-12-29T02:50:53+00:00",
+      "time": "7:50 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Gaza death toll reaches 75,000 as nurse killed",
+      "summary": "The Gaza Health Ministry reported that the death toll from Israel's war rose to 75,000 on Monday, after Israeli forces killed a nurse and a woman and injured three others. The nurse, Anwar Abu Rayala, was shot in the Sudaniya area northwest of Gaza City, while the woman, Iman al‑Ghandour, died after being shot in Khan Younis. The ministry said total injuries now total 176,810. Despite a ceasefire that began on October 10, 2025, Israel continues daily attacks, killing 1,850 Palestinians and injuring 6,659 in the latest period. The conflict has destroyed about 90% of Gaza’s infrastructure, with UN reconstruction costs estimated at $71.4 billion, and the International Court of Justice is hearing a genocide case against Israel.",
+      "points": [
+        "Deaths rise to 75,000",
+        "Injured total 176,810",
+        "Ceasefire in place since Oct 10, 2025",
+        "UN estimates $71.4 billion reconstruction cost"
+      ],
+      "why": "Why it matters: The rising casualties and infrastructure loss intensify the humanitarian crisis and international legal scrutiny of Israel's actions.",
+      "image": "https://i.tribune.com.pk/media/images/israeli-attack-on-palestine1798476059-0/israeli-attack-on-palestine1798476059-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647848/gaza-death-toll-hits-75000-as-israeli-forces-kill-palestinian-nurse"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-28T11:34:09+00:00",
+      "time": "4:34 PM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Putin admits Russian missile entered Finnish airspace",
+      "summary": "Finnish President Alexander Stubb said Russian President Vladimir Putin confirmed that a Russian cruise missile that was shot down over Finland on Dec 23 entered Finnish airspace because of a technical malfunction. Stubb demanded a full explanation and cooperation from Russia and informed NATO, the EU and other allies. He also briefed Ukrainian President Volodymyr Zelensky, who offered assistance. Finnish authorities had identified the downed object as a Russian missile, prompting diplomatic outrage across Europe. The incident highlights tensions over NATO borders and raises concerns about missile safety and regional security.",
+      "points": [
+        "Missile entered Finland on Dec 23 due to malfunction",
+        "Finland demanded full Russian account",
+        "NATO and EU condemned the incident",
+        "Zelensky offered help with investigation"
+      ],
+      "why": "Why it matters: The breach underscores risks of accidental incursions near NATO borders, potentially escalating regional security tensions.",
+      "image": "https://i.dawn.com/large/2026/12/29090806527a9ec.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054513/putin-admits-russian-missile-entered-finland"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-29T04:09:31+00:00",
+      "time": "9:09 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Six Nations Warn of Sudan Escalation Near Ethiopia",
+      "summary": "Pakistan, Egypt, Kuwait, Qatar, Saudi Arabia and Turkiye said on Sunday they are worried about new fighting in Sudan near the Ethiopian border. They said the Sudanese army and the Rapid Support Forces (RSF) clashed after the RSF entered Sudan from Ethiopia. The six countries warned that the crossing of RSF fighters could raise the conflict and hurt Sudan's stability. They said they fully support Sudan's sovereignty, reject any attempts to weaken its institutions, and call on neighbours to secure borders and stop any cross‑border military support. They urged a Sudan‑led political settlement to keep the country united and stable.",
+      "points": [
+        "Six countries issued the joint warning on Sunday",
+        "RSF fighters entered Sudan from Ethiopia",
+        "Conflict has killed tens of thousands and displaced millions",
+        "They called for respecting Sudan's sovereignty"
+      ],
+      "why": "Why it matters: The escalation could widen the war, threaten regional security and undermine efforts for a political solution in Sudan.",
+      "image": "https://i.dawn.com/large/2026/12/28105115a56cb85.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054338/pakistan-5-other-countries-raise-alarm-at-military-escalation-in-sudan-near-ethiopian-border"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-28T06:00:52+00:00",
+      "time": "11:00 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Border Closures Cut Afghan Access to Life‑Saving Care",
+      "summary": "The writer says Afghan families have lost their main route to medical treatment in Pakistan after the Torkham crossing was closed in October 2025 because of cross‑border clashes. An Afghan woman named Gulalai cannot get her diabetic father and kidney‑failure mother to hospitals in Peshawar, and attempts to get visas for treatment in India failed. The writer links the border shutdown to a broader health crisis: UNICEF funding for 546 primary facilities, 14 hospitals and 46 services ends on Jan 1 2027, and overall health aid for Afghanistan will fall from $200 million in 2025 to $150 million in 2027 and $100 million in 2028. Over 700 health facilities closed between 2025‑2026, cutting about 40% of the network, worsening care for women, children and rural people.",
+      "points": [
+        "Torkham closed since Oct 2025",
+        "UNICEF health funding ends Jan 1 2027",
+        "Aid drops from $200 m to $150 m by 2027",
+        "700+ facilities closed 2025‑2026"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/29114050f4e8828.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054496/quiet-health-crisis"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Mukhtar A. Khan",
+      "published": "2026-12-29T01:32:49+00:00",
+      "time": "6:32 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Modi’s ambitions",
+      "summary": "PRIME Minister Narendra Modi is the longest serving PM of India after Jawaharlal Nehru and Indira Gandhi. He is a charismatic, populist leader, with a strong nationalist appeal, espoused by religion and an assertive vision of India’s place in the world. He nurtures grand ambitions to see India as a global power, with eyes eagerly set on the UNSC. Yet, his ambitious dreams remain elusive for a number of reasons: China and Pakistan, as well as India’s policy choices — strategic hedging between the US, Russia and China. Multi-alignment, being pursued by him, is a double-edged sword which cuts both ways. Non-alignment is moribund.",
+      "points": [],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/2911415849da4b2.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054497/modis-ambitions"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khizar Niazi",
+      "published": "2026-12-29T01:32:49+00:00",
+      "time": "6:32 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Attack on Cuba",
+      "summary": "The editorial argues that President Donald Trump’s claimed strike on Cuban military sites is an illegal overreach that breaches the UN Charter and lacks congressional approval. It says the attack contradicts America’s claim to defend freedom while undermining another nation’s sovereignty. The piece suggests the strike may be a distraction from other foreign policy failures and notes that both Democrats and Republicans condemn it. It places the action within a broader pattern of U.S. military interventions, arguing that such force‑first policies damage America’s global image.",
+      "points": [
+        "Trump said the strike occurred on Monday",
+        "No congressional approval was obtained",
+        "The attack violates the UN Charter"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054490/attack-on-cuba"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-29T01:32:49+00:00",
+      "time": "6:32 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "No shortcuts",
+      "summary": "The editorial argues that President Asif Ali Zardari’s vow not to sign any deal against Karachi reflects the need for a constitutional, parliamentary solution to Sindh’s proposed division. It says a referendum cannot alter provincial borders because the law requires two‑thirds assembly consent, and a vote would not bind the government. The piece urges the ruling PML‑N to present a clear policy and the PPP to address Karachi’s service failures, suggesting real devolution is the best defence against new‑province demands.",
+      "points": [
+        "Zardari vowed not to sign against Karachi",
+        "Referendum cannot change provincial boundaries",
+        "PPP must fix Karachi’s service problems"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/272115121153efe.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054491/no-shortcuts"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-29T06:18:30+00:00",
+      "time": "11:18 AM",
+      "n": 17
+    }
+  ]
+}
