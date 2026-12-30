@@ -1,0 +1,607 @@
+{
+  "date": "2026-12-30",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 214,
+    "unique": 165,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6067",
+    "book": 78,
+    "in_book": 97,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated `Aisha: The Prophet (ﷺ) said, \"I do not think that so-and-so and so-and-so know anything of our religion.\" (And Al-Laith said, \"These two persons were among the hypocrites).\"",
+    "url": "https://sunnah.com/bukhari:6067",
+    "reference": "Sahih al-Bukhari 6067",
+    "in_book_ref": "Book 78, Hadith 97"
+  },
+  "issb": {
+    "lecturette": {
+      "title": "Can online friends become real friends?",
+      "fact": "Scientist Robin Dunbar found that a person can keep only about 150 stable relationships, and only around five very close friends.",
+      "fact_source": "Robin Dunbar, Oxford University",
+      "talk": [
+        "I think online friends can become real friends, but it takes time. The way I see it, friendship depends on trust, and trust is built gradually, online or offline.",
+        "Online platforms can connect people with shared interests, like studies, sports or work, even across cities and countries. Over time, if two people are honest with each other and support each other in real situations, the friendship can become very genuine. It is still wise to be careful, because online we cannot always know a person fully at first. Interestingly, the scientist Robin Dunbar found that most people can keep around 150 stable relationships, and only about five very close friends.",
+        "So in my view, where we meet someone matters less than who they are. If we choose carefully and stay sincere, some online friendships can become lifelong ones."
+      ],
+      "number": 3,
+      "total": 20
+    },
+    "gd": {
+      "title": "Women's rights, gender equality and women's empowerment",
+      "fact": "Pakistan ranked 148th out of 148 countries in the Global Gender Gap Report 2025, and women are only about 23 percent of the labour force.",
+      "fact_source": "World Economic Forum, Global Gender Gap Report 2025; World Bank",
+      "talk": [
+        "I see this as a practical question for the whole country. If half of our population cannot study, work or move safely, Pakistan loses a huge amount of talent. Empowering women simply makes the nation stronger.",
+        "Islam gave women the right to education, property, inheritance and work fourteen centuries ago, and Hazrat Khadija (RA) was a successful businesswoman. Today, though, Pakistan ranked 148th out of 148 countries in the Global Gender Gap Report 2025, and women make up only about 23 percent of the labour force. I think the first step is education for girls, and the next is safe transport, safe workplaces and fair pay.",
+        "Some worry that empowerment means copying another culture. I don't think it does. We can give women their full rights within our own values. Pakistan has already produced leaders like Fatima Jinnah and Benazir Bhutto, and with equal opportunity many more women can contribute."
+      ],
+      "number": 3,
+      "total": 26
+    }
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "Security forces kill six terrorists in Balochistan and K-P",
+      "summary": "Security forces killed six militants from the groups Fitna al‑Hindustan and Fitna al‑Khawarij in separate operations on Wednesday. In Balochistan, three Fitna al‑Hindustan fighters were killed in an intelligence‑based raid in Chandia, Sibi district, part of the Radd‑ul‑Fitna‑3 campaign, and a large weapons cache was seized. In Khyber‑Pakhtunkhwa, three Fitna al‑Khawarij (TTP) members were killed in an operation in Pandi Khel, Dera Ismail Khan, under the Azm‑e‑Istehkam drive. Officials said the attacks show a continued push to eliminate terrorism in both provinces.",
+      "points": [
+        "3 militants killed in Chandia, Sibi district",
+        "3 militants killed in Pandi Khel, Dera Ismail Khan",
+        "Weapons cache recovered in Balochistan operation"
+      ],
+      "why": "Why it matters: The killings demonstrate Pakistan's intensified effort to dismantle terrorist networks linked to India and the TTP, aiming to improve security in volatile regions.",
+      "image": "https://i.tribune.com.pk/media/images/wana-security-forces1784424110-0/wana-security-forces1784424110-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648102/security-forces-kill-six-terrorists-in-separate-operations-in-balochistan-k-p-security-sources"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697007-security-forces-kill-six-india-backed-terrorists-in-balochistan-kp-operations-sources"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054605/terrorist-hideouts-destroyed-in-lakki-search-operation"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "Khalid Mehmood",
+      "published": "2026-12-30T07:00:00+00:00",
+      "time": "12:00 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 8,
+      "headline": "Pakistan urges restraint as UN debates US strikes on Cuba",
+      "summary": "Pakistan called for “utmost restraint” during a United Nations Security Council emergency meeting on Tuesday about recent US strikes on Cuba. The US, under President Trump, said it hit a naval shipyard in Havana, accusing Cuba’s drone program of threatening US security. Cuba responded by cutting diplomatic ties with Washington and protesting outside the US embassy. Russia and China, who requested the meeting, condemned the US action and warned of wider regional fallout. Pakistan’s UN ambassador Syed Haider Shah urged dialogue and diplomatic channels, echoing the UN Secretary‑General’s plea to avoid further military escalation.",
+      "points": [
+        "US struck a naval shipyard in Havana",
+        "Pakistan urged restraint at UN Security Council",
+        "Russia and China condemned US action"
+      ],
+      "why": "Why it matters: Pakistan’s stance highlights the push for diplomatic solutions and reflects broader concerns about escalating US‑Cuba tensions affecting regional stability.",
+      "image": "https://i.dawn.com/large/2026/12/29213945ab851ac.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648063/us-takes-heat-at-unsc-over-strikes-on-cuba"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648096/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648070/trump-faces-scrutiny-over-cuba-strikes"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 5,
+      "writer": "News Desk, AFP",
+      "published": "2026-12-30T05:45:08+00:00",
+      "time": "10:45 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Saudi cabinet approves draft Pakistan‑GCC free trade agreement",
+      "summary": "Saudi Arabia’s cabinet approved the signing of a draft free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council, moving the pact toward finalisation. The Special Investment Facilitation Council said the agreement will give Pakistani products preferential access to GCC markets, especially textiles, agriculture and pharmaceuticals, and aims to boost exports, attract investment and create regional supply chains. In 2026, Pakistan exported about $687 million to Saudi Arabia but imported $4.06 billion, creating a $3.37 billion trade deficit. The FTA is seen as a step to balance trade and deepen economic ties with the Gulf region.",
+      "points": [
+        "Saudi cabinet approved draft Pakistan‑GCC FTA",
+        "Pakistan’s 2026 exports to Saudi Arabia $687 million",
+        "Trade deficit with Saudi Arabia about $3.37 billion"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2024/05/66369eda2e6ee.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455992/saudi-arabia-authorises-signing-of-pakistan-gcc-free-trade-agreement"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-30T05:43:17+00:00",
+      "time": "10:43 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Power tariff cut to Rs25.20 per unit from 2027",
+      "summary": "Prime Minister Shehbaz Sharif announced on Tuesday a new electricity tariff of Rs25.20 per unit for large, medium and small industries, effective 1 January 2027. The rate is almost half the current Rs36.82 and down from Rs49.19 when his government took office in 2024. He said the cut fulfills a long‑standing demand of manufacturers and will lower production costs, boost exports and create jobs. The PM thanked the deputy prime minister, defence chief and other ministers for helping design the package and urged factories to adopt new technology, run extra shifts and invest profits in workers and research. The move is presented as a milestone for export‑led growth and economic revival.",
+      "points": [
+        "Tariff falls to Rs25.20/kWh from Jan 1 2027",
+        "Previous rate was Rs36.82, 49.19 in 2024",
+        "PM urges tech upgrades and extra shifts",
+        "Bill recovery claimed at 98%"
+      ],
+      "why": "Why it matters: Lower electricity costs aim to make Pakistani manufacturers more competitive and spur job creation.",
+      "image": "https://i.dawn.com/large/2026/12/30030610bc4c0db.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054727/industrialists-laud-tariff-cut-as-power-package-announced"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Syed Irfan Raza",
+      "published": "2026-12-30T04:59:53+00:00",
+      "time": "9:59 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Climate & Weather",
+      "importance": 7,
+      "headline": "Punjab EPA demolishes 1,607 brick kilns in 2026",
+      "summary": "The Punjab Environmental Protection Agency reported on Tuesday that it demolished 1,607 brick kilns during 2026 as part of its anti‑smog campaign. The agency carried out 100,540 inspections, sealed 1,480 units, filed 1,461 FIRs and imposed fines of Rs239 million. The drive targets conventional kilns that violate the 2023 Smog Prevention Rules and pushes for the adoption of induced‑draught zigzag technology, which cuts fuel use and emissions. EPA Secretary Silwat Saeed said enforcement must continue year‑round to improve air quality, noting the total demolished kilns have reached 4,363 over the last three years.",
+      "points": [
+        "1,607 kilns demolished in 2026",
+        "100,540 inspections conducted",
+        "Fines total Rs239 million",
+        "Cumulative demolitions 4,363 over three years"
+      ],
+      "why": "Why it matters: Removing polluting kilns reduces air pollution and health risks, supporting cleaner air in Punjab.",
+      "image": "https://i.dawn.com/large/2026/08/250903451113f0f.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054635/punjab-environmental-protection-agency-demolished-1607-brick-kilns-in-2026"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648084/1607-brick-kilns-demolished-this-year"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Our Staff Reporter",
+      "published": "2026-12-30T05:10:53+00:00",
+      "time": "10:10 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 7,
+      "headline": "Pakistan forms task force to combat AI‑driven cyber attacks",
+      "summary": "Pakistan's IT ministry announced on Wednesday the creation of a new cybersecurity task force, chaired by the IT minister, to counter rising AI‑enabled cyber threats. The task force will oversee a three‑tier ecosystem comprising the National Security Operations Centre, sectoral CERTs and organisational SOCs, enabling continuous monitoring and coordinated response for critical infrastructure and the financial sector. It includes senior officials from the cabinet, State Bank, PVARA, PTA, National CERT and the defence ministry. The first meeting is set for 30 December 2026. The move follows recent reports of bank and digital wallet disruptions and aims to protect the country's digital economy.",
+      "points": [
+        "Task force chaired by IT minister",
+        "Three‑tier ecosystem: NSOC, CERTs, SOCs",
+        "First meeting on 30 Dec 2026",
+        "Includes State Bank governor and defence rep"
+      ],
+      "why": "Why it matters: Strengthening cyber defenses safeguards financial services and national digital infrastructure against faster, AI‑powered attacks.",
+      "image": "https://i.dawn.com/large/2026/11/07002505635e294.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40455987/after-banking-disruptions-pakistan-sets-up-task-force-to-fight-ai-attacks"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456004/sbp-says-deposits-safe-amid-cyberattack-surge"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648103/pm-shehbaz-forms-cybersecurity-task-force-amid-rising-ai-enabled-cyber-threats"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 5,
+      "writer": "BR Web Desk",
+      "published": "2026-12-30T07:20:38+00:00",
+      "time": "12:20 PM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "ARDC vows to restore peace in KP terrorism-hit districts",
+      "summary": "The Area Representative and Development Council (ARDC) held its first meeting on Tuesday, chaired by Engineer Shaukatullah, to tackle terrorism and boost development in 12 districts of Khyber Pakhtunkhwa where about 70% of Pakistan's terrorist incidents occur. Attendees included senior officials such as Vice Chairman Malik Khan Marjan and Additional Chief Secretary Muhammad Yahya Akhunzada. The council pledged to unite all stakeholders, improve governance, enforce accountability, and accelerate public‑service delivery. It will keep meeting until terrorism is eliminated, and will act against any government employee who neglects duties. Representatives also presented local development proposals for discussion.",
+      "points": [
+        "12 districts account for ~70% of terrorist incidents",
+        "First ARDC meeting held on Tuesday",
+        "Council aims to eliminate terrorism and improve governance"
+      ],
+      "why": "Why it matters: Coordinated action in the most violence‑prone districts could reduce attacks and improve public services in Khyber Pakhtunkhwa.",
+      "image": "https://i.dawn.com/large/2026/11/11180958dbf9aa4.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054609/ardc-vows-to-restore-peace-in-terrorism-hit-districts-in-kp"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Bureau Report",
+      "published": "2026-12-30T04:56:38+00:00",
+      "time": "9:56 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "PPP seeks input on empowered local government and finance commission",
+      "summary": "The ruling Pakistan Peoples Party (PPP) in Sindh is intensifying talks with other parties to design an empowered local government system and reactivate the Provincial Finance Commission (PFC). After a meeting chaired by Bilawal Bhutto‑Zardari, the party directed the Sindh government to strengthen local councils and allocate financial resources more fairly. Senior leaders, including Nasir Hussain Shah, are contacting nationalist and other parties for proposals before formal engagement. Jamaat‑i‑Islami Karachi also responded, urging genuine devolution of powers and resources to Karachi as an empowered megacity, with full control over civic agencies. The effort aims to address calls for new provinces and improve local governance.",
+      "points": [
+        "PPP plans to reactivate Provincial Finance Commission",
+        "Bilawal Bhutto‑Zardari leads consultation drive",
+        "Jamaat‑i‑Islami seeks empowered megacity status for Karachi"
+      ],
+      "why": "Why it matters: Strengthening local government and finance distribution could reshape power dynamics and address long‑standing governance issues in Sindh.",
+      "image": "https://i.dawn.com/large/2023/04/19085329f4eec05.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054656/ppp-intensifies-consultations-with-parties-on-devolution-of-powers"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054713/devolve-not-divide"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Imran Ayub",
+      "published": "2026-12-30T04:36:07+00:00",
+      "time": "9:36 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "State Bank governor sees modest growth, warns of investment gap",
+      "summary": "State Bank of Pakistan Governor Jameel Ahmed expressed cautious optimism, projecting about 4% economic growth this year after a 3.7% rebound from a contraction. He highlighted a sharp fall in the current‑account deficit to $400 million and remittances near $45 billion, supporting the modest expansion. However, Ahmed warned that to achieve sustained 6% growth, Pakistan must raise investment from 14.4% of GDP to over 20%, improve the business climate, and shift from consumption to manufacturing and exports. He noted rising imports will outpace export growth, and reliance on remittances cannot fund higher growth long‑term.",
+      "points": [
+        "Gov. projects ~4% growth this year",
+        "Current‑account deficit fell to $400 million",
+        "Investment at 14.4% of GDP, needs >20%"
+      ],
+      "why": "Why it matters: Without higher investment and a better business environment, Pakistan may struggle to sustain the growth needed for job creation and economic stability.",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054708/economic-optimism"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-30T05:05:40+00:00",
+      "time": "10:05 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistan Faces IMF Exit Without Deep Reforms",
+      "summary": "Pakistan’s economy has steadied under an IMF programme that ends in October 2027, but the country still lacks fundamental reforms. Export growth is hampered by low productivity, costly energy, high taxes, policy uncertainty and an uncompetitive exchange rate, leaving foreign‑exchange earnings weak. While the IMF’s numeric targets can be met by raising taxes or cutting development spending, structural problems such as circular debt and energy costs remain. Without addressing these issues, Pakistan may need another IMF programme to attract external financing, and walking away could leave it still dependent on the Fund for stability and borrowing.",
+      "points": [
+        "IMF programme expires October 2027",
+        "Exports constrained by low productivity and high energy costs",
+        "Tax‑to‑GDP ratio could rise by squeezing existing taxpayers",
+        "Growth of 5‑6% may not prevent balance‑of‑payments crisis"
+      ],
+      "why": "Why it matters: Continued reliance on the IMF could limit Pakistan’s economic independence and affect regional financial stability.",
+      "image": "https://i.dawn.com/large/2025/09/68d0ad88b3c24.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054712/graduating-from-the-imf"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ehsan Malik",
+      "published": "2026-12-30T05:10:38+00:00",
+      "time": "10:10 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Trump Announces 1,400‑Prisoner Swap Between Russia and Ukraine",
+      "summary": "U.S. President Donald Trump said Russia and Ukraine will exchange 1,400 prisoners of war in Belarus on December 30‑31, calling it the war’s largest swap. The deal, negotiated by his team in Abu Dhabi, aims to return the detainees home before the New Year. Trump also announced a New Year ceasefire starting at 12:01 a.m. Moscow time on December 31 and thanked Belarusian President Alexander Lukashenko, Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy for their roles. The announcement came as Zelensky warned of a possible Russian missile attack before the truce.",
+      "points": [
+        "1,400 prisoners to be exchanged",
+        "Swap scheduled for Dec 30‑31 in Belarus",
+        "New Year ceasefire to begin Dec 31, 12:01 am Moscow time",
+        "Zelensky warned of imminent Russian missile attack"
+      ],
+      "why": "Why it matters: The exchange could ease humanitarian suffering and test diplomatic efforts amid ongoing conflict.",
+      "image": "https://i.tribune.com.pk/media/images/image-21798561079-0/image-21798561079-0.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054696/trump-says-russia-ukraine-to-swap-1400-prisoners"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648018/trump-says-russia-ukraine-to-exchange-1400-prisoners-of-war-ahead-of-new-year"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-30T04:24:18+00:00",
+      "time": "9:24 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Seven Naga Victims Killed in Manipur Ethnic Violence",
+      "summary": "Gunmen ambushed a group of Naga community members, including student leaders, in Manipur’s Kamjong district on Monday, killing seven and injuring two, police said. The attack adds to more than 250 deaths since ethnic clashes began in 2023, originally between Hindu Meitei and Christian Kuki groups but now involving the Christian Naga community. Security forces have launched a search for the attackers. The violence follows recent killings of Kuki individuals and accusations that Naga separatists are responsible, highlighting ongoing instability despite efforts by Prime Minister Narendra Modi’s government to restore peace in the border state.",
+      "points": [
+        "Seven Naga individuals killed in Kamjong",
+        "Over 250 people killed in Manipur since 2023",
+        "Violence now involves Meitei, Kuki and Naga groups",
+        "Security forces searching for attackers"
+      ],
+      "why": "",
+      "image": "https://i.tribune.com.pk/media/images/image_2023-07-28_17_55_041690548968-0/image_2023-07-28_17_55_041690548968-0.png",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054695/seven-killed-as-ethnic-violence-flares-in-manipur"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648001/seven-killed-as-ethnic-violence-flares-in-indias-manipur"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-29T23:30:19+00:00",
+      "time": "4:30 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "US attack on Cuba raises legal questions",
+      "summary": "President Donald Trump said the US military struck Cuba to destroy drones, missiles and torpedoes he claimed threatened Americans and shipping. He linked the attack to Cuba’s alleged espionage role and a \"sophisticated\" weapons program, and said it aimed to free the Cuban people from communism. Cuba’s president denied any offensive weapons and called the strike a violation of international law. UN officials said the attack broke the UN Charter, which only allows force with Security Council approval or self‑defence. Legal experts note that only Congress can declare war, though presidents have sometimes acted without its consent.",
+      "points": [
+        "Trump claimed Cuba threatened US shipping with drones and torpedoes",
+        "Cuba denied offensive weapons and called the strike illegal",
+        "UN said the attack violated the UN Charter"
+      ],
+      "why": "Why it matters: The legality of the strike affects US‑Cuba relations and sets a precedent for unilateral military action.",
+      "image": "https://i.tribune.com.pk/media/images/trumpr1767728115-0/trumpr1767728115-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2647965/is-the-us-attack-on-cuba-legal"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-29T02:12:32+00:00",
+      "time": "7:12 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Press freedom under threat in Pakistan",
+      "summary": "The Editorial argues that closing Al Jazeera’s Islamabad bureau is a clear act of censorship that harms press freedom in Pakistan. It notes the Committee to Protect Journalists’ criticism and the broader pattern of journalist arrests and legal pressures across South Asia. The piece says the government’s use of terrorism language to justify the raid is excessive, especially since Al Jazeera is a foreign news outlet. It calls for greater tolerance, warning that such crackdowns push independent journalism toward extinction and drive the public to unreliable sources.",
+      "points": [
+        "CPJ calls the bureau closure censorship",
+        "Pakistan’s press freedom ranking is falling",
+        "Government cites terrorism to justify the raid"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054706/press-freedom"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-29T23:29:51+00:00",
+      "time": "4:29 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Calls for stronger response to bank cyber‑fraud",
+      "summary": "The newspaper editorial warns that bank customers nationwide face growing losses from AI‑driven cyber fraud, account hacking and scams, often without timely alerts or help. It urges the Federal Investigation Agency and the National Cyber Crime Investigation Agency to set up a 24‑hour four‑digit helpline for victims and to ensure banks act quickly on complaints. The piece also recommends harsh legal penalties for fraudsters, insurance or compensation for customers, and strict action against complicit bank staff to restore confidence in the banking system.",
+      "points": [
+        "Victims often lack SMS alerts and face busy helplines",
+        "Authors demand a 24‑hour national cyber‑fraud helpline",
+        "Calls for harsh punishments and customer compensation"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054720/banks-and-cyberfraud"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-29T23:29:51+00:00",
+      "time": "4:29 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Iran’s New ‘Hormuz’ Identity and Shifting US Stance",
+      "summary": "The writer argues that Iran is no longer the Shah’s or Khomeini’s Iran but a new ‘Hormuz Iran’ willing to negotiate with the United States. He praises President Masoud Pezeshkian and Foreign Minister Abbas Araghchi for offering talks and notes the humor in Iranian claims about using Starlink for attacks, which SpaceX denied. He cites UN Secretary‑General António Guterres warning that an attack on Iran would spark regional conflict, raise oil prices, and destabilise the West Bank. The piece suggests that recent US rhetoric, especially from Donald Trump, shows a shift toward less threatening language toward Iran.",
+      "points": [
+        "Iran offers talks to US",
+        "UN warns attack would spark regional war",
+        "SpaceX denies Starlink attack claim",
+        "US rhetoric becoming less threatening"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/300245543919323.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054711/hormuz-iran"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Muhammad Ali Siddiqi",
+      "published": "2026-12-29T23:29:51+00:00",
+      "time": "4:29 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Call for Global Action to End Sudan’s War",
+      "summary": "The writer argues that Sudan’s civil war, now in its fourth year, has caused massive civilian suffering, with nearly 175,000 children treated for severe malnutrition in the first half of 2024. He blames the power struggle between the army and the Rapid Support Forces for tens of thousands of deaths and millions of displacements, and warns the conflict could spread regionally. The piece urges all external actors to stop supplying arms, money, and logistics, and calls on African, Arab, and Muslim states, as well as the AU, Arab League, and OIC, to push for a monitored ceasefire, fund community kitchens, and ensure civilian representation in any political settlement.",
+      "points": [
+        "175,000 children treated for malnutrition",
+        "War caused tens of thousands of deaths",
+        "External actors must halt arms support",
+        "Urgent need for monitored ceasefire"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054707/sudans-agony"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-29T23:29:51+00:00",
+      "time": "4:29 AM",
+      "n": 17
+    }
+  ]
+}
