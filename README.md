@@ -81,6 +81,12 @@ python -m agent.main
 After that it runs every morning by itself. To change the time, edit the `cron` line in
 `.github/workflows/daily.yml` (it is in UTC = Pakistan time minus 5 hours).
 
+## World Knowledge
+
+Below the ISSB Corner there is one world-knowledge topic each day: wars, world organisations, history and the economy (Russia-Ukraine, the G10, NATO, the Indus Waters Treaty, Kashmir, Iraq 2003 and more). Each topic has a map, key numbers, the story, a timeline, a common myth with the real facts, what each side says (for disputes), the Pakistan connection and a quick quiz question.
+
+The topics are written by hand from checked sources in `data/world_topics.json`, not by the AI, so the facts can be trusted. There are 29 topics; after the last one the list starts again. The map loads from the internet (cdn.jsdelivr.net).
+
 ## ISSB Corner
 Every day the paper shows one **lecturette** (3-minute talk) and one **group discussion** topic, each with an opening line,
 three main points, one checked fact, and a closing line (group discussions also show how to answer someone who disagrees).
