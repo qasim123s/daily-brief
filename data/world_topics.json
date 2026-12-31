@@ -1,0 +1,2695 @@
+{
+  "note": "World Knowledge column: one topic per day, in order, then it starts again. Written by hand from checked sources (not by AI) so every fact can be trusted. Facts checked in December 2026. STYLE RULES for new topics: simple English; tell it as a story in short paragraphs; only facts from reliable records (UN, official documents, respected historians, official statistics); where sides disagree, say what each side says instead of choosing one; every topic needs a hook, a timeline, 3-4 numbers, a map, one common myth with the real facts, a Pakistan connection and one quiz question. Map ids are ISO 3166 numeric country codes.",
+  "topics": [
+    {
+      "title": "Russia and Ukraine: how the war really started",
+      "category": "War & Conflict",
+      "hook": "Ukraine once held the world's third-largest nuclear arsenal. It gave every warhead away in 1994 in return for promises that its borders would be respected.",
+      "story": [
+        "When the Soviet Union broke up in 1991, Ukraine became an independent country. In a referendum on 1 December 1991, about 92 percent of voters chose independence. Ukraine also inherited around 1,900 Soviet strategic nuclear warheads. In the 1994 Budapest Memorandum, Russia, the United States and Britain promised to respect Ukraine's borders, and Ukraine sent all the weapons to Russia to be destroyed.",
+        "For the next twenty years Ukraine was pulled between Europe and Russia. In November 2013, President Viktor Yanukovych dropped a planned agreement with the European Union under pressure from Moscow. Huge protests, known as the Maidan, followed, and in February 2014 he fled to Russia after deadly clashes in Kyiv. Within weeks, Russian soldiers without badges took control of Crimea, and Russia annexed it in March 2014 after a referendum that most countries do not recognise. In the eastern Donbas region, armed groups backed by Russia fought Ukrainian forces, and about 14,000 people were killed by 2021. Peace deals signed in Minsk never worked.",
+        "On 24 February 2022, Russia launched a full-scale invasion from the north, east and south. President Putin called it a 'special military operation' and said he wanted to protect Russian speakers and stop NATO from growing. Ukraine and most of the world called it a war of aggression, and 141 countries at the UN demanded that Russia withdraw. Russian forces failed to capture Kyiv and pulled back from the north by April 2022, and Ukraine later retook Kharkiv region and the city of Kherson. Since then the war has become a slow, bloody fight of drones, artillery and trenches."
+      ],
+      "now": "As of late December 2026 the war is still going on. Russia controls roughly a fifth of Ukraine. US-led talks continue, with Russia demanding that Ukraine leave the Donbas region. Both sides separately agreed to a short holiday ceasefire from 31 December 2026 to 2 January 2027.",
+      "timeline": [
+        {
+          "y": "1991",
+          "t": "Ukraine votes for independence as the USSR breaks up"
+        },
+        {
+          "y": "1994",
+          "t": "Budapest Memorandum: Ukraine gives up nuclear weapons"
+        },
+        {
+          "y": "Feb 2014",
+          "t": "Maidan protests; President Yanukovych flees"
+        },
+        {
+          "y": "Mar 2014",
+          "t": "Russia annexes Crimea"
+        },
+        {
+          "y": "2014–21",
+          "t": "War in Donbas; Minsk peace deals fail"
+        },
+        {
+          "y": "24 Feb 2022",
+          "t": "Russia launches full-scale invasion"
+        },
+        {
+          "y": "Nov 2022",
+          "t": "Ukraine retakes the city of Kherson"
+        },
+        {
+          "y": "Dec 2026",
+          "t": "Talks continue; short New Year ceasefire agreed"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "92%",
+          "l": "voted for Ukraine's independence in 1991"
+        },
+        {
+          "n": "~1,900",
+          "l": "nuclear warheads Ukraine gave up"
+        },
+        {
+          "n": "141",
+          "l": "countries at the UN demanded Russia withdraw (2022)"
+        },
+        {
+          "n": "~1/5",
+          "l": "of Ukraine under Russian control (2026)"
+        }
+      ],
+      "map": {
+        "focus": [
+          "804"
+        ],
+        "other": [
+          "643",
+          "112"
+        ],
+        "focus_label": "Ukraine",
+        "other_label": "Russia and Belarus (invasion launched from here)"
+      },
+      "myth": {
+        "claim": "The war started in 2022.",
+        "fact": "Fighting began in 2014, when Russia took Crimea and armed conflict started in Donbas. February 2022 was when it became a full-scale invasion."
+      },
+      "views": [
+        {
+          "who": "Russia says",
+          "text": "NATO's growth towards its borders threatened its security, and it had to protect Russian speakers in Ukraine."
+        },
+        {
+          "who": "Ukraine and most of the world say",
+          "text": "Ukraine is a sovereign country that has the right to choose its own allies, and the invasion broke the UN Charter."
+        }
+      ],
+      "pakistan": "Prime Minister Imran Khan was in Moscow meeting President Putin on 24 February 2022, the very day the invasion began. Pakistan abstained in the UN vote and called for dialogue. The war also pushed up world prices of wheat and fuel, which made Pakistan's import bill much heavier.",
+      "quiz": {
+        "q": "In which year did Russia annex Crimea?",
+        "options": [
+          "2008",
+          "2014",
+          "2022"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UN General Assembly resolution ES-11/1 (2 March 2022)",
+        "Budapest Memorandum, UN Treaty Series (1994)",
+        "UN Human Rights Office (OHCHR) casualty reports 2014–2021",
+        "Institute for the Study of War, December 2026"
+      ]
+    },
+    {
+      "title": "The G10: the group of ten that has eleven members",
+      "category": "World Organisations",
+      "hook": "The Group of Ten has eleven members. Switzerland joined in 1964, but nobody ever changed the name.",
+      "story": [
+        "In 1962, ten rich industrial countries made a deal with the International Monetary Fund. If the IMF ever ran short of money during a crisis, they would lend it extra funds. This deal was called the General Arrangements to Borrow, and the countries that signed it became known as the Group of Ten, or G10: Belgium, Canada, France, Italy, Japan, the Netherlands, Sweden, the United Kingdom, the United States and West Germany.",
+        "Switzerland joined in 1964, which is why the G10 has eleven members. Interestingly, Switzerland was not even a member of the IMF at the time. It only joined the IMF in 1992. The G10 became a key forum where finance ministers and central bank governors of the richest economies sorted out money problems. In December 1971, after the US stopped exchanging dollars for gold, G10 ministers met at the Smithsonian Institution in Washington and agreed new exchange rates for their currencies.",
+        "The G10's most lasting work came from its central banks. In 1974, after the sudden collapse of a German bank called Herstatt shook world markets, G10 central bank governors created the Basel Committee on Banking Supervision. This committee writes the Basel rules, which tell banks how much of their own money they must keep as a safety cushion. Today these rules are used by banks in almost every country, even though the G7 and G20 now get more attention in the news."
+      ],
+      "timeline": [
+        {
+          "y": "1962",
+          "t": "G10 formed through the General Arrangements to Borrow"
+        },
+        {
+          "y": "1964",
+          "t": "Switzerland joins, making eleven members"
+        },
+        {
+          "y": "1971",
+          "t": "Smithsonian Agreement sets new exchange rates"
+        },
+        {
+          "y": "1974",
+          "t": "G10 central banks create the Basel Committee"
+        },
+        {
+          "y": "1988",
+          "t": "First Basel rules (Basel I) for bank capital"
+        },
+        {
+          "y": "1992",
+          "t": "Switzerland finally joins the IMF"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "11",
+          "l": "members in the Group of Ten"
+        },
+        {
+          "n": "1962",
+          "l": "year the G10 was formed"
+        },
+        {
+          "n": "1974",
+          "l": "Basel Committee on banking created"
+        },
+        {
+          "n": "7 of 11",
+          "l": "G10 members are also in the G7"
+        }
+      ],
+      "map": {
+        "focus": [
+          "056",
+          "124",
+          "250",
+          "276",
+          "380",
+          "392",
+          "528",
+          "752",
+          "756",
+          "826",
+          "840"
+        ],
+        "other": [],
+        "focus_label": "G10 members",
+        "other_label": ""
+      },
+      "myth": {
+        "claim": "The G10 and the G7 are the same club.",
+        "fact": "All seven G7 countries are in the G10, but the G10 also includes Belgium, the Netherlands, Sweden and Switzerland. The G10 deals mainly with money and banking, while the G7 is a political summit of leaders."
+      },
+      "pakistan": "The State Bank of Pakistan uses the Basel rules, first written by G10 central banks, to decide how much capital Pakistani banks must hold. So a club Pakistan is not part of still shapes how safe your bank account is.",
+      "quiz": {
+        "q": "Which country joined the G10 in 1964?",
+        "options": [
+          "Switzerland",
+          "Spain",
+          "Australia"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "IMF factsheet: General Arrangements to Borrow",
+        "Bank for International Settlements: history of the Basel Committee",
+        "IMF member list (Switzerland joined 1992)"
+      ]
+    },
+    {
+      "title": "The UN Security Council: why five countries hold a veto",
+      "category": "World Organisations",
+      "hook": "One 'no' from just one of five countries can block a decision that the other fourteen members support.",
+      "story": [
+        "The United Nations was founded on 24 October 1945, after the Second World War. Its most powerful body is the Security Council, the only UN body whose decisions all member countries are legally bound to follow. It has 15 members: five permanent members, which are China, France, Russia, the United Kingdom and the United States, and ten members elected for two-year terms.",
+        "A decision needs at least nine votes, and none of the five permanent members can vote against it. That power to block is the veto. It was the price of getting the big powers to join, because the earlier League of Nations had failed partly when major countries stayed out or walked away. Russia, including the former Soviet Union, has used the veto most, followed by the United States. This is why the Council often cannot act on the conflicts where its big members have their own interests, such as Ukraine or Gaza.",
+        "There is one way around a blocked Council. Under the 1950 'Uniting for Peace' resolution, the General Assembly, where all 193 countries vote, can hold an emergency session. Its decisions are only recommendations, but they show what the world thinks. Many countries want reform. Brazil, Germany, India and Japan want permanent seats of their own, while a group led by Pakistan and Italy, called Uniting for Consensus, argues for more elected seats instead of new permanent ones."
+      ],
+      "timeline": [
+        {
+          "y": "1945",
+          "t": "UN Charter signed; Security Council created"
+        },
+        {
+          "y": "1950",
+          "t": "'Uniting for Peace' resolution passed"
+        },
+        {
+          "y": "1965",
+          "t": "Council grows from 11 to 15 members"
+        },
+        {
+          "y": "1971",
+          "t": "People's Republic of China takes China's seat"
+        },
+        {
+          "y": "1991",
+          "t": "Russia takes over the Soviet Union's seat"
+        },
+        {
+          "y": "2025–26",
+          "t": "Pakistan serves its eighth term on the Council"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "15",
+          "l": "members on the Security Council"
+        },
+        {
+          "n": "5",
+          "l": "permanent members with a veto"
+        },
+        {
+          "n": "9",
+          "l": "votes needed to pass a decision"
+        },
+        {
+          "n": "8",
+          "l": "terms Pakistan has served on the Council"
+        }
+      ],
+      "map": {
+        "focus": [
+          "156",
+          "250",
+          "643",
+          "826",
+          "840"
+        ],
+        "other": [
+          "586"
+        ],
+        "focus_label": "Permanent members (veto)",
+        "other_label": "Pakistan (elected member 2025–26)"
+      },
+      "myth": {
+        "claim": "If a permanent member stays silent or abstains, that counts as a veto.",
+        "fact": "Only a 'no' vote blocks a decision. Since the 1940s, an abstention by a permanent member has not stopped a resolution from passing."
+      },
+      "pakistan": "Pakistan has been elected to the Security Council eight times, most recently for 2025 and 2026. It leads the Uniting for Consensus group, which opposes adding India or any other country as a new permanent member.",
+      "quiz": {
+        "q": "How many votes does a Security Council resolution need to pass?",
+        "options": [
+          "5",
+          "8",
+          "9"
+        ],
+        "answer": 2
+      },
+      "sources": [
+        "Charter of the United Nations, Articles 23 and 27",
+        "UN Security Council: veto list and membership records",
+        "UN General Assembly resolution 377 (Uniting for Peace, 1950)"
+      ]
+    },
+    {
+      "title": "The Indus Waters Treaty: Pakistan's lifeline",
+      "category": "Pakistan & Region",
+      "hook": "This treaty survived the wars of 1965 and 1971. In 2025, India announced it was putting it 'in abeyance', and in 2026 an international court said that is not allowed.",
+      "story": [
+        "When British India was divided in 1947, the rivers of the Indus system started in India or Indian-held Kashmir, but most of the canals that used them were in Pakistan. On 1 April 1948, India stopped the water flowing into some Pakistani canals, which showed how dangerous the situation was. After nine years of talks led by the World Bank, Prime Minister Nehru and President Ayub Khan signed the Indus Waters Treaty in Karachi on 19 September 1960.",
+        "The treaty divides the six rivers. India got full use of the three eastern rivers: the Ravi, Beas and Sutlej. Pakistan got the three western rivers, the Indus, Jhelum and Chenab, which carry most of the water. India may build hydropower plants on the western rivers, but only of a kind that does not store or divert large amounts. To replace the water it lost, Pakistan built a huge system of canals and the Mangla and Tarbela dams, paid for partly by a fund from the World Bank and friendly countries. Disputes over dams like Baglihar and Kishanganga were settled through the treaty's own legal system.",
+        "After the Pahalgam attack in April 2025, India declared that it was holding the treaty 'in abeyance'. Pakistan rejected this and said that stopping its water would be treated as an act of war. The treaty has no exit clause. It says it stays in force until both countries replace it with a new treaty. On 31 August 2026, a Court of Arbitration set up under the treaty ruled unanimously that it remains fully in force. India has rejected that ruling."
+      ],
+      "now": "As of late 2026, Pakistan says the treaty is fully in force, backed by the August 2026 court award. India says the treaty remains in abeyance.",
+      "timeline": [
+        {
+          "y": "1947",
+          "t": "Partition splits the Indus river system"
+        },
+        {
+          "y": "1948",
+          "t": "India stops water to some Pakistani canals"
+        },
+        {
+          "y": "1960",
+          "t": "Treaty signed in Karachi with World Bank help"
+        },
+        {
+          "y": "1967 / 1976",
+          "t": "Mangla and Tarbela dams completed"
+        },
+        {
+          "y": "Apr 2025",
+          "t": "India declares the treaty 'in abeyance'"
+        },
+        {
+          "y": "Aug 2026",
+          "t": "Court of Arbitration rules the treaty is still in force"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "6",
+          "l": "rivers divided: 3 to India, 3 to Pakistan"
+        },
+        {
+          "n": "~80%",
+          "l": "of the system's water flows in Pakistan's western rivers"
+        },
+        {
+          "n": "9",
+          "l": "years of talks before signing"
+        },
+        {
+          "n": "0",
+          "l": "exit clauses in the treaty"
+        }
+      ],
+      "map": {
+        "focus": [
+          "586"
+        ],
+        "other": [
+          "356",
+          "156"
+        ],
+        "focus_label": "Pakistan (western rivers)",
+        "other_label": "India and China (where the rivers rise)"
+      },
+      "myth": {
+        "claim": "India can legally end the treaty whenever it wants.",
+        "fact": "The treaty has no clause for one side to leave. It says it continues until both countries replace it with a new ratified treaty, and in August 2026 the Court of Arbitration confirmed it is still in force."
+      },
+      "views": [
+        {
+          "who": "Pakistan says",
+          "text": "The treaty is legally binding and cannot be suspended by one side. Water is a matter of survival for its farms."
+        },
+        {
+          "who": "India says",
+          "text": "The treaty stays in abeyance until Pakistan ends support for cross-border terrorism, and it rejects the court's authority."
+        }
+      ],
+      "pakistan": "Most of Pakistan's farming depends on water from the Indus, Jhelum and Chenab. That is why this treaty is often called Pakistan's lifeline, and why water security comes up so often in ISSB discussions.",
+      "quiz": {
+        "q": "Which rivers did Pakistan get under the treaty?",
+        "options": [
+          "Ravi, Beas, Sutlej",
+          "Indus, Jhelum, Chenab",
+          "Indus, Ravi, Kabul"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Indus Waters Treaty text (1960), Article XII",
+        "World Bank: Indus Waters Treaty fact sheet",
+        "Permanent Court of Arbitration award, 31 August 2026",
+        "India Ministry of External Affairs statements, 2025–2026"
+      ]
+    },
+    {
+      "title": "The Cold War: a war fought everywhere except between the two rivals",
+      "category": "History",
+      "hook": "The US and the Soviet Union never fought each other directly in more than 40 years, yet at one point they had about 70,000 nuclear weapons between them.",
+      "story": [
+        "After the Second World War, the United States and the Soviet Union were the two superpowers left standing, with opposite systems: capitalism and democracy on one side, communism and one-party rule on the other. In 1946, Winston Churchill said an 'iron curtain' had come down across Europe. In 1948–49, the Soviets blocked the roads to West Berlin, and the West kept the city alive by flying in supplies for almost a year. In 1949 the Soviet Union tested its first atomic bomb, and NATO was formed. The Soviet side answered with the Warsaw Pact in 1955.",
+        "Because a direct war could have ended with nuclear destruction, the rivals competed in other ways. They backed opposite sides in wars in Korea, Vietnam, Angola and Afghanistan, where millions died. They raced into space: the Soviets launched Sputnik in 1957 and sent Yuri Gagarin into orbit in 1961, and the Americans landed on the Moon in 1969. In 1961 a wall was built through Berlin, and in 1962 the Cuban Missile Crisis brought the world to the edge of nuclear war.",
+        "In the 1980s, the Soviet economy was failing and its war in Afghanistan was draining it. Mikhail Gorbachev introduced reforms, Eastern European countries broke free in 1989, and the Berlin Wall fell on 9 November 1989. Germany reunited in 1990, and the Soviet Union itself dissolved in December 1991, ending the Cold War."
+      ],
+      "timeline": [
+        {
+          "y": "1946",
+          "t": "Churchill's 'iron curtain' speech"
+        },
+        {
+          "y": "1948–49",
+          "t": "Berlin Blockade and airlift"
+        },
+        {
+          "y": "1949",
+          "t": "NATO formed; Soviet atomic bomb"
+        },
+        {
+          "y": "1957",
+          "t": "Sputnik starts the space race"
+        },
+        {
+          "y": "1962",
+          "t": "Cuban Missile Crisis"
+        },
+        {
+          "y": "1989",
+          "t": "Berlin Wall falls"
+        },
+        {
+          "y": "1991",
+          "t": "Soviet Union dissolves"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~44",
+          "l": "years of Cold War (1947–1991)"
+        },
+        {
+          "n": "~70,000",
+          "l": "nuclear warheads in the world at the 1986 peak"
+        },
+        {
+          "n": "28",
+          "l": "years the Berlin Wall stood"
+        },
+        {
+          "n": "0",
+          "l": "direct battles between US and Soviet armies"
+        }
+      ],
+      "map": {
+        "focus": [
+          "840"
+        ],
+        "other": [
+          "643"
+        ],
+        "focus_label": "United States",
+        "other_label": "Russia (heart of the Soviet Union)"
+      },
+      "myth": {
+        "claim": "The Cold War had no real fighting.",
+        "fact": "The two superpowers avoided fighting each other, but they backed sides in deadly 'proxy wars' in Korea, Vietnam, Afghanistan and elsewhere, where millions of people were killed."
+      },
+      "pakistan": "Pakistan joined the Western side through SEATO (1954) and CENTO (1955). On 1 May 1960, an American U-2 spy plane that took off from near Peshawar was shot down over the Soviet Union, and Soviet leader Khrushchev warned Pakistan by name. In the 1980s, Pakistan became the frontline state in the Afghan war against the Soviets.",
+      "quiz": {
+        "q": "When did the Berlin Wall fall?",
+        "options": [
+          "1961",
+          "1989",
+          "1991"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Federation of American Scientists: Status of World Nuclear Forces",
+        "US Office of the Historian: Cold War milestones",
+        "CIA declassified records on the 1960 U-2 incident"
+      ]
+    },
+    {
+      "title": "How the Soviet Union broke into 15 countries",
+      "category": "History",
+      "hook": "The Soviet Union ended on Christmas Day 1991, when its red flag was lowered over the Kremlin for the last time.",
+      "story": [
+        "The Union of Soviet Socialist Republics was formed in 1922 and grew into a superpower made of 15 republics, from Estonia in the west to Kazakhstan in Central Asia. By the 1980s it was in deep trouble. Its planned economy produced shortages of basic goods, world oil prices fell sharply in 1986, and the war in Afghanistan was costing money and lives. The Chernobyl nuclear disaster in 1986 also damaged trust in the government.",
+        "Mikhail Gorbachev, who became leader in 1985, tried to save the system with two reforms: glasnost, meaning openness, and perestroika, meaning restructuring. But more freedom allowed people to speak out, and many republics began demanding independence. In 1989 the communist governments of Eastern Europe fell, and the Baltic states of Estonia, Latvia and Lithuania pushed hardest to leave.",
+        "In August 1991, hardliners tried to remove Gorbachev in a coup. It failed within three days, partly because Boris Yeltsin, the leader of Russia, stood on a tank in Moscow and called on people to resist. After that, the republics left one by one. On 8 December 1991, the leaders of Russia, Ukraine and Belarus declared that the Soviet Union no longer existed. Gorbachev resigned on 25 December, and 15 independent countries took its place, mostly without war."
+      ],
+      "timeline": [
+        {
+          "y": "1922",
+          "t": "Soviet Union founded"
+        },
+        {
+          "y": "1985",
+          "t": "Gorbachev becomes leader"
+        },
+        {
+          "y": "1986",
+          "t": "Chernobyl disaster"
+        },
+        {
+          "y": "1989",
+          "t": "Soviet troops leave Afghanistan; Eastern Europe breaks free"
+        },
+        {
+          "y": "Aug 1991",
+          "t": "Hardliners' coup fails"
+        },
+        {
+          "y": "25 Dec 1991",
+          "t": "Gorbachev resigns; USSR ends"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "15",
+          "l": "countries formed from the USSR"
+        },
+        {
+          "n": "69",
+          "l": "years the Soviet Union lasted"
+        },
+        {
+          "n": "3",
+          "l": "days the 1991 coup lasted"
+        },
+        {
+          "n": "5",
+          "l": "new Central Asian countries near Pakistan"
+        }
+      ],
+      "map": {
+        "focus": [
+          "643",
+          "804",
+          "112",
+          "498",
+          "233",
+          "428",
+          "440",
+          "268",
+          "051",
+          "031",
+          "398",
+          "860",
+          "795",
+          "417",
+          "762"
+        ],
+        "other": [],
+        "focus_label": "The 15 former Soviet republics",
+        "other_label": ""
+      },
+      "myth": {
+        "claim": "The Soviet Union collapsed because it lost a war to the West.",
+        "fact": "There was no war between them. The USSR broke apart because of a failing economy, political reforms that loosened control, and republics demanding independence."
+      },
+      "pakistan": "The breakup created five new Central Asian countries just north of Afghanistan: Kazakhstan, Uzbekistan, Turkmenistan, Kyrgyzstan and Tajikistan. Pakistan quickly opened relations with them, and trade and energy links with Central Asia are still an important part of its foreign policy.",
+      "quiz": {
+        "q": "Who was the last leader of the Soviet Union?",
+        "options": [
+          "Boris Yeltsin",
+          "Mikhail Gorbachev",
+          "Vladimir Putin"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Belavezha Accords (8 December 1991)",
+        "Encyclopaedia Britannica: Collapse of the Soviet Union",
+        "Gorbachev's resignation address, 25 December 1991"
+      ]
+    },
+    {
+      "title": "NATO: the alliance built on 'an attack on one is an attack on all'",
+      "category": "World Organisations",
+      "hook": "NATO's famous Article 5 has been used only once in its history, and it was used to defend the United States after 9/11.",
+      "story": [
+        "The North Atlantic Treaty Organization was created on 4 April 1949 by 12 countries in North America and Western Europe, mainly to protect Western Europe from the Soviet Union. Its heart is Article 5: if one member is attacked, all members treat it as an attack on themselves and help in whatever way each decides is needed.",
+        "During the Cold War, NATO never fought a battle. After the Soviet Union fell, many former communist countries in Eastern Europe asked to join, and NATO expanded in several rounds from 1999 onwards. Russia sees this expansion as a threat on its border, while the new members say they joined freely to stay safe. After Russia's full invasion of Ukraine in 2022, Finland joined in 2023 and Sweden in 2024, bringing NATO to 32 members.",
+        "The only time Article 5 was used was on 12 September 2001, the day after the 9/11 attacks on New York and Washington. NATO later led the international force in Afghanistan from 2003 to 2014. At the 2025 summit in The Hague, members agreed to raise their defence spending target to 5 percent of their economy by 2035."
+      ],
+      "timeline": [
+        {
+          "y": "1949",
+          "t": "NATO founded by 12 countries"
+        },
+        {
+          "y": "1955",
+          "t": "West Germany joins; Warsaw Pact formed"
+        },
+        {
+          "y": "1999",
+          "t": "Poland, Hungary and Czech Republic join"
+        },
+        {
+          "y": "2001",
+          "t": "Article 5 used for the first time after 9/11"
+        },
+        {
+          "y": "2003–14",
+          "t": "NATO leads the force in Afghanistan"
+        },
+        {
+          "y": "2023–24",
+          "t": "Finland and Sweden join"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "12 → 32",
+          "l": "members from 1949 to today"
+        },
+        {
+          "n": "1",
+          "l": "time Article 5 has been used"
+        },
+        {
+          "n": "5%",
+          "l": "of GDP: new defence target for 2035"
+        },
+        {
+          "n": "1949",
+          "l": "year NATO was founded"
+        }
+      ],
+      "map": {
+        "focus": [
+          "008",
+          "056",
+          "100",
+          "124",
+          "191",
+          "203",
+          "208",
+          "233",
+          "246",
+          "250",
+          "276",
+          "300",
+          "348",
+          "352",
+          "380",
+          "428",
+          "440",
+          "442",
+          "499",
+          "528",
+          "807",
+          "578",
+          "616",
+          "620",
+          "642",
+          "703",
+          "705",
+          "724",
+          "752",
+          "792",
+          "826",
+          "840"
+        ],
+        "other": [
+          "586"
+        ],
+        "focus_label": "NATO members",
+        "other_label": "Pakistan (US 'Major Non-NATO Ally')"
+      },
+      "myth": {
+        "claim": "Pakistan's 'Major Non-NATO Ally' status means it is part of NATO.",
+        "fact": "It is a label given by the United States in 2004 that allows closer military cooperation with the US. It carries no NATO membership and no promise of defence."
+      },
+      "pakistan": "NATO's supplies for Afghanistan passed through Pakistan for years. After a NATO air strike at Salala killed 24 Pakistani soldiers in November 2011, Pakistan closed the supply routes for about seven months, until July 2012.",
+      "quiz": {
+        "q": "Which country used NATO's Article 5 protection for the first time?",
+        "options": [
+          "Poland",
+          "Turkey",
+          "United States"
+        ],
+        "answer": 2
+      },
+      "sources": [
+        "North Atlantic Treaty (1949), Article 5",
+        "NATO official member list and history",
+        "NATO Hague Summit Declaration (June 2025)"
+      ]
+    },
+    {
+      "title": "Israel and Palestine: how the conflict began",
+      "category": "War & Conflict",
+      "hook": "In 1947, the UN planned two states on this land. Almost eighty years later, only one of them is a full, independent state.",
+      "story": [
+        "For four centuries the land was part of the Ottoman Empire. After the First World War, Britain took control under a League of Nations mandate. In the 1917 Balfour Declaration, Britain had already promised a 'national home for the Jewish people' there, while Arabs made up the large majority of the population. Jewish immigration grew, especially as Jews fled persecution in Europe and the Holocaust, and violence between the two communities grew too.",
+        "In November 1947, UN Resolution 181 proposed splitting the land into a Jewish state and an Arab state, with Jerusalem under international control. Jewish leaders accepted the plan; Arab leaders rejected it, saying it gave more than half the land to a third of the population. Israel declared independence on 14 May 1948, neighbouring Arab states attacked, and Israel won the war. About 700,000 Palestinians fled or were driven from their homes, an event Palestinians call the Nakba, meaning catastrophe. In the 1967 war, Israel took the West Bank, East Jerusalem and Gaza, and it has controlled them since.",
+        "The 1993 Oslo Accords created a Palestinian Authority, but a final peace was never reached, and Israeli settlements in the West Bank kept growing. Hamas took control of Gaza in 2007, and Israel and Egypt placed it under blockade. On 7 October 2023, Hamas attacked Israel, killing about 1,200 people and taking 251 hostages. Israel's war in Gaza that followed killed more than 71,800 Palestinians, according to Gaza's Health Ministry, and destroyed most of the territory."
+      ],
+      "now": "A US-brokered ceasefire began on 10 October 2025. As of late 2026 it is still in place but fragile: deadly strikes continue, Hamas has not disarmed, and rebuilding has barely started.",
+      "timeline": [
+        {
+          "y": "1917",
+          "t": "Balfour Declaration"
+        },
+        {
+          "y": "1947",
+          "t": "UN partition plan (Resolution 181)"
+        },
+        {
+          "y": "1948",
+          "t": "Israel founded; Nakba displaces ~700,000 Palestinians"
+        },
+        {
+          "y": "1967",
+          "t": "Six-Day War: Israel takes West Bank, Gaza, East Jerusalem"
+        },
+        {
+          "y": "1993",
+          "t": "Oslo Accords"
+        },
+        {
+          "y": "7 Oct 2023",
+          "t": "Hamas attack; Gaza war begins"
+        },
+        {
+          "y": "Oct 2025",
+          "t": "Ceasefire begins"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~700,000",
+          "l": "Palestinians displaced in 1948"
+        },
+        {
+          "n": "1967",
+          "l": "year Israel took the West Bank and Gaza"
+        },
+        {
+          "n": "71,800+",
+          "l": "Palestinians killed in Gaza (Health Ministry, 2026)"
+        },
+        {
+          "n": "~3/4",
+          "l": "of UN members recognise the State of Palestine"
+        }
+      ],
+      "map": {
+        "focus": [
+          "376",
+          "275"
+        ],
+        "other": [
+          "818",
+          "400",
+          "760",
+          "422"
+        ],
+        "focus_label": "Israel and the Palestinian territories",
+        "other_label": "Neighbouring Arab states"
+      },
+      "myth": {
+        "claim": "This is an ancient religious war that has gone on for thousands of years.",
+        "fact": "Historians date the conflict to the late 1800s and the 1900s. It is mainly a modern struggle between two peoples over land, borders and statehood, although religion and holy places make it more emotional."
+      },
+      "views": [
+        {
+          "who": "Israel's government says",
+          "text": "It must protect its citizens from attacks and cannot accept armed groups like Hamas on its border."
+        },
+        {
+          "who": "Palestinians say",
+          "text": "They live under occupation and blockade, and they have the right to their own independent state."
+        }
+      ],
+      "pakistan": "Pakistan does not recognise Israel and supports an independent Palestinian state on the pre-1967 borders, with Al-Quds (East Jerusalem) as its capital. For decades, Pakistani passports said they were valid for every country except Israel.",
+      "quiz": {
+        "q": "In which year did the UN propose dividing the land into two states?",
+        "options": [
+          "1917",
+          "1947",
+          "1967"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UN General Assembly resolution 181 (1947)",
+        "UN Security Council resolution 242 (1967)",
+        "UNRWA: Palestine refugees",
+        "Gaza Health Ministry figures reported by AP, 2026",
+        "International Court of Justice advisory opinion (July 2024)"
+      ]
+    },
+    {
+      "title": "Kashmir: how the dispute began in 1947",
+      "category": "Pakistan & Region",
+      "hook": "One of the UN's oldest missions, UNMOGIP, has been watching the line in Kashmir since 1949, longer than most of today's countries have been independent.",
+      "story": [
+        "When British India was divided in 1947, more than 560 princely states had to choose whether to join India or Pakistan. Jammu and Kashmir had a Muslim majority of about 77 percent, but it was ruled by a Hindu king, Maharaja Hari Singh, who delayed his decision. In October 1947, a revolt broke out in Poonch, and tribal fighters from Pakistan's frontier entered the state.",
+        "On 26 October 1947, the Maharaja signed an Instrument of Accession to India, and Indian troops were flown in. Pakistan has never accepted this accession as valid. The first war between India and Pakistan followed. India took the matter to the UN in January 1948, and in April 1948 Security Council Resolution 47 called for a plebiscite, a free vote, so the people of Kashmir could decide their future. A ceasefire began on 1 January 1949, but the vote was never held.",
+        "The two countries fought again over Kashmir in 1965 and in Kargil in 1999, and since 1984 their armies have faced each other on the Siachen Glacier, the highest battlefield in the world. Under the 1972 Simla Agreement, the ceasefire line became the Line of Control. On 5 August 2019, India removed the special status of Indian-administered Kashmir under Article 370, which Pakistan rejected. In May 2025, after the Pahalgam attack, the two countries fought a short but intense conflict that ended with a ceasefire on 10 May."
+      ],
+      "timeline": [
+        {
+          "y": "Oct 1947",
+          "t": "Maharaja signs accession; first war begins"
+        },
+        {
+          "y": "1948",
+          "t": "UN Resolution 47 calls for a plebiscite"
+        },
+        {
+          "y": "1949",
+          "t": "Ceasefire; UN observers arrive"
+        },
+        {
+          "y": "1965",
+          "t": "Second India-Pakistan war"
+        },
+        {
+          "y": "1972",
+          "t": "Simla Agreement creates the Line of Control"
+        },
+        {
+          "y": "1999",
+          "t": "Kargil conflict"
+        },
+        {
+          "y": "2019",
+          "t": "India revokes Article 370"
+        },
+        {
+          "y": "May 2025",
+          "t": "Short India-Pakistan conflict; ceasefire on 10 May"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~77%",
+          "l": "Muslim population of the state (1941 census)"
+        },
+        {
+          "n": "560+",
+          "l": "princely states had to choose in 1947"
+        },
+        {
+          "n": "1949",
+          "l": "UN observers arrived; still there today"
+        },
+        {
+          "n": "up to ~6,000 m",
+          "l": "height of the Siachen battlefield"
+        }
+      ],
+      "map": {
+        "focus": [
+          "586"
+        ],
+        "other": [
+          "356",
+          "156"
+        ],
+        "focus_label": "Pakistan",
+        "other_label": "India and China (the other sides of the dispute)"
+      },
+      "myth": {
+        "claim": "The Line of Control is the international border between Pakistan and India.",
+        "fact": "It is a ceasefire line, not a recognised border. The UN still lists Kashmir as a disputed territory."
+      },
+      "views": [
+        {
+          "who": "Pakistan says",
+          "text": "Kashmir's final status must be decided by its people through the plebiscite promised in UN resolutions."
+        },
+        {
+          "who": "India says",
+          "text": "The 1947 accession made Kashmir part of India, and the 1972 Simla Agreement means only India and Pakistan can discuss it, without the UN."
+        }
+      ],
+      "pakistan": "Kashmir is central to Pakistan's foreign policy and is one of the most common ISSB topics. Knowing the key dates (1947, 1948, 1949, 1972 and 2019) helps you speak about it with facts instead of only emotion.",
+      "quiz": {
+        "q": "Which UN Security Council resolution called for a plebiscite in Kashmir?",
+        "options": [
+          "Resolution 47",
+          "Resolution 242",
+          "Resolution 678"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "UN Security Council resolution 47 (1948)",
+        "UNMOGIP mission page, United Nations",
+        "Simla Agreement (1972)",
+        "Census of India 1941"
+      ]
+    },
+    {
+      "title": "Afghanistan from 1979 to 2021: four decades of war",
+      "category": "War & Conflict",
+      "hook": "Afghanistan is called the 'graveyard of empires'. Britain, the Soviet Union and the United States all left it without the result they wanted.",
+      "story": [
+        "In December 1979, Soviet troops entered Afghanistan to support a struggling communist government. Afghan fighters, the mujahideen, rose against them, armed and funded by the United States, Saudi Arabia and others, with Pakistan as the main base and supply route. More than three million Afghan refugees fled to Pakistan. After American Stinger missiles began bringing down Soviet aircraft and the war became too costly, the Geneva Accords were signed in 1988, and the last Soviet soldier left in February 1989.",
+        "Instead of peace, the mujahideen groups fought each other for power. Out of that chaos the Taliban appeared in 1994, and they captured Kabul in 1996. They gave shelter to Osama bin Laden's al-Qaeda, and after the 9/11 attacks in 2001, the United States invaded and removed them from power within weeks.",
+        "The US-led war then lasted 20 years. The Taliban regrouped and fought back, and in February 2020 the United States signed the Doha Agreement with them, promising to withdraw. On 15 August 2021, the Taliban entered Kabul as the government collapsed, and the last American flight left on 30 August 2021. The Taliban have ruled Afghanistan since then."
+      ],
+      "timeline": [
+        {
+          "y": "Dec 1979",
+          "t": "Soviet troops enter Afghanistan"
+        },
+        {
+          "y": "1988",
+          "t": "Geneva Accords signed"
+        },
+        {
+          "y": "Feb 1989",
+          "t": "Last Soviet troops leave"
+        },
+        {
+          "y": "1996",
+          "t": "Taliban capture Kabul"
+        },
+        {
+          "y": "Oct 2001",
+          "t": "US-led invasion after 9/11"
+        },
+        {
+          "y": "Feb 2020",
+          "t": "Doha Agreement with the Taliban"
+        },
+        {
+          "y": "Aug 2021",
+          "t": "Taliban return to power; US leaves"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "3 million+",
+          "l": "Afghan refugees in Pakistan in the 1980s"
+        },
+        {
+          "n": "10",
+          "l": "years the Soviet army stayed"
+        },
+        {
+          "n": "20",
+          "l": "years of US-led war (2001–2021)"
+        },
+        {
+          "n": "~$2.3 trillion",
+          "l": "estimated US cost of the war"
+        }
+      ],
+      "map": {
+        "focus": [
+          "004"
+        ],
+        "other": [
+          "586",
+          "364",
+          "860",
+          "762",
+          "795"
+        ],
+        "focus_label": "Afghanistan",
+        "other_label": "Neighbours (Pakistan, Iran, Central Asia)"
+      },
+      "myth": {
+        "claim": "The Taliban defeated the Soviet Union.",
+        "fact": "The Taliban did not exist then. They were formed in 1994, five years after the Soviets left. The fighters against the Soviets were the mujahideen."
+      },
+      "pakistan": "No country outside Afghanistan has been affected more than Pakistan: millions of refugees, the spread of weapons and drugs, and militant violence that followed the wars. Pakistan signed the 1988 Geneva Accords as one of the main parties.",
+      "quiz": {
+        "q": "When did the Taliban first appear?",
+        "options": [
+          "1979",
+          "1994",
+          "2001"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Geneva Accords (1988), United Nations",
+        "UNHCR: Afghan refugees in Pakistan",
+        "Brown University Costs of War project (2021)",
+        "US–Taliban Doha Agreement (29 February 2020)"
+      ]
+    },
+    {
+      "title": "Iraq 2003: the war sold on weapons that were never found",
+      "category": "War & Conflict",
+      "hook": "The US and Britain went to war saying Iraq had weapons of mass destruction. After the invasion, their own search team found none.",
+      "story": [
+        "After Iraq invaded Kuwait in 1990 and lost the Gulf War, the UN ordered it to destroy its chemical and biological weapons and sent inspectors to check. After the 9/11 attacks in 2001, the US government of George W. Bush argued that Saddam Hussein still had weapons of mass destruction and might give them to terrorists. On 5 February 2003, Secretary of State Colin Powell presented this case to the UN Security Council.",
+        "UN inspectors in Iraq had not found such weapons and asked for more time. The US and Britain could not win a second UN resolution authorising war, and many countries opposed it. On 20 March 2003, they invaded anyway. Baghdad fell on 9 April. Saddam was captured in December 2003 and executed three years later.",
+        "Then came the search. In 2004, the US-led Iraq Survey Group reported that Iraq had destroyed its banned weapons stockpiles back in 1991 and had no active programmes. The 9/11 Commission also found no working relationship between Saddam and al-Qaeda. Iraq fell into insurgency and sectarian war, and the chaos helped give rise to ISIS in 2014. In 2016, Britain's official Chilcot Inquiry concluded that the UK went to war before peaceful options were used up, and that the intelligence was presented with more certainty than it deserved."
+      ],
+      "timeline": [
+        {
+          "y": "1991",
+          "t": "Gulf War; UN orders Iraq to destroy banned weapons"
+        },
+        {
+          "y": "Feb 2003",
+          "t": "Colin Powell presents the WMD case at the UN"
+        },
+        {
+          "y": "20 Mar 2003",
+          "t": "US-led invasion begins"
+        },
+        {
+          "y": "2004",
+          "t": "Iraq Survey Group: no WMD stockpiles found"
+        },
+        {
+          "y": "2011",
+          "t": "US troops leave Iraq"
+        },
+        {
+          "y": "2014",
+          "t": "ISIS takes Mosul"
+        },
+        {
+          "y": "2016",
+          "t": "UK Chilcot Inquiry report"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "0",
+          "l": "stockpiles of WMD found after the invasion"
+        },
+        {
+          "n": "~3 weeks",
+          "l": "from invasion to the fall of Baghdad"
+        },
+        {
+          "n": "~200,000",
+          "l": "civilian deaths recorded by Iraq Body Count"
+        },
+        {
+          "n": "2016",
+          "l": "UK official inquiry criticised the war"
+        }
+      ],
+      "map": {
+        "focus": [
+          "368"
+        ],
+        "other": [
+          "840",
+          "826"
+        ],
+        "focus_label": "Iraq",
+        "other_label": "United States and United Kingdom (led the invasion)"
+      },
+      "myth": {
+        "claim": "Iraq had weapons of mass destruction ready to use in 2003.",
+        "fact": "The US-led Iraq Survey Group found that Iraq had destroyed its stockpiles in 1991. Colin Powell later called his UN speech a permanent 'blot' on his record."
+      },
+      "pakistan": "Pakistan was a member of the UN Security Council in 2003, during the debate when the US and Britain failed to get UN approval for the war. The lesson ISSB panels like: always ask what the evidence is before believing a claim, even from powerful governments.",
+      "quiz": {
+        "q": "What did the Iraq Survey Group find in 2004?",
+        "options": [
+          "Hidden nuclear bombs",
+          "Iraq had destroyed its stockpiles in 1991",
+          "Weapons given to al-Qaeda"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Comprehensive Report of the Special Advisor to the DCI on Iraq's WMD (Duelfer Report, 2004)",
+        "9/11 Commission Report (2004)",
+        "The Report of the Iraq Inquiry (Chilcot, 2016)",
+        "Iraq Body Count database"
+      ]
+    },
+    {
+      "title": "World War One: how a wrong turn started a world war",
+      "category": "History",
+      "hook": "In 1914, a driver took a wrong turn in Sarajevo and stopped right in front of an assassin. About 20 million people died in the war that followed.",
+      "story": [
+        "On 28 June 1914, Archduke Franz Ferdinand, heir to the throne of Austria-Hungary, was visiting Sarajevo. An earlier bomb attack on his car had failed. Later that day his driver took a wrong turn and stopped to reverse, right where a young Bosnian Serb named Gavrilo Princip was standing. Princip shot the Archduke and his wife dead.",
+        "Europe was already divided into two armed alliances, so one killing pulled everyone in. Austria-Hungary declared war on Serbia on 28 July. Russia backed Serbia, Germany backed Austria-Hungary, and within days Germany, France and Britain were at war too. The Ottoman Empire joined Germany's side, and the United States joined the Allies in 1917. On the Western Front, millions of soldiers lived and died in muddy trenches, facing machine guns, poison gas and the first tanks.",
+        "The fighting stopped at 11 a.m. on 11 November 1918. The Treaty of Versailles was signed on 28 June 1919, exactly five years after the assassination, and it punished Germany harshly, which helped cause the Second World War twenty years later. The Ottoman Empire was broken up, and Britain and France drew many of the borders of today's Middle East."
+      ],
+      "timeline": [
+        {
+          "y": "28 Jun 1914",
+          "t": "Archduke Franz Ferdinand assassinated"
+        },
+        {
+          "y": "Aug 1914",
+          "t": "The great powers go to war"
+        },
+        {
+          "y": "Oct 1914",
+          "t": "Khudadad Khan wins the Victoria Cross"
+        },
+        {
+          "y": "1916",
+          "t": "Sykes-Picot plan to divide Ottoman lands"
+        },
+        {
+          "y": "1917",
+          "t": "USA joins; revolution in Russia"
+        },
+        {
+          "y": "11 Nov 1918",
+          "t": "Armistice ends the fighting"
+        },
+        {
+          "y": "1919",
+          "t": "Treaty of Versailles"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~20 million",
+          "l": "soldiers and civilians killed"
+        },
+        {
+          "n": "1 million+",
+          "l": "soldiers from British India served overseas"
+        },
+        {
+          "n": "4",
+          "l": "years of fighting"
+        },
+        {
+          "n": "11:00",
+          "l": "the hour the guns stopped on 11 November"
+        }
+      ],
+      "map": {
+        "focus": [
+          "276",
+          "040",
+          "348",
+          "792",
+          "100"
+        ],
+        "other": [
+          "250",
+          "826",
+          "643",
+          "380",
+          "688",
+          "840"
+        ],
+        "focus_label": "Central Powers (today's borders)",
+        "other_label": "Main Allied powers"
+      },
+      "myth": {
+        "claim": "The war happened only because of one assassination.",
+        "fact": "The assassination was only the spark. The real causes were rival alliances, an arms race, competition for empires and strong nationalism. Historians remember them as MAIN: militarism, alliances, imperialism, nationalism."
+      },
+      "pakistan": "Sepoy Khudadad Khan from Chakwal became the first soldier from South Asia to win the Victoria Cross, Britain's highest award for bravery, for holding his position in Belgium in October 1914. The breakup of the Ottoman Empire also sparked the Khilafat Movement among Muslims in British India.",
+      "quiz": {
+        "q": "Who was killed in Sarajevo in 1914?",
+        "options": [
+          "Kaiser Wilhelm",
+          "Archduke Franz Ferdinand",
+          "Tsar Nicholas"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Encyclopaedia Britannica: World War I",
+        "Imperial War Museums: Khudadad Khan VC",
+        "Treaty of Versailles (1919)"
+      ]
+    },
+    {
+      "title": "World War Two in numbers",
+      "category": "History",
+      "hook": "About 3 percent of every person alive in 1940 died in the Second World War.",
+      "story": [
+        "The Second World War began on 1 September 1939, when Nazi Germany under Adolf Hitler invaded Poland. Britain and France declared war two days later. Germany quickly conquered much of Europe, including France in 1940. In June 1941, Hitler invaded the Soviet Union, and in December 1941 Japan attacked the American base at Pearl Harbor, bringing the United States into the war. It became a fight between the Axis (Germany, Italy and Japan) and the Allies (Britain, the Soviet Union, the United States, China and others).",
+        "It was the deadliest war in history. The Soviet Union alone lost about 27 million people. In the Holocaust, Nazi Germany murdered about six million Jews, along with millions of others. The turning points came in 1942 and 1943 at Stalingrad in Russia, El Alamein in Egypt and Midway in the Pacific. On 6 June 1944, D-Day, Allied troops landed in France.",
+        "Germany surrendered on 8 May 1945. In August 1945, the United States dropped atomic bombs on Hiroshima and Nagasaki, the only time nuclear weapons have ever been used in war, and Japan surrendered. The war created the United Nations, made the US and the Soviet Union the two superpowers, and left Britain too weak to hold on to its empire."
+      ],
+      "timeline": [
+        {
+          "y": "1 Sep 1939",
+          "t": "Germany invades Poland"
+        },
+        {
+          "y": "Jun 1941",
+          "t": "Germany invades the Soviet Union"
+        },
+        {
+          "y": "Dec 1941",
+          "t": "Pearl Harbor: USA enters the war"
+        },
+        {
+          "y": "1942–43",
+          "t": "Stalingrad, El Alamein and Midway"
+        },
+        {
+          "y": "6 Jun 1944",
+          "t": "D-Day landings in France"
+        },
+        {
+          "y": "8 May 1945",
+          "t": "Germany surrenders"
+        },
+        {
+          "y": "Aug 1945",
+          "t": "Atomic bombs; Japan surrenders"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "70–85 million",
+          "l": "people killed"
+        },
+        {
+          "n": "~27 million",
+          "l": "Soviet deaths, the most of any country"
+        },
+        {
+          "n": "2.5 million",
+          "l": "volunteers in the British Indian Army"
+        },
+        {
+          "n": "6",
+          "l": "years of war (1939–1945)"
+        }
+      ],
+      "map": {
+        "focus": [
+          "276",
+          "380",
+          "392"
+        ],
+        "other": [
+          "826",
+          "840",
+          "643",
+          "156",
+          "250"
+        ],
+        "focus_label": "Axis powers",
+        "other_label": "Main Allied powers"
+      },
+      "myth": {
+        "claim": "The United States won the war almost by itself.",
+        "fact": "The Soviet Union suffered the greatest losses and fought most of Germany's army on the Eastern Front. Britain, China, the Commonwealth and the British Indian Army also played huge roles."
+      },
+      "pakistan": "The British Indian Army of about 2.5 million men was the largest volunteer army in history, and many of its soldiers came from areas that are now Pakistan. The war left Britain exhausted, which helped speed up independence and the creation of Pakistan in 1947.",
+      "quiz": {
+        "q": "Which event brought the United States into the war?",
+        "options": [
+          "D-Day",
+          "Pearl Harbor",
+          "Stalingrad"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Encyclopaedia Britannica: World War II casualties",
+        "US Holocaust Memorial Museum",
+        "Commonwealth War Graves Commission: Indian Army"
+      ]
+    },
+    {
+      "title": "The Cuban Missile Crisis: 13 days at the edge of nuclear war",
+      "category": "History",
+      "hook": "On one day in October 1962, a single Soviet officer refused to fire a nuclear torpedo. Many historians believe he may have saved the world.",
+      "story": [
+        "In 1959, Fidel Castro took power in Cuba, just 145 kilometres from the United States, and moved closer to the Soviet Union. In 1961, a US-backed invasion at the Bay of Pigs failed. Soviet leader Nikita Khrushchev then secretly placed nuclear missiles in Cuba, partly in answer to American missiles in Turkey and Italy that could reach the Soviet Union.",
+        "On 14 October 1962, an American U-2 spy plane photographed the missile sites. President John F. Kennedy announced on 22 October that the US Navy would 'quarantine' Cuba, stopping Soviet ships from bringing more weapons. For days the world waited. On 27 October, now called Black Saturday, an American plane was shot down over Cuba, and US ships dropped depth charges near a Soviet submarine. Its captain wanted to fire a nuclear torpedo, but the submarine's second-in-command, Vasili Arkhipov, refused to agree.",
+        "On 28 October, Khrushchev agreed to remove the missiles. In return, the US promised not to invade Cuba and, in a secret deal kept hidden for years, to remove its missiles from Turkey. Both sides were so shaken that they set up a direct hotline between Washington and Moscow in 1963 and signed a treaty banning nuclear tests in the air."
+      ],
+      "timeline": [
+        {
+          "y": "1959",
+          "t": "Castro takes power in Cuba"
+        },
+        {
+          "y": "1961",
+          "t": "Bay of Pigs invasion fails"
+        },
+        {
+          "y": "14 Oct 1962",
+          "t": "U-2 photographs the missile sites"
+        },
+        {
+          "y": "22 Oct 1962",
+          "t": "Kennedy announces the naval quarantine"
+        },
+        {
+          "y": "27 Oct 1962",
+          "t": "Black Saturday: closest moment to nuclear war"
+        },
+        {
+          "y": "28 Oct 1962",
+          "t": "Khrushchev agrees to remove the missiles"
+        },
+        {
+          "y": "1963",
+          "t": "Hotline set up; Partial Test Ban Treaty"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "13",
+          "l": "days of crisis"
+        },
+        {
+          "n": "145 km",
+          "l": "from Cuba to the United States"
+        },
+        {
+          "n": "1",
+          "l": "officer who refused to launch"
+        },
+        {
+          "n": "1963",
+          "l": "Washington–Moscow hotline opens"
+        }
+      ],
+      "map": {
+        "focus": [
+          "192"
+        ],
+        "other": [
+          "840",
+          "643",
+          "792"
+        ],
+        "focus_label": "Cuba",
+        "other_label": "United States, Soviet Union and Turkey"
+      },
+      "myth": {
+        "claim": "The Soviets simply backed down and lost.",
+        "fact": "It was a trade. The US secretly agreed to remove its nuclear missiles from Turkey and publicly promised not to invade Cuba. The Turkey part was kept secret for years."
+      },
+      "pakistan": "The crisis showed how dangerous nuclear rivals can be without communication. That is why Pakistan and India later set up their own hotlines and, in 1988, agreed not to attack each other's nuclear facilities.",
+      "quiz": {
+        "q": "What did the US secretly agree to remove?",
+        "options": [
+          "Missiles from Turkey",
+          "Troops from Germany",
+          "Ships from Japan"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "US Office of the Historian: The Cuban Missile Crisis",
+        "National Security Archive: the B-59 submarine incident",
+        "Partial Test Ban Treaty (1963)"
+      ]
+    },
+    {
+      "title": "China's Belt and Road: a new Silk Road",
+      "category": "Economy",
+      "hook": "A famous story says China 'seized' a Sri Lankan port for unpaid debts. Researchers who studied the deal found that is not what happened.",
+      "story": [
+        "In 2013, President Xi Jinping announced two big plans: a 'Silk Road Economic Belt' over land, in a speech in Kazakhstan, and a '21st-century Maritime Silk Road' over sea, in Indonesia. Together they became the Belt and Road Initiative. China lends money and sends companies to build ports, railways, roads, power plants and pipelines across Asia, Africa, Europe and Latin America. Around 150 countries have signed up.",
+        "Supporters say it fills a real gap, because many poorer countries need infrastructure that Western lenders were not funding. Critics say some projects are too expensive, not open enough about their terms, and leave countries with heavy debts to China. Both sides point to real examples. Some projects have transformed transport and electricity, while others have struggled.",
+        "The most famous case is the Hambantota port in Sri Lanka. In 2017 Sri Lanka leased it to a Chinese company for 99 years for 1.12 billion dollars. It is often described as a debt trap, but studies by Chatham House and other researchers found there was no swap of debt for the port. Sri Lanka chose the lease to raise cash, and used it to pay other debts, most of which were owed to other lenders, not China."
+      ],
+      "timeline": [
+        {
+          "y": "2013",
+          "t": "Xi announces the Belt and the Road"
+        },
+        {
+          "y": "2015",
+          "t": "CPEC launched with Pakistan"
+        },
+        {
+          "y": "2017",
+          "t": "Hambantota port lease and first Belt and Road Forum"
+        },
+        {
+          "y": "2020s",
+          "t": "Shift towards smaller, 'small and beautiful' projects"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~150",
+          "l": "countries signed up"
+        },
+        {
+          "n": "2013",
+          "l": "year the initiative began"
+        },
+        {
+          "n": "99 years",
+          "l": "Hambantota port lease"
+        },
+        {
+          "n": "$1.12 bn",
+          "l": "paid for the Hambantota lease"
+        }
+      ],
+      "map": {
+        "focus": [
+          "156"
+        ],
+        "other": [
+          "586",
+          "144",
+          "398",
+          "360"
+        ],
+        "focus_label": "China",
+        "other_label": "Pakistan, Sri Lanka, Kazakhstan, Indonesia"
+      },
+      "myth": {
+        "claim": "China seized Sri Lanka's Hambantota port because Sri Lanka could not repay its debts.",
+        "fact": "Sri Lanka leased the port for cash in 2017. Researchers found no debt-for-port swap, and most of Sri Lanka's debt problem came from other lenders."
+      },
+      "pakistan": "The China-Pakistan Economic Corridor (CPEC), launched in 2015, is called the flagship project of the Belt and Road. It links Gwadar on the Arabian Sea to Xinjiang in western China through roads, power plants and the Gwadar port.",
+      "quiz": {
+        "q": "What is CPEC's role in the Belt and Road?",
+        "options": [
+          "Its flagship project",
+          "A rival plan",
+          "A Chinese bank"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "Chatham House, 'Debunking the Myth of Debt-trap Diplomacy' (2020)",
+        "Johns Hopkins SAIS China Africa Research Initiative",
+        "Government of Pakistan CPEC Authority"
+      ]
+    },
+    {
+      "title": "BRICS: from a bank's report to a global club",
+      "category": "World Organisations",
+      "hook": "The name BRIC was invented in 2001 by an economist at an American bank, Goldman Sachs. Eight years later, the countries actually started meeting.",
+      "story": [
+        "In 2001, economist Jim O'Neill wrote a report saying that Brazil, Russia, India and China would become giant economies, and he called them the BRICs. The countries liked the idea and started meeting, and their first leaders' summit took place in Yekaterinburg, Russia, in 2009. South Africa joined in 2010, and the S was added to the name.",
+        "BRICS countries want a bigger say in a world system they feel is dominated by the West, especially in the IMF, the World Bank and the UN Security Council. In 2014 they agreed to create the New Development Bank, based in Shanghai, to lend money for infrastructure. Some members also trade with each other more and more in their own currencies instead of the US dollar.",
+        "The group expanded in 2024 with Egypt, Ethiopia, Iran and the United Arab Emirates, and Indonesia joined in January 2025. Saudi Arabia was invited too, and the 2025 and 2026 chairs counted it among the 11 members. The expanded BRICS has about half the world's population and around 40 percent of world GDP. But its members are very different, and India and China, or Iran and the UAE, often disagree."
+      ],
+      "timeline": [
+        {
+          "y": "2001",
+          "t": "Jim O'Neill coins the term BRIC"
+        },
+        {
+          "y": "2009",
+          "t": "First leaders' summit in Russia"
+        },
+        {
+          "y": "2010",
+          "t": "South Africa joins"
+        },
+        {
+          "y": "2014",
+          "t": "New Development Bank agreed"
+        },
+        {
+          "y": "2024–25",
+          "t": "Egypt, Ethiopia, Iran, UAE and Indonesia join"
+        },
+        {
+          "y": "Sep 2026",
+          "t": "18th summit in New Delhi"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "11",
+          "l": "members in 2026"
+        },
+        {
+          "n": "~50%",
+          "l": "of the world's population"
+        },
+        {
+          "n": "~40%",
+          "l": "of world GDP"
+        },
+        {
+          "n": "2023",
+          "l": "year Pakistan applied to join"
+        }
+      ],
+      "map": {
+        "focus": [
+          "076",
+          "643",
+          "356",
+          "156",
+          "710",
+          "818",
+          "231",
+          "364",
+          "784",
+          "360",
+          "682"
+        ],
+        "other": [
+          "586"
+        ],
+        "focus_label": "BRICS members",
+        "other_label": "Pakistan (has applied)"
+      },
+      "myth": {
+        "claim": "BRICS has created a single currency to replace the US dollar.",
+        "fact": "There is no common BRICS currency. Members have only agreed to trade more in their own national currencies, and countries like India have said they are not planning a shared currency."
+      },
+      "pakistan": "Pakistan applied for BRICS membership in 2023, with support from China and Russia. India's membership is seen as a major obstacle, because decisions in BRICS are made by consensus.",
+      "quiz": {
+        "q": "Who invented the name BRIC?",
+        "options": [
+          "Vladimir Putin",
+          "An economist at Goldman Sachs",
+          "The United Nations"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Goldman Sachs, 'Building Better Global Economic BRICs' (2001)",
+        "BRICS New Delhi Declaration (September 2026)",
+        "New Development Bank official site"
+      ]
+    },
+    {
+      "title": "OPEC and the 1973 oil shock",
+      "category": "Economy",
+      "hook": "In just a few months of 1973–74, the price of oil roughly quadrupled. Petrol queues appeared in rich countries, and the Gulf began to grow rich.",
+      "story": [
+        "In September 1960, five oil-producing countries, Iran, Iraq, Kuwait, Saudi Arabia and Venezuela, met in Baghdad and founded the Organization of the Petroleum Exporting Countries, OPEC. Their goal was to take more control of their oil from the big Western companies and coordinate how much they produced, which affects the price.",
+        "OPEC's moment of power came in October 1973. During the Arab-Israeli war of that month, Arab oil producers cut production and stopped selling oil to the United States, the Netherlands and other countries that supported Israel. The price of oil rose from about 3 dollars a barrel to around 12 dollars by early 1974. Rich countries faced long petrol queues, high inflation and recession, while oil money transformed the Gulf states.",
+        "Today OPEC works with other producers such as Russia in a wider group called OPEC+, formed in 2016. Its membership has changed many times. Angola left in 2024, and the United Arab Emirates left on 1 May 2026, leaving 11 members. OPEC's influence is still large, but the biggest oil producer in the world, the United States, is not a member."
+      ],
+      "timeline": [
+        {
+          "y": "1960",
+          "t": "OPEC founded in Baghdad by five countries"
+        },
+        {
+          "y": "1973",
+          "t": "Arab oil embargo during the October war"
+        },
+        {
+          "y": "1974",
+          "t": "Oil price around four times higher"
+        },
+        {
+          "y": "2016",
+          "t": "OPEC+ formed with Russia and others"
+        },
+        {
+          "y": "2024",
+          "t": "Angola leaves OPEC"
+        },
+        {
+          "y": "May 2026",
+          "t": "UAE leaves OPEC and OPEC+"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "5",
+          "l": "founding members in 1960"
+        },
+        {
+          "n": "~4x",
+          "l": "rise in oil price, 1973–74"
+        },
+        {
+          "n": "11",
+          "l": "members after the UAE left in 2026"
+        },
+        {
+          "n": "Vienna",
+          "l": "where OPEC's headquarters is"
+        }
+      ],
+      "map": {
+        "focus": [
+          "012",
+          "178",
+          "226",
+          "266",
+          "364",
+          "368",
+          "414",
+          "434",
+          "566",
+          "682",
+          "862"
+        ],
+        "other": [
+          "784",
+          "643"
+        ],
+        "focus_label": "OPEC members (2026)",
+        "other_label": "UAE (left 2026) and Russia (OPEC+)"
+      },
+      "myth": {
+        "claim": "OPEC controls most of the world's oil production.",
+        "fact": "OPEC members hold most of the world's proven oil reserves, but they produce well under half of the world's oil. The largest producer, the United States, is not a member."
+      },
+      "pakistan": "The oil boom that began in 1973 created millions of jobs in the Gulf. Pakistani workers went there in large numbers from the 1970s, and the money they send home is still one of Pakistan's biggest sources of foreign exchange. In February 1974, Lahore hosted the famous OIC summit as Muslim oil states gained new influence.",
+      "quiz": {
+        "q": "Where was OPEC founded?",
+        "options": [
+          "Riyadh",
+          "Baghdad",
+          "Vienna"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "OPEC official history and member list",
+        "US Energy Information Administration",
+        "US Office of the Historian: The 1973 oil embargo",
+        "UAE news agency WAM on OPEC exit (2026)"
+      ]
+    },
+    {
+      "title": "Bretton Woods: the hotel meeting that created the IMF and World Bank",
+      "category": "Economy",
+      "hook": "In July 1944, while the war was still being fought, 44 countries met in a mountain hotel in America and designed the world's money system.",
+      "story": [
+        "In July 1944, delegates from 44 countries met at a hotel in Bretton Woods, New Hampshire. They wanted to avoid the mistakes of the 1930s, when countries fought trade wars and devalued their currencies, which deepened the Great Depression and helped lead to war. The two leading minds were the British economist John Maynard Keynes and the American official Harry Dexter White.",
+        "They created two institutions. The International Monetary Fund lends to countries facing a balance-of-payments crisis, when they cannot pay for imports or debts. The International Bank for Reconstruction and Development, now part of the World Bank, lends for long-term projects, first rebuilding Europe, later development in poorer countries. They also fixed the US dollar to gold at 35 dollars an ounce, and other currencies to the dollar.",
+        "That fixed system ended on 15 August 1971, when President Nixon stopped exchanging dollars for gold. Since then, most currencies have floated. By an unwritten tradition, the IMF is led by a European and the World Bank by an American. Voting depends on how much money each country puts in, so the United States, with about 16.5 percent of the IMF's votes, can block its biggest decisions, which need 85 percent."
+      ],
+      "timeline": [
+        {
+          "y": "Jul 1944",
+          "t": "Bretton Woods conference"
+        },
+        {
+          "y": "1945",
+          "t": "IMF and World Bank founded"
+        },
+        {
+          "y": "1950",
+          "t": "Pakistan joins the IMF"
+        },
+        {
+          "y": "1958",
+          "t": "Pakistan's first IMF programme"
+        },
+        {
+          "y": "Aug 1971",
+          "t": "Nixon ends the dollar's link to gold"
+        },
+        {
+          "y": "2024",
+          "t": "Pakistan's 25th IMF programme approved"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "44",
+          "l": "countries at Bretton Woods"
+        },
+        {
+          "n": "$35",
+          "l": "price of an ounce of gold under the system"
+        },
+        {
+          "n": "191",
+          "l": "IMF member countries today"
+        },
+        {
+          "n": "~16.5%",
+          "l": "of IMF votes held by the United States"
+        }
+      ],
+      "map": {
+        "focus": [
+          "840"
+        ],
+        "other": [
+          "826",
+          "586"
+        ],
+        "focus_label": "United States (host, largest shareholder)",
+        "other_label": "Britain (Keynes) and Pakistan (member since 1950)"
+      },
+      "myth": {
+        "claim": "The IMF is part of the US government.",
+        "fact": "The IMF is owned by its 191 member countries. But because votes depend on money contributed, the US has the largest share and can block major decisions on its own."
+      },
+      "pakistan": "Pakistan joined the IMF in 1950 and took its first programme in 1958. The 7 billion dollar programme approved in 2024 is its 25th, which is why IMF conditions shape so many Pakistani budgets.",
+      "quiz": {
+        "q": "Which two institutions were created at Bretton Woods?",
+        "options": [
+          "UN and NATO",
+          "IMF and World Bank",
+          "WTO and OPEC"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "IMF: History of the IMF and member list",
+        "World Bank Group history",
+        "IMF quotas and voting power table"
+      ]
+    },
+    {
+      "title": "The 2008 financial crisis: when banks nearly broke the world",
+      "category": "Economy",
+      "hook": "On 15 September 2008, Lehman Brothers, a 158-year-old American bank, collapsed. It is still the largest bankruptcy in US history.",
+      "story": [
+        "In the early 2000s, US house prices rose fast, and banks gave mortgages to many people who could not really afford them, known as subprime loans. Banks then bundled thousands of these loans into complicated investments and sold them around the world. Rating agencies often gave them top safety grades. Everyone assumed house prices would keep rising.",
+        "When prices began to fall in 2006 and 2007, many borrowers stopped paying, and those investments lost much of their value. Nobody knew which banks were holding the bad loans, so banks stopped trusting and lending to each other. On 15 September 2008, Lehman Brothers collapsed. Within days, the giant insurer AIG had to be rescued, and stock markets crashed around the world.",
+        "Governments stepped in with huge rescue plans. The US Congress approved a 700 billion dollar fund called TARP, and central banks cut interest rates close to zero. In November 2008, the G20 leaders met for the first time to coordinate a response. The world fell into the deepest recession since the 1930s, and US unemployment reached 10 percent in 2009."
+      ],
+      "timeline": [
+        {
+          "y": "2004–06",
+          "t": "US housing bubble and subprime lending"
+        },
+        {
+          "y": "2007",
+          "t": "House prices fall; first big losses"
+        },
+        {
+          "y": "15 Sep 2008",
+          "t": "Lehman Brothers collapses"
+        },
+        {
+          "y": "Oct 2008",
+          "t": "US approves the $700 billion TARP rescue"
+        },
+        {
+          "y": "Nov 2008",
+          "t": "First G20 leaders' summit"
+        },
+        {
+          "y": "2009",
+          "t": "Deep global recession"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "$639 bn",
+          "l": "Lehman's assets when it failed"
+        },
+        {
+          "n": "$700 bn",
+          "l": "US rescue fund (TARP)"
+        },
+        {
+          "n": "10%",
+          "l": "US unemployment peak (2009)"
+        },
+        {
+          "n": "$7.6 bn",
+          "l": "IMF loan Pakistan took in Nov 2008"
+        }
+      ],
+      "map": {
+        "focus": [
+          "840"
+        ],
+        "other": [
+          "826",
+          "276",
+          "250",
+          "392"
+        ],
+        "focus_label": "United States (where it started)",
+        "other_label": "Other hard-hit economies"
+      },
+      "myth": {
+        "claim": "The 700 billion dollars was simply handed to banks and lost.",
+        "fact": "The money was mostly lent or invested, and the banks repaid it with interest. The US Treasury reported that the bank part of the rescue made a small profit; the main costs came from housing help and the car industry."
+      },
+      "pakistan": "The crisis hit Pakistan through falling exports and an oil-price shock, and in November 2008 Pakistan took a 7.6 billion dollar IMF loan. Also, on 31 October 2008, an unknown person called Satoshi Nakamoto published the Bitcoin paper, partly as a reaction to the banking crisis.",
+      "quiz": {
+        "q": "Which bank's collapse in 2008 became the largest bankruptcy in US history?",
+        "options": [
+          "Lehman Brothers",
+          "Goldman Sachs",
+          "Citibank"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "US Financial Crisis Inquiry Commission Report (2011)",
+        "US Treasury: TARP programmes",
+        "IMF press release on Pakistan Stand-By Arrangement (November 2008)"
+      ]
+    },
+    {
+      "title": "The Arab Spring: how one protest shook the Arab world",
+      "category": "War & Conflict",
+      "hook": "In December 2010, a young fruit seller in a small Tunisian town protested after officials took his cart. Within months, four Arab leaders had lost power.",
+      "story": [
+        "On 17 December 2010, in Sidi Bouzid, Tunisia, a 26-year-old street vendor named Mohamed Bouazizi was humiliated by officials who took his goods. In desperation he set himself on fire outside a government office, and he died weeks later. His story spread, and it touched millions of young Arabs who faced the same unemployment, rising food prices and corruption. Protests spread across Tunisia, and on 14 January 2011, President Ben Ali, in power for 23 years, fled the country.",
+        "Egypt followed. After 18 days of huge protests centred on Tahrir Square in Cairo, President Hosni Mubarak resigned on 11 February 2011 after almost 30 years in power. In Libya, the uprising turned into a civil war, NATO launched air strikes under a UN resolution, and Muammar Gaddafi was killed in October 2011. Yemen's president handed over power in 2012. In Syria, protests that began in March 2011 led to a long and devastating civil war, and in Bahrain the protests were crushed.",
+        "The results were mostly disappointing. Egypt elected Mohamed Morsi in 2012, but the army removed him in 2013. Libya, Yemen and Syria fell into long wars. Tunisia was the one country that built a democracy for a decade, until President Kais Saied took sweeping powers in 2021."
+      ],
+      "timeline": [
+        {
+          "y": "Dec 2010",
+          "t": "Protests begin in Sidi Bouzid, Tunisia"
+        },
+        {
+          "y": "Jan 2011",
+          "t": "Tunisia's Ben Ali flees"
+        },
+        {
+          "y": "Feb 2011",
+          "t": "Egypt's Mubarak resigns"
+        },
+        {
+          "y": "Mar 2011",
+          "t": "Syria protests; NATO strikes in Libya"
+        },
+        {
+          "y": "Oct 2011",
+          "t": "Gaddafi killed in Libya"
+        },
+        {
+          "y": "2013",
+          "t": "Egypt's army removes President Morsi"
+        },
+        {
+          "y": "2021",
+          "t": "Tunisia's president takes sweeping powers"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "18",
+          "l": "days of protest that removed Mubarak"
+        },
+        {
+          "n": "4",
+          "l": "leaders removed (Tunisia, Egypt, Libya, Yemen)"
+        },
+        {
+          "n": "23",
+          "l": "years Ben Ali had ruled Tunisia"
+        },
+        {
+          "n": "1",
+          "l": "country that built a democracy for a decade"
+        }
+      ],
+      "map": {
+        "focus": [
+          "788",
+          "818",
+          "434",
+          "887",
+          "760"
+        ],
+        "other": [
+          "048",
+          "504",
+          "012",
+          "400"
+        ],
+        "focus_label": "Major uprisings",
+        "other_label": "Smaller protests"
+      },
+      "myth": {
+        "claim": "Facebook and Twitter caused the Arab Spring.",
+        "fact": "The causes were deeper: unemployment, rising food prices, corruption and decades of rule by the same leaders. Social media helped people share videos and organise, but it did not create the anger."
+      },
+      "pakistan": "The Arab Spring showed how quickly anger can spread when young people have no jobs and no voice. With most of its population under 30, Pakistan's own youth challenge is closely linked to this lesson, and it is a good point to raise in a group discussion.",
+      "quiz": {
+        "q": "In which country did the Arab Spring begin?",
+        "options": [
+          "Egypt",
+          "Tunisia",
+          "Syria"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Encyclopaedia Britannica: Arab Spring",
+        "UN Security Council resolution 1973 (Libya, 2011)",
+        "Carnegie Endowment: Arab Spring analysis"
+      ]
+    },
+    {
+      "title": "Syria: from a schoolboys' graffiti to the fall of Assad",
+      "category": "War & Conflict",
+      "hook": "Syria's war began in 2011 after teenagers in the town of Daraa were arrested for writing anti-government graffiti. The war that followed ended 53 years of Assad family rule.",
+      "story": [
+        "Hafez al-Assad took power in Syria in 1971, and his son Bashar took over in 2000. In March 2011, during the Arab Spring, security forces in the southern town of Daraa arrested and mistreated a group of teenagers for writing anti-government slogans on a school wall. Protests spread across the country, and the government answered with force. By 2012 the uprising had become a full civil war.",
+        "The war grew into one of the most complicated in modern history. Iran, Hezbollah and, from September 2015, Russia's air force fought for Assad. Various rebel groups were backed by Turkey, Gulf states and the West. In 2014 ISIS declared a 'caliphate' across parts of Syria and Iraq, and a US-led coalition with Kurdish fighters fought to destroy it. Chemical weapons were used on civilians, including a 2013 attack near Damascus. Around half a million people were killed, and more than six million Syrians fled the country.",
+        "By 2020 the front lines had frozen, and Assad seemed to have won. But in late November 2024, rebels led by the group Hayat Tahrir al-Sham (HTS) launched a surprise offensive. Aleppo fell within days, and on 8 December 2024 they entered Damascus. Assad fled to Moscow, ending 53 years of his family's rule. HTS leader Ahmed al-Sharaa became transitional president in January 2025."
+      ],
+      "now": "As of late 2026, Syria is in a fragile transition under al-Sharaa's government, trying to rebuild the state and the economy after 13 years of war.",
+      "timeline": [
+        {
+          "y": "1971",
+          "t": "Hafez al-Assad takes power"
+        },
+        {
+          "y": "Mar 2011",
+          "t": "Daraa protests start the uprising"
+        },
+        {
+          "y": "2013",
+          "t": "Chemical attack near Damascus"
+        },
+        {
+          "y": "2014",
+          "t": "ISIS declares its 'caliphate'"
+        },
+        {
+          "y": "Sep 2015",
+          "t": "Russia joins the war for Assad"
+        },
+        {
+          "y": "8 Dec 2024",
+          "t": "Rebels take Damascus; Assad flees"
+        },
+        {
+          "y": "Jan 2025",
+          "t": "Ahmed al-Sharaa becomes transitional president"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "53",
+          "l": "years of Assad family rule"
+        },
+        {
+          "n": "~500,000",
+          "l": "people killed in the war"
+        },
+        {
+          "n": "6 million+",
+          "l": "Syrians who fled abroad"
+        },
+        {
+          "n": "11",
+          "l": "days from the rebel offensive to Damascus"
+        }
+      ],
+      "map": {
+        "focus": [
+          "760"
+        ],
+        "other": [
+          "792",
+          "422",
+          "400",
+          "368",
+          "364",
+          "643"
+        ],
+        "focus_label": "Syria",
+        "other_label": "Neighbours and outside powers involved"
+      },
+      "myth": {
+        "claim": "Syria's war was only a fight between Assad and ISIS.",
+        "fact": "ISIS was only one of many sides. Most of the fighting was between the government and many different rebel groups, with Russia, Iran, Turkey, the US and Gulf states all involved."
+      },
+      "pakistan": "Syria's refugee crisis was the largest in the world in its time. Pakistan understands this better than most countries, because it has hosted millions of Afghan refugees for more than forty years.",
+      "quiz": {
+        "q": "When did Assad's government fall?",
+        "options": [
+          "2015",
+          "2020",
+          "2024"
+        ],
+        "answer": 2
+      },
+      "sources": [
+        "UNHCR: Syria refugee crisis",
+        "Syrian Observatory for Human Rights casualty estimates",
+        "Council on Foreign Relations: Conflict in Syria",
+        "European Union Agency for Asylum: Syria country guidance (2026)"
+      ]
+    },
+    {
+      "title": "The South China Sea: six claimants, one crowded sea",
+      "category": "Geography & Power",
+      "hook": "About a third of the world's sea trade passes through the South China Sea, and since 2013 China has built artificial islands there out of reefs.",
+      "story": [
+        "The South China Sea lies between China, Vietnam, the Philippines, Malaysia, Brunei and Taiwan. It holds rich fishing grounds, possible oil and gas, and some of the busiest shipping lanes on Earth. Six governments claim parts of it, especially the Paracel and Spratly island groups, many of which are tiny rocks and reefs.",
+        "China's claim is marked on its maps by a U-shaped 'nine-dash line' that covers most of the sea. The line comes from a 1947 map drawn by the Republic of China before the communist revolution. Since 2013, China has turned several reefs into artificial islands of about 3,200 acres, with runways, ports and military facilities.",
+        "In 2013 the Philippines took China to an international tribunal under the UN Convention on the Law of the Sea. On 12 July 2016, the tribunal ruled that the nine-dash line has no legal basis. China rejected the ruling and refused to take part. Today Chinese and Philippine ships often clash near disputed reefs, and the United States sends warships through the area in what it calls freedom-of-navigation operations."
+      ],
+      "timeline": [
+        {
+          "y": "1947",
+          "t": "Republic of China draws the original dashed line"
+        },
+        {
+          "y": "1974",
+          "t": "China takes the Paracel Islands from South Vietnam"
+        },
+        {
+          "y": "1982",
+          "t": "UN Convention on the Law of the Sea signed"
+        },
+        {
+          "y": "2013",
+          "t": "China begins building artificial islands"
+        },
+        {
+          "y": "2016",
+          "t": "Tribunal rules against the nine-dash line"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "6",
+          "l": "governments with claims"
+        },
+        {
+          "n": "~1/3",
+          "l": "of global sea trade passes through"
+        },
+        {
+          "n": "~3,200",
+          "l": "acres of artificial islands built by China"
+        },
+        {
+          "n": "2016",
+          "l": "year of the tribunal ruling"
+        }
+      ],
+      "map": {
+        "focus": [
+          "156"
+        ],
+        "other": [
+          "704",
+          "608",
+          "458",
+          "096",
+          "158"
+        ],
+        "focus_label": "China",
+        "other_label": "Other claimants"
+      },
+      "myth": {
+        "claim": "The dispute is only between China and the Philippines.",
+        "fact": "There are six claimants: China, Taiwan, Vietnam, the Philippines, Malaysia and Brunei. The China-Philippines clashes are simply the ones most often in the news."
+      },
+      "pakistan": "Pakistan supports China's position that the dispute should be settled through direct talks between the countries involved. It is a good example of how Pakistan's close ties with China shape its foreign policy votes.",
+      "quiz": {
+        "q": "What did the 2016 tribunal rule about the nine-dash line?",
+        "options": [
+          "It is fully legal",
+          "It has no legal basis",
+          "It belongs to Vietnam"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "Permanent Court of Arbitration: South China Sea Arbitration award (12 July 2016)",
+        "CSIS Asia Maritime Transparency Initiative",
+        "UNCTAD Review of Maritime Transport"
+      ]
+    },
+    {
+      "title": "Taiwan: the island at the centre of US-China rivalry",
+      "category": "Geography & Power",
+      "hook": "One company on Taiwan, TSMC, makes most of the world's most advanced computer chips, the chips inside the newest phones and AI systems.",
+      "story": [
+        "At the end of China's civil war in 1949, the communists under Mao Zedong won the mainland and founded the People's Republic of China. The defeated government, the Republic of China led by Chiang Kai-shek, moved to the island of Taiwan. Both governments claimed to be the only real China. For years the Republic of China held China's seat at the UN, but in 1971 UN General Assembly Resolution 2758 gave the seat to Beijing.",
+        "In 1979 the United States switched its official recognition to Beijing, but through the Taiwan Relations Act it kept close unofficial ties and continued selling Taiwan weapons. Taiwan, once under martial law, became a democracy: martial law ended in 1987 and Taiwan held its first direct presidential election in 1996. Today only about a dozen countries officially recognise Taiwan.",
+        "Beijing says Taiwan is part of China and must be reunified, by force if necessary. Taiwan's elected government says it is already a self-governing country and its future must be decided by its people. A war over Taiwan would be disastrous for the world economy, partly because Taiwan produces most of the world's most advanced chips."
+      ],
+      "timeline": [
+        {
+          "y": "1949",
+          "t": "Republic of China government moves to Taiwan"
+        },
+        {
+          "y": "1971",
+          "t": "UN gives China's seat to Beijing"
+        },
+        {
+          "y": "1979",
+          "t": "US recognises Beijing; Taiwan Relations Act"
+        },
+        {
+          "y": "1987",
+          "t": "Martial law ends in Taiwan"
+        },
+        {
+          "y": "1996",
+          "t": "First direct presidential election"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~180 km",
+          "l": "width of the Taiwan Strait"
+        },
+        {
+          "n": "~12",
+          "l": "countries officially recognise Taiwan"
+        },
+        {
+          "n": "1971",
+          "l": "UN Resolution 2758"
+        },
+        {
+          "n": "~23 million",
+          "l": "people live in Taiwan"
+        }
+      ],
+      "map": {
+        "focus": [
+          "158"
+        ],
+        "other": [
+          "156",
+          "392",
+          "608"
+        ],
+        "focus_label": "Taiwan",
+        "other_label": "China, Japan and the Philippines"
+      },
+      "myth": {
+        "claim": "Taiwan has always been governed from Beijing.",
+        "fact": "Taiwan was ruled by China's Qing dynasty from 1683, by Japan from 1895 to 1945, and by the Republic of China since 1945. The People's Republic of China has never governed it."
+      },
+      "views": [
+        {
+          "who": "Beijing says",
+          "text": "Taiwan is a province of China, and Resolution 2758 settled that it belongs to the People's Republic."
+        },
+        {
+          "who": "Taiwan's government says",
+          "text": "Taiwan is a self-governing democracy, and Resolution 2758 only decided who holds China's UN seat, not Taiwan's status."
+        }
+      ],
+      "pakistan": "Pakistan firmly follows the One-China policy and recognises only the People's Republic of China. This has been a constant part of the Pakistan-China friendship since diplomatic relations began in 1951.",
+      "quiz": {
+        "q": "Which UN resolution gave China's seat to Beijing in 1971?",
+        "options": [
+          "Resolution 47",
+          "Resolution 2758",
+          "Resolution 181"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UN General Assembly resolution 2758 (1971)",
+        "Taiwan Relations Act (1979)",
+        "Encyclopaedia Britannica: Taiwan history"
+      ]
+    },
+    {
+      "title": "The 1991 Gulf War and the story that turned out to be false",
+      "category": "War & Conflict",
+      "hook": "A tearful girl told US lawmakers she saw Iraqi soldiers taking babies out of hospital incubators. Later it was revealed she was the Kuwaiti ambassador's daughter.",
+      "story": [
+        "On 2 August 1990, Iraq's leader Saddam Hussein invaded Kuwait. Iraq was deep in debt after its eight-year war with Iran, accused Kuwait of producing too much oil and stealing from a shared oilfield, and claimed Kuwait was historically part of Iraq. Within hours, Iraq controlled the small country.",
+        "The UN demanded withdrawal and placed sanctions on Iraq. In November 1990, Security Council Resolution 678 authorised the use of force if Iraq did not leave by 15 January 1991. A US-led coalition of about 35 countries, including Pakistan, gathered in Saudi Arabia. The air war began on 17 January 1991, and the ground war lasted only about 100 hours, from 24 to 28 February. As they retreated, Iraqi forces set more than 600 Kuwaiti oil wells on fire.",
+        "Before the war, in October 1990, a 15-year-old girl known only as Nayirah told a US Congressional group that she had seen Iraqi soldiers take babies out of incubators and leave them to die. The story was repeated by politicians and the media and helped build support for war. In 1992 it was revealed that she was the daughter of Kuwait's ambassador to the US, and that the testimony was arranged with help from a public relations firm hired by a Kuwaiti group. Later investigations found no evidence for the claim."
+      ],
+      "timeline": [
+        {
+          "y": "2 Aug 1990",
+          "t": "Iraq invades Kuwait"
+        },
+        {
+          "y": "Oct 1990",
+          "t": "'Nayirah' incubator testimony in Washington"
+        },
+        {
+          "y": "Nov 1990",
+          "t": "UN Resolution 678 authorises force"
+        },
+        {
+          "y": "17 Jan 1991",
+          "t": "Air war begins"
+        },
+        {
+          "y": "24–28 Feb 1991",
+          "t": "100-hour ground war frees Kuwait"
+        },
+        {
+          "y": "1992",
+          "t": "Nayirah's identity revealed"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "~35",
+          "l": "countries in the coalition"
+        },
+        {
+          "n": "100",
+          "l": "hours of ground war"
+        },
+        {
+          "n": "600+",
+          "l": "oil wells set on fire"
+        },
+        {
+          "n": "8",
+          "l": "years of Iraq-Iran war before this"
+        }
+      ],
+      "map": {
+        "focus": [
+          "368",
+          "414"
+        ],
+        "other": [
+          "682",
+          "840",
+          "586"
+        ],
+        "focus_label": "Iraq and Kuwait",
+        "other_label": "Saudi Arabia, USA and Pakistan (coalition)"
+      },
+      "myth": {
+        "claim": "Iraqi soldiers took babies out of incubators in Kuwait.",
+        "fact": "This famous claim came from the Kuwaiti ambassador's daughter, in testimony organised with a PR firm. Later investigations found no evidence it happened, although Iraq did commit other real abuses in Kuwait."
+      },
+      "pakistan": "Pakistan sent troops to Saudi Arabia to help defend it as part of the coalition. The Gulf War also forced many Pakistani workers to leave Kuwait and Iraq, a reminder of how Gulf crises directly affect Pakistani families and remittances.",
+      "quiz": {
+        "q": "Who was 'Nayirah'?",
+        "options": [
+          "A nurse in Kuwait City",
+          "The Kuwaiti ambassador's daughter",
+          "An Iraqi soldier"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UN Security Council resolution 678 (1990)",
+        "US Department of Defense: Gulf War records",
+        "John R. MacArthur, New York Times (January 1992)",
+        "Human Rights Watch reports on the incubator claim"
+      ]
+    },
+    {
+      "title": "G7 and G20: who sits at the top table",
+      "category": "World Organisations",
+      "hook": "The G20 actually has 19 countries. The other two seats belong to the European Union and the African Union.",
+      "story": [
+        "The G7 began in 1975, when the leaders of six rich democracies, France, West Germany, Italy, Japan, Britain and the United States, met at a château near Paris to deal with the oil shock and economic crisis. Canada joined in 1976, making it the Group of Seven. Russia was added in 1997, turning it into the G8, but it was suspended in 2014 after it annexed Crimea.",
+        "The G20 was born out of another crisis. After the 1997 Asian financial crisis, finance ministers from 19 major economies and the European Union started meeting in 1999. In November 2008, during the global financial crisis, they met for the first time at the level of presidents and prime ministers. In 2023 the African Union became a permanent member.",
+        "The difference matters. The G7 is a small club of wealthy Western allies, while the G20 includes China, India, Saudi Arabia, Brazil, Indonesia, Turkey and other big emerging economies. Together the G20 accounts for about 85 percent of world GDP and two-thirds of the world's people, so it reflects today's world much better."
+      ],
+      "timeline": [
+        {
+          "y": "1975",
+          "t": "First summit of six leaders in France"
+        },
+        {
+          "y": "1976",
+          "t": "Canada joins: the G7"
+        },
+        {
+          "y": "1997–98",
+          "t": "Russia joins: the G8"
+        },
+        {
+          "y": "1999",
+          "t": "G20 finance ministers start meeting"
+        },
+        {
+          "y": "2008",
+          "t": "First G20 leaders' summit"
+        },
+        {
+          "y": "2014",
+          "t": "Russia suspended from the G8"
+        },
+        {
+          "y": "2023",
+          "t": "African Union joins the G20"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "7",
+          "l": "members of the G7"
+        },
+        {
+          "n": "19 + 2",
+          "l": "countries plus the EU and African Union in the G20"
+        },
+        {
+          "n": "~85%",
+          "l": "of world GDP in the G20"
+        },
+        {
+          "n": "~2/3",
+          "l": "of the world's people live in G20 countries"
+        }
+      ],
+      "map": {
+        "focus": [
+          "124",
+          "250",
+          "276",
+          "380",
+          "392",
+          "826",
+          "840"
+        ],
+        "other": [
+          "032",
+          "036",
+          "076",
+          "156",
+          "356",
+          "360",
+          "484",
+          "643",
+          "682",
+          "710",
+          "410",
+          "792"
+        ],
+        "focus_label": "G7 (also in the G20)",
+        "other_label": "Other G20 countries"
+      },
+      "myth": {
+        "claim": "The G20 has 20 countries.",
+        "fact": "It has 19 countries plus two groups: the European Union and, since 2023, the African Union."
+      },
+      "pakistan": "Pakistan is not a member of the G20, but G20 decisions still affect it. During COVID-19 in 2020, the G20's Debt Service Suspension Initiative let Pakistan delay billions of dollars in debt payments.",
+      "quiz": {
+        "q": "Which country was suspended from the G8 in 2014?",
+        "options": [
+          "China",
+          "Russia",
+          "Turkey"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "G7 Research Group, University of Toronto",
+        "G20 official history",
+        "World Bank: G20 Debt Service Suspension Initiative"
+      ]
+    },
+    {
+      "title": "The European Union: from coal and steel to 27 countries",
+      "category": "World Organisations",
+      "hook": "The European Union started in 1951 as a plan to share coal and steel, so that France and Germany could never again build weapons to fight each other.",
+      "story": [
+        "After two world wars that started in Europe, French leaders proposed an idea in 1950: put the coal and steel industries of France and Germany under one shared authority. Since coal and steel were needed to make weapons, war between them would become practically impossible. In 1951 six countries, Belgium, France, West Germany, Italy, Luxembourg and the Netherlands, created the European Coal and Steel Community.",
+        "In 1957, the Treaty of Rome widened this into a common market, where goods could move freely. More countries joined over the decades, and the 1992 Maastricht Treaty created the European Union, with shared citizenship and a plan for a single currency. The euro was launched in 1999, and notes and coins arrived in 2002. In 2004, ten mostly former communist countries joined at once.",
+        "The EU has had serious crises too: the euro debt crisis after 2009, the refugee crisis of 2015 and Brexit, when the United Kingdom left on 31 January 2020. Today the EU has 27 members. In 2012 it received the Nobel Peace Prize for helping turn Europe from a continent of war into a continent of peace."
+      ],
+      "timeline": [
+        {
+          "y": "1951",
+          "t": "European Coal and Steel Community founded"
+        },
+        {
+          "y": "1957",
+          "t": "Treaty of Rome creates a common market"
+        },
+        {
+          "y": "1992",
+          "t": "Maastricht Treaty creates the EU"
+        },
+        {
+          "y": "2002",
+          "t": "Euro notes and coins arrive"
+        },
+        {
+          "y": "2004",
+          "t": "Ten countries join at once"
+        },
+        {
+          "y": "2020",
+          "t": "United Kingdom leaves (Brexit)"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "6 → 27",
+          "l": "members from 1951 to today"
+        },
+        {
+          "n": "2012",
+          "l": "Nobel Peace Prize for the EU"
+        },
+        {
+          "n": "1",
+          "l": "country has ever left: the UK"
+        },
+        {
+          "n": "2014",
+          "l": "Pakistan gets GSP+ trade status"
+        }
+      ],
+      "map": {
+        "focus": [
+          "040",
+          "056",
+          "100",
+          "191",
+          "196",
+          "203",
+          "208",
+          "233",
+          "246",
+          "250",
+          "276",
+          "300",
+          "348",
+          "372",
+          "380",
+          "428",
+          "440",
+          "442",
+          "470",
+          "528",
+          "616",
+          "620",
+          "642",
+          "703",
+          "705",
+          "724",
+          "752"
+        ],
+        "other": [
+          "826"
+        ],
+        "focus_label": "EU members",
+        "other_label": "United Kingdom (left in 2020)"
+      },
+      "myth": {
+        "claim": "All of Europe is in the EU.",
+        "fact": "Many European countries are not members, including Norway, Switzerland, the UK, Serbia, Ukraine and Turkey. Some of them still trade freely with the EU or use the euro."
+      },
+      "pakistan": "Since 2014, Pakistan has had GSP+ status with the EU, which lets most Pakistani exports, especially textiles, enter EU markets without duty. In return Pakistan must follow international conventions on human rights, labour and the environment, which the EU reviews regularly.",
+      "quiz": {
+        "q": "What did the EU start as in 1951?",
+        "options": [
+          "A common currency",
+          "A coal and steel community",
+          "A military alliance"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "European Union: history of the EU",
+        "Nobel Prize: European Union 2012",
+        "European Commission: GSP+ and Pakistan"
+      ]
+    },
+    {
+      "title": "The Suez Crisis of 1956: the end of Britain as a superpower",
+      "category": "History",
+      "hook": "Britain, France and Israel secretly planned the attack on Egypt in a villa near Paris, and then pretended they were only there to keep the peace.",
+      "story": [
+        "The Suez Canal in Egypt connects the Mediterranean Sea with the Red Sea and was one of the most important trade routes in the world. It was run by a company owned mostly by British and French shareholders. On 26 July 1956, Egypt's President Gamal Abdel Nasser nationalised the canal, partly to pay for the Aswan Dam after the US and Britain withdrew their offers of funding.",
+        "Britain and France wanted to take the canal back and remove Nasser. In October 1956, at Sèvres near Paris, they made a secret plan with Israel: Israel would attack Egypt, and then Britain and France would send troops, pretending to separate the two sides and protect the canal. Israel invaded on 29 October, and British and French forces landed soon after.",
+        "But the world turned against them. The United States, angry that it had not been told, put heavy economic pressure on Britain, and the Soviet Union made threats. The UN General Assembly called for a ceasefire and created its first armed peacekeeping force. Britain and France had to withdraw in humiliation, and Prime Minister Anthony Eden resigned in January 1957. The crisis showed that Britain could no longer act as a great power without US approval."
+      ],
+      "timeline": [
+        {
+          "y": "1869",
+          "t": "Suez Canal opens"
+        },
+        {
+          "y": "26 Jul 1956",
+          "t": "Nasser nationalises the canal"
+        },
+        {
+          "y": "Oct 1956",
+          "t": "Secret Protocol of Sèvres"
+        },
+        {
+          "y": "29 Oct 1956",
+          "t": "Israel invades Egypt; Britain and France follow"
+        },
+        {
+          "y": "Nov 1956",
+          "t": "UN creates its first armed peacekeeping force"
+        },
+        {
+          "y": "Jan 1957",
+          "t": "British Prime Minister Eden resigns"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "1956",
+          "l": "year of the crisis"
+        },
+        {
+          "n": "3",
+          "l": "countries in the secret plan"
+        },
+        {
+          "n": "1st",
+          "l": "armed UN peacekeeping force (UNEF)"
+        },
+        {
+          "n": "~193 km",
+          "l": "length of the Suez Canal"
+        }
+      ],
+      "map": {
+        "focus": [
+          "818"
+        ],
+        "other": [
+          "826",
+          "250",
+          "376"
+        ],
+        "focus_label": "Egypt",
+        "other_label": "Britain, France and Israel"
+      },
+      "myth": {
+        "claim": "Britain and France went in only to stop the fighting between Israel and Egypt.",
+        "fact": "They had secretly planned the Israeli attack with Israel at Sèvres in advance, so that they would have an excuse to seize the canal."
+      },
+      "pakistan": "UN peacekeeping began with this crisis, and Pakistan later became one of the biggest contributors of peacekeepers in the world, serving in dozens of missions since 1960.",
+      "quiz": {
+        "q": "Who nationalised the Suez Canal in 1956?",
+        "options": [
+          "King Farouk",
+          "Gamal Abdel Nasser",
+          "Anwar Sadat"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UN Peacekeeping: UNEF I history",
+        "UK National Archives: Suez Crisis papers",
+        "Encyclopaedia Britannica: Suez Crisis"
+      ]
+    },
+    {
+      "title": "The Paris Agreement: the world's climate promise",
+      "category": "Climate & Science",
+      "hook": "Pakistan produces less than 1 percent of the world's greenhouse gases, but it led the fight that created a new fund for climate disasters in 2022.",
+      "story": [
+        "In December 2015, almost every country in the world adopted the Paris Agreement at the COP21 climate summit. Its goal is to keep global warming well below 2 degrees Celsius above pre-industrial levels, and to try to limit it to 1.5 degrees. Above these levels, scientists warn of much worse heatwaves, floods, droughts and rising seas.",
+        "Unlike the older Kyoto Protocol, Paris does not set targets from the top. Each country decides its own plan, called a Nationally Determined Contribution, and must update it every five years with more ambition. The legally binding parts are mainly about reporting and reviewing progress, not the size of the cuts. The United States joined, left in 2020, rejoined in 2021, and announced another withdrawal in January 2025 that took effect in January 2026.",
+        "Poorer countries argue that rich countries caused most of the warming and should pay to help them cope. In 2022, after devastating floods in Pakistan, the G77 group of developing countries, chaired that year by Pakistan, pushed for a 'loss and damage' fund. It was agreed at the COP27 summit in Egypt in November 2022."
+      ],
+      "timeline": [
+        {
+          "y": "1992",
+          "t": "UN climate convention signed in Rio"
+        },
+        {
+          "y": "1997",
+          "t": "Kyoto Protocol"
+        },
+        {
+          "y": "Dec 2015",
+          "t": "Paris Agreement adopted"
+        },
+        {
+          "y": "2022",
+          "t": "Pakistan floods; loss and damage fund agreed"
+        },
+        {
+          "y": "Jan 2026",
+          "t": "US withdrawal takes effect again"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "1.5°C",
+          "l": "the safer warming limit"
+        },
+        {
+          "n": "5",
+          "l": "years between new national plans"
+        },
+        {
+          "n": "<1%",
+          "l": "of global emissions come from Pakistan"
+        },
+        {
+          "n": "~1/3",
+          "l": "of Pakistan was flooded in 2022"
+        }
+      ],
+      "map": {
+        "focus": [
+          "586"
+        ],
+        "other": [
+          "156",
+          "840",
+          "356",
+          "250"
+        ],
+        "focus_label": "Pakistan (low emissions, high risk)",
+        "other_label": "Biggest emitters and the host country (France)"
+      },
+      "myth": {
+        "claim": "The Paris Agreement legally forces every country to cut emissions by a fixed amount.",
+        "fact": "Each country sets its own target. What is binding is that countries must make plans, report on them and update them, not how big the cuts are."
+      },
+      "pakistan": "Pakistan is one of the countries most affected by climate change. The 2022 floods caused about 30 billion dollars in damage and losses, and Pakistan's leadership of the G77 that year helped win the loss and damage fund.",
+      "quiz": {
+        "q": "Which climate summit agreed the loss and damage fund?",
+        "options": [
+          "COP21 in Paris",
+          "COP27 in Egypt",
+          "Kyoto 1997"
+        ],
+        "answer": 1
+      },
+      "sources": [
+        "UNFCCC: The Paris Agreement",
+        "UNFCCC: COP27 decisions on loss and damage",
+        "Pakistan Post-Disaster Needs Assessment (2022)"
+      ]
+    },
+    {
+      "title": "The SCO: the Eurasian club Pakistan joined in 2017",
+      "category": "World Organisations",
+      "hook": "The Shanghai Cooperation Organisation began in 1996 as a meeting of five neighbours to settle border issues. Today it covers much of Asia, including both Pakistan and India.",
+      "story": [
+        "In 1996, China, Russia, Kazakhstan, Kyrgyzstan and Tajikistan began meeting as the 'Shanghai Five' to build trust along their long shared borders, which had been tense since Soviet times. On 15 June 2001, they added Uzbekistan and turned the group into the Shanghai Cooperation Organisation, the SCO.",
+        "The SCO focuses on security, especially what it calls the 'three evils' of terrorism, separatism and extremism, through a regional anti-terrorism body based in Tashkent. It has also grown into a forum for trade, energy and transport links across Eurasia. Unlike NATO, it has no promise of mutual defence.",
+        "Pakistan and India both became full members in 2017, and Iran joined in 2023 and Belarus in 2024, bringing the SCO to 10 members. Together they cover a large part of the world's population and land. But differences between members, such as India and China, or India and Pakistan, often limit what the group can agree on."
+      ],
+      "timeline": [
+        {
+          "y": "1996",
+          "t": "'Shanghai Five' begins meeting"
+        },
+        {
+          "y": "2001",
+          "t": "SCO founded with Uzbekistan"
+        },
+        {
+          "y": "2017",
+          "t": "Pakistan and India become full members"
+        },
+        {
+          "y": "2023",
+          "t": "Iran joins"
+        },
+        {
+          "y": "2024",
+          "t": "Belarus joins; Pakistan hosts SCO heads of government in Islamabad"
+        }
+      ],
+      "numbers": [
+        {
+          "n": "10",
+          "l": "full members"
+        },
+        {
+          "n": "2001",
+          "l": "year the SCO was founded"
+        },
+        {
+          "n": "2017",
+          "l": "year Pakistan became a full member"
+        },
+        {
+          "n": "0",
+          "l": "mutual defence promises (unlike NATO)"
+        }
+      ],
+      "map": {
+        "focus": [
+          "156",
+          "643",
+          "398",
+          "417",
+          "762",
+          "860",
+          "356",
+          "586",
+          "364",
+          "112"
+        ],
+        "other": [],
+        "focus_label": "SCO members",
+        "other_label": ""
+      },
+      "myth": {
+        "claim": "The SCO is a military alliance like an 'Eastern NATO'.",
+        "fact": "Members cooperate on security and hold joint exercises, but there is no promise to defend each other if attacked."
+      },
+      "pakistan": "Pakistan became a full member in 2017 and hosted the meeting of SCO heads of government in Islamabad in October 2024. The SCO is one of the few forums where Pakistani and Indian leaders sit at the same table.",
+      "quiz": {
+        "q": "Which two South Asian countries joined the SCO in 2017?",
+        "options": [
+          "Pakistan and India",
+          "Pakistan and Afghanistan",
+          "India and Sri Lanka"
+        ],
+        "answer": 0
+      },
+      "sources": [
+        "SCO Secretariat: history and members",
+        "Ministry of Foreign Affairs of Pakistan: SCO"
+      ]
+    }
+  ]
+}
