@@ -43,7 +43,7 @@ def _past_editions(out, day, today_lead, today_count):
     return items
 
 
-def build(stories, hadith, engine, stats, issb=None):
+def build(stories, hadith, engine, stats, issb=None, know=None):
     out = config.OUTPUT_DIR if os.path.isabs(config.OUTPUT_DIR) else os.path.join(ROOT, config.OUTPUT_DIR)
     for d in ("archive", "data"):
         os.makedirs(os.path.join(out, d), exist_ok=True)
@@ -68,14 +68,14 @@ def build(stories, hadith, engine, stats, issb=None):
     stats = {**stats, "chosen": len(stories), "read_min": max(1, round(words / 200))}
 
     with open(os.path.join(out, "data", f"{day}.json"), "w", encoding="utf-8") as f:
-        json.dump({"date": day, "engine": engine, "stats": stats, "hadith": hadith, "issb": issb,
+        json.dump({"date": day, "engine": engine, "stats": stats, "hadith": hadith, "issb": issb, "know": know,
                    "stories": stories}, f, ensure_ascii=False, indent=2)
 
     archive = _past_editions(out, day, pak[0]["headline"] if pak else "", len(stories))
     ctx = dict(paper=config.PAPER_NAME, tagline=config.PAPER_TAGLINE, day=day,
                date_long=now.strftime("%A, %d %B %Y"), updated=now.strftime("%I:%M %p").lstrip("0"),
                lead=pak[0] if pak else None, pak=pak[1:], world=world, opinion=opinion,
-               cats=cats, hadith=hadith, issb=issb, engine=engine, stats=stats, archive=archive)
+               cats=cats, hadith=hadith, issb=issb, know=know, engine=engine, stats=stats, archive=archive)
     tpl = env.get_template("paper.html.j2")
     with open(os.path.join(out, "index.html"), "w", encoding="utf-8") as f:
         f.write(tpl.render(**ctx, base=""))
