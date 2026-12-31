@@ -25,8 +25,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
-[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--red:#b42318;--red-bg:#fdecea;--land:#e6e0d2;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--red:#f97066;--red-bg:#2c1a18;--land:#2f302b;--shadow:none}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
@@ -86,6 +86,68 @@ select.pill{height:auto;cursor:pointer}
 .pastbtn{display:none}
 .scrim{display:none}
 
+/* World Knowledge */
+.know{max-width:1180px;margin:30px auto 6px}
+.know-card{background:var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.know-top{padding:26px 30px 18px;background:linear-gradient(135deg,var(--accent-bg),transparent 70%)}
+.know .kicker{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.know .kicker span{color:var(--muted);letter-spacing:.04em}
+.know h2{font:700 clamp(26px,3.2vw,36px)/1.15 Newsreader,serif;margin:10px 0 12px}
+.know .hook{margin:0;font:italic 500 calc(var(--fs) + 2px)/1.5 Newsreader,serif;color:var(--soft);border-left:4px solid var(--gold);padding-left:14px}
+.know-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;padding:0 30px}
+.kmap{margin:0;background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:10px;min-height:260px;position:relative}
+.kmap svg{width:100%;height:300px;display:block}
+.kmap .land{fill:var(--land);stroke:var(--card);stroke-width:.5}
+.kmap .focus{fill:var(--accent)}
+.kmap .other{fill:var(--gold);opacity:.85}
+.kmap .sphere{fill:none}
+.kmap .loading{position:absolute;inset:0;display:grid;place-items:center;font:500 13px Inter,sans-serif;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font:500 12.5px Inter,sans-serif;color:var(--soft)}
+.legend .bnote{flex-basis:100%;font-size:11.5px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.knums{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.kn{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:14px 14px 12px}
+.kn b{display:block;font:700 clamp(22px,2.4vw,30px)/1.1 Newsreader,serif;color:var(--accent)}
+.kn:nth-child(2) b,.kn:nth-child(3) b{color:var(--gold)}
+.kn span{display:block;margin-top:6px;font:500 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.kbody{padding:22px 30px 6px;max-width:860px}
+.kbody p{margin:0 0 15px;line-height:1.72}
+.kbody p:first-child:first-letter{float:left;font:700 54px/0.9 Newsreader,serif;padding:6px 8px 0 0;color:var(--accent)}
+.klab{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.now{margin:4px 30px 18px;padding:14px 16px;border-radius:12px;background:var(--gold-bg);line-height:1.55;border-left:4px solid var(--gold)}
+.now b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.tl-wrap{padding:6px 30px 10px}
+.tl{display:flex;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x proximity;gap:0}
+.tl .ev{flex:0 0 170px;scroll-snap-align:start;position:relative;padding:30px 14px 0 0}
+.tl .ev:before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--rule)}
+.tl .ev:after{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.tl .ev:last-child:after{background:var(--accent)}
+.tl .ev b{display:block;font:700 13px Inter,sans-serif;color:var(--accent);margin-bottom:4px}
+.tl .ev span{font:500 13.5px/1.45 Inter,sans-serif;color:var(--soft)}
+.mf{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:6px 30px 8px}
+.mf div{border-radius:14px;padding:16px 18px;line-height:1.55}
+.mf .m{background:var(--red-bg)}
+.mf .f{background:var(--accent-bg)}
+.mf b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.mf .m b{color:var(--red)}.mf .f b{color:var(--accent)}
+.mf .m p{margin:0;text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-decoration-thickness:1.5px}
+.mf .f p{margin:0}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 30px 6px}
+.views div{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;line-height:1.55}
+.views b{display:block;font:700 12px Inter,sans-serif;color:var(--muted);margin-bottom:4px}
+.pk{margin:14px 30px 6px;padding:16px 18px;border-radius:14px;border:1px solid var(--rule);line-height:1.6;display:flex;gap:14px;align-items:flex-start}
+.pk .flag{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:700 13px Inter,sans-serif}
+.pk b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.quiz{margin:16px 30px 8px;padding:18px;border-radius:14px;background:var(--bg);border:1px dashed var(--rule)}
+.quiz .q{font:600 calc(var(--fs) + 1px)/1.4 Newsreader,serif;margin:0 0 12px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:600 14px Inter,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.quiz button:hover{border-color:var(--accent)}
+.quiz button.right{background:var(--accent);border-color:var(--accent);color:#fff}
+.quiz button.wrong{background:var(--red-bg);border-color:var(--red);color:var(--red)}
+.quiz .res{margin:10px 0 0;font:600 14px Inter,sans-serif;min-height:1em}
+.ksrc{padding:8px 30px 24px;font:500 12.5px/1.6 Inter,sans-serif;color:var(--muted)}
+@media(max-width:860px){.know-grid,.mf,.views{grid-template-columns:1fr}.know-top,.know-grid,.kbody,.tl-wrap,.mf,.views,.ksrc{padding-left:18px;padding-right:18px}.now,.pk,.quiz{margin-left:18px;margin-right:18px}}
 /* ISSB corner */
 .issb{max-width:1180px;margin:26px auto 4px}
 .issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
@@ -199,7 +261,7 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   <div class="wrap">
     <a class="brand" href="{{ base }}index.html">The Daily <b>Brief</b></a>
     <nav class="nav">
-      {% if issb %}<a href="#issb">ISSB</a>{% endif %}<a href="#pakistan">Pakistan</a>{% if world %}<a href="#world">World</a>{% endif %}{% if opinion %}<a href="#opinion">Opinion</a>{% endif %}
+      {% if issb %}<a href="#issb">ISSB</a>{% endif %}{% if know %}<a href="#know">Know</a>{% endif %}<a href="#pakistan">Pakistan</a>{% if world %}<a href="#world">World</a>{% endif %}{% if opinion %}<a href="#opinion">Opinion</a>{% endif %}
     </nav>
     <div class="tools">
       <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
@@ -244,6 +306,44 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       </article>
       {% endif %}{% endfor %}
     </div>
+  </section>
+  {% endif %}
+
+  {% if know %}{% set k = know %}
+  <section class="know" id="know">
+    <article class="know-card">
+      <header class="know-top">
+        <div class="kicker ui">World Knowledge · {{ k.category }}<span>Topic {{ k.number }} of {{ k.total }}</span></div>
+        <h2>{{ k.title }}</h2>
+        <p class="hook">{{ k.hook }}</p>
+      </header>
+      <div class="know-grid">
+        <figure class="kmap" id="kmap" data-focus="{{ k.map.focus | join(',') }}" data-other="{{ k.map.other | join(',') }}">
+          <svg role="img" aria-label="Map: {{ k.map.focus_label }}"></svg>
+          <div class="loading ui">Loading map…</div>
+          <figcaption class="legend ui"><span><i style="background:var(--accent)"></i>{{ k.map.focus_label }}</span>{% if k.map.other %}<span><i style="background:var(--gold)"></i>{{ k.map.other_label }}</span>{% endif %}<span class="bnote">Borders are approximate and do not show an official position on disputed areas.</span></figcaption>
+        </figure>
+        <div class="knums">{% for n in k.numbers %}<div class="kn"><b>{{ n.n }}</b><span>{{ n.l }}</span></div>{% endfor %}</div>
+      </div>
+      <div class="kbody">{% for para in k.story %}<p>{{ para }}</p>{% endfor %}</div>
+      {% if k.now %}<div class="now"><b class="ui">Where it stands now</b>{{ k.now }}</div>{% endif %}
+      <div class="tl-wrap"><div class="klab ui">Timeline</div>
+        <div class="tl">{% for e in k.timeline %}<div class="ev"><b class="ui">{{ e.y }}</b><span class="ui">{{ e.t }}</span></div>{% endfor %}</div>
+      </div>
+      <div class="mf">
+        <div class="m"><b class="ui">What many people believe</b><p>{{ k.myth.claim }}</p></div>
+        <div class="f"><b class="ui">What the record shows</b><p>{{ k.myth.fact }}</p></div>
+      </div>
+      {% if k.views %}<div class="views">{% for v in k.views %}<div><b class="ui">{{ v.who }}</b>{{ v.text }}</div>{% endfor %}</div>{% endif %}
+      {% if k.pakistan %}<div class="pk"><span class="flag ui">PK</span><div><b class="ui">The Pakistan connection</b>{{ k.pakistan }}</div></div>{% endif %}
+      {% if k.quiz %}<div class="quiz" data-answer="{{ k.quiz.answer }}">
+        <div class="klab ui">Quick check</div>
+        <p class="q">{{ k.quiz.q }}</p>
+        <div class="opts">{% for o in k.quiz.options %}<button type="button" data-i="{{ loop.index0 }}">{{ o }}</button>{% endfor %}</div>
+        <p class="res ui"></p>
+      </div>{% endif %}
+      <div class="ksrc">Sources: {{ k.sources | join(" · ") }}</div>
+    </article>
   </section>
   {% endif %}
 
@@ -375,6 +475,48 @@ function past(open){document.body.classList.toggle('past-open',open)}
 addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
 const prog=document.getElementById('prog'),top_=document.getElementById('totop');
 addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+<script>
+(function(){
+  const q=document.querySelector('.quiz');
+  if(q){q.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||q.dataset.done)return;
+    const a=+q.dataset.answer,btns=q.querySelectorAll('button');q.dataset.done=1;
+    btns[a].classList.add('right');if(+b.dataset.i!==a)b.classList.add('wrong');
+    q.querySelector('.res').textContent=+b.dataset.i===a?'Correct, well done.':'Not quite. The right answer is highlighted.';});}
+  const fig=document.getElementById('kmap');if(!fig)return;
+  const ids=s=>s?s.split(',').map(x=>String(+x)):[];
+  const focus=new Set(ids(fig.dataset.focus)),other=new Set(ids(fig.dataset.other));
+  function fail(){fig.querySelector('.loading').textContent='Map needs an internet connection';}
+  function load(src){return new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});}
+  load('https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js')
+  .then(()=>load('https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js'))
+  .then(()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json').then(r=>r.json()))
+  .then(world=>{
+    const all=topojson.feature(world,world.objects.countries).features;
+    const ru=all.find(f=>+f.id===643),ua=all.find(f=>+f.id===804);
+    if(ru&&ua&&ru.geometry.type==='MultiPolygon'){const keep=[],move=[];
+      ru.geometry.coordinates.forEach(pl=>{const [x,y]=d3.geoCentroid({type:'Polygon',coordinates:pl});(x>32&&x<37&&y>44&&y<46.5?move:keep).push(pl)});
+      if(move.length){ru.geometry.coordinates=keep;ua.geometry={type:'MultiPolygon',coordinates:(ua.geometry.type==='Polygon'?[ua.geometry.coordinates]:ua.geometry.coordinates).concat(move)};}}
+    const svg=d3.select(fig).select('svg'),W=fig.clientWidth-20,H=300;
+    svg.attr('viewBox',`0 0 ${W} ${H}`);
+    const pick=all.filter(f=>focus.has(String(+f.id)));
+    const fc={type:'FeatureCollection',features:pick.length?pick:all};
+    const c=d3.geoCentroid(fc);
+    const proj=d3.geoNaturalEarth1().rotate([-c[0],0]);
+    proj.fitExtent([[12,12],[W-12,H-12]],fc);
+    const worldScale=d3.geoNaturalEarth1().rotate([-c[0],0]).fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'}).scale();
+    const zoom=pick.length>8?0.92:pick.length>1?0.6:0.42;
+    const sc=Math.max(proj.scale()*zoom,worldScale);
+    const [cx,cy]=proj(c);proj.scale(sc);
+    const [nx,ny]=proj(c);const t=proj.translate();proj.translate([t[0]+(W/2-nx),t[1]+(H/2-ny)]);
+    if(sc===worldScale)proj.fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'});
+    const path=d3.geoPath(proj);
+    svg.selectAll('path.c').data(all).join('path')
+      .attr('class',f=>'land c'+(focus.has(String(+f.id))?' focus':other.has(String(+f.id))?' other':''))
+      .attr('d',path);
+    fig.querySelector('.loading').remove();
+  }).catch(fail);
+})();
 </script>
 </body>
 </html>
