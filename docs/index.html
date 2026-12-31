@@ -3,13 +3,13 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Daily Brief — Wednesday, 30 December 2026</title>
+<title>The Daily Brief — Thursday, 31 December 2026</title>
 <meta name="description" content="Pakistan&#39;s important news, clear and complete">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
 <style>
-:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
-[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--shadow:none}
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--red:#b42318;--red-bg:#fdecea;--land:#e6e0d2;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--red:#f97066;--red-bg:#2c1a18;--land:#2f302b;--shadow:none}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
@@ -69,6 +69,68 @@ select.pill{height:auto;cursor:pointer}
 .pastbtn{display:none}
 .scrim{display:none}
 
+/* World Knowledge */
+.know{max-width:1180px;margin:30px auto 6px}
+.know-card{background:var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.know-top{padding:26px 30px 18px;background:linear-gradient(135deg,var(--accent-bg),transparent 70%)}
+.know .kicker{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.know .kicker span{color:var(--muted);letter-spacing:.04em}
+.know h2{font:700 clamp(26px,3.2vw,36px)/1.15 Newsreader,serif;margin:10px 0 12px}
+.know .hook{margin:0;font:italic 500 calc(var(--fs) + 2px)/1.5 Newsreader,serif;color:var(--soft);border-left:4px solid var(--gold);padding-left:14px}
+.know-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;padding:0 30px}
+.kmap{margin:0;background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:10px;min-height:260px;position:relative}
+.kmap svg{width:100%;height:300px;display:block}
+.kmap .land{fill:var(--land);stroke:var(--card);stroke-width:.5}
+.kmap .focus{fill:var(--accent)}
+.kmap .other{fill:var(--gold);opacity:.85}
+.kmap .sphere{fill:none}
+.kmap .loading{position:absolute;inset:0;display:grid;place-items:center;font:500 13px Inter,sans-serif;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font:500 12.5px Inter,sans-serif;color:var(--soft)}
+.legend .bnote{flex-basis:100%;font-size:11.5px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.knums{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.kn{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:14px 14px 12px}
+.kn b{display:block;font:700 clamp(22px,2.4vw,30px)/1.1 Newsreader,serif;color:var(--accent)}
+.kn:nth-child(2) b,.kn:nth-child(3) b{color:var(--gold)}
+.kn span{display:block;margin-top:6px;font:500 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.kbody{padding:22px 30px 6px;max-width:860px}
+.kbody p{margin:0 0 15px;line-height:1.72}
+.kbody p:first-child:first-letter{float:left;font:700 54px/0.9 Newsreader,serif;padding:6px 8px 0 0;color:var(--accent)}
+.klab{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.now{margin:4px 30px 18px;padding:14px 16px;border-radius:12px;background:var(--gold-bg);line-height:1.55;border-left:4px solid var(--gold)}
+.now b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.tl-wrap{padding:6px 30px 10px}
+.tl{display:flex;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x proximity;gap:0}
+.tl .ev{flex:0 0 170px;scroll-snap-align:start;position:relative;padding:30px 14px 0 0}
+.tl .ev:before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--rule)}
+.tl .ev:after{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.tl .ev:last-child:after{background:var(--accent)}
+.tl .ev b{display:block;font:700 13px Inter,sans-serif;color:var(--accent);margin-bottom:4px}
+.tl .ev span{font:500 13.5px/1.45 Inter,sans-serif;color:var(--soft)}
+.mf{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:6px 30px 8px}
+.mf div{border-radius:14px;padding:16px 18px;line-height:1.55}
+.mf .m{background:var(--red-bg)}
+.mf .f{background:var(--accent-bg)}
+.mf b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.mf .m b{color:var(--red)}.mf .f b{color:var(--accent)}
+.mf .m p{margin:0;text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-decoration-thickness:1.5px}
+.mf .f p{margin:0}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 30px 6px}
+.views div{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;line-height:1.55}
+.views b{display:block;font:700 12px Inter,sans-serif;color:var(--muted);margin-bottom:4px}
+.pk{margin:14px 30px 6px;padding:16px 18px;border-radius:14px;border:1px solid var(--rule);line-height:1.6;display:flex;gap:14px;align-items:flex-start}
+.pk .flag{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:700 13px Inter,sans-serif}
+.pk b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.quiz{margin:16px 30px 8px;padding:18px;border-radius:14px;background:var(--bg);border:1px dashed var(--rule)}
+.quiz .q{font:600 calc(var(--fs) + 1px)/1.4 Newsreader,serif;margin:0 0 12px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:600 14px Inter,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.quiz button:hover{border-color:var(--accent)}
+.quiz button.right{background:var(--accent);border-color:var(--accent);color:#fff}
+.quiz button.wrong{background:var(--red-bg);border-color:var(--red);color:var(--red)}
+.quiz .res{margin:10px 0 0;font:600 14px Inter,sans-serif;min-height:1em}
+.ksrc{padding:8px 30px 24px;font:500 12.5px/1.6 Inter,sans-serif;color:var(--muted)}
+@media(max-width:860px){.know-grid,.mf,.views{grid-template-columns:1fr}.know-top,.know-grid,.kbody,.tl-wrap,.mf,.views,.ksrc{padding-left:18px;padding-right:18px}.now,.pk,.quiz{margin-left:18px;margin-right:18px}}
 /* ISSB corner */
 .issb{max-width:1180px;margin:26px auto 4px}
 .issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
@@ -182,7 +244,7 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
   <div class="wrap">
     <a class="brand" href="index.html">The Daily <b>Brief</b></a>
     <nav class="nav">
-      <a href="#issb">ISSB</a><a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+      <a href="#issb">ISSB</a><a href="#know">Know</a><a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
     </nav>
     <div class="tools">
       <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
@@ -196,21 +258,21 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
 
 <div class="wrap">
   <header class="hero">
-    <div class="date">Wednesday, 30 December 2026</div>
+    <div class="date">Thursday, 31 December 2026</div>
     <h1>The Daily Brief</h1>
     <p>Pakistan&#39;s important news, clear and complete</p>
     <div class="facts">
-      <span class="pill"><b>17</b> stories</span>
-      <span class="pill"><b>10</b> min read</span>
-      <span class="pill">from <b>214</b> articles</span>
+      <span class="pill"><b>14</b> stories</span>
+      <span class="pill"><b>9</b> min read</span>
+      <span class="pill">from <b>211</b> articles</span>
     </div>
   </header>
 
   
   <section class="hadith">
     <div class="lbl ui">Hadith of the day</div>
-    <blockquote>Narrated `Aisha: The Prophet (ﷺ) said, &#34;I do not think that so-and-so and so-and-so know anything of our religion.&#34; (And Al-Laith said, &#34;These two persons were among the hypocrites).&#34;</blockquote>
-    <div class="ref">Sahih al-Bukhari 6067 · Book 78, Hadith 97<a href="https://sunnah.com/bukhari:6067" target="_blank" rel="noopener">View on sunnah.com</a></div>
+    <blockquote>Narrated Masruq: We were sitting with `Abdullah bin `Amr who was narrating to us (Hadith): He said, &#34;Allah&#39;s Messenger (ﷺ) was neither a Fahish nor a Mutafahhish, and he used to say, &#39;The best among you are the best in character (having good manners).&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 6035 · Book 78, Hadith 65<a href="https://sunnah.com/bukhari:6035" target="_blank" rel="noopener">View on sunnah.com</a></div>
   </section>
   
 
@@ -220,26 +282,64 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
     <div class="issb-grid">
       
       <article class="talk">
-        <div class="kind ui">Lecturette · 3-minute talk<span>Topic 3 of 20</span></div>
-        <h2>Can online friends become real friends?</h2>
-        <p class="para">I think online friends can become real friends, but it takes time. The way I see it, friendship depends on trust, and trust is built gradually, online or offline.</p><p class="para">Online platforms can connect people with shared interests, like studies, sports or work, even across cities and countries. Over time, if two people are honest with each other and support each other in real situations, the friendship can become very genuine. It is still wise to be careful, because online we cannot always know a person fully at first. Interestingly, the scientist Robin Dunbar found that most people can keep around 150 stable relationships, and only about five very close friends.</p><p class="para">So in my view, where we meet someone matters less than who they are. If we choose carefully and stay sincere, some online friendships can become lifelong ones.</p>
-        <p class="src-note ui">Fact source: Robin Dunbar, Oxford University</p>
+        <div class="kind ui">Lecturette · 3-minute talk<span>Topic 4 of 20</span></div>
+        <h2>Is a rich friend better than a poor friend?</h2>
+        <p class="para">I don&#39;t think money decides how good a friend is. When I think about the people who have really supported me, what mattered was their time, honesty and good advice.</p><p class="para">Friendship based on money depends on circumstances, while friendship based on character lasts. A friend with good values, whatever his income, can help you become a better person. A long-running Harvard study that has followed people since 1938 found that good relationships, not wealth or fame, are what keep people happier and healthier over their lives.</p><p class="para">So I would choose friends by their character. The friend who stays with you in difficult times is the one worth valuing, whatever his background.</p>
+        <p class="src-note ui">Fact source: Harvard Study of Adult Development</p>
       </article>
       
       <article class="talk gd">
-        <div class="kind ui">Group discussion<span>Topic 3 of 26</span></div>
-        <h2>Women&#39;s rights, gender equality and women&#39;s empowerment</h2>
-        <p class="para">I see this as a practical question for the whole country. If half of our population cannot study, work or move safely, Pakistan loses a huge amount of talent. Empowering women simply makes the nation stronger.</p><p class="para">Islam gave women the right to education, property, inheritance and work fourteen centuries ago, and Hazrat Khadija (RA) was a successful businesswoman. Today, though, Pakistan ranked 148th out of 148 countries in the Global Gender Gap Report 2025, and women make up only about 23 percent of the labour force. I think the first step is education for girls, and the next is safe transport, safe workplaces and fair pay.</p><p class="para">Some worry that empowerment means copying another culture. I don&#39;t think it does. We can give women their full rights within our own values. Pakistan has already produced leaders like Fatima Jinnah and Benazir Bhutto, and with equal opportunity many more women can contribute.</p>
-        <p class="src-note ui">Fact source: World Economic Forum, Global Gender Gap Report 2025; World Bank</p>
+        <div class="kind ui">Group discussion<span>Topic 4 of 26</span></div>
+        <h2>Social media and its impact on society</h2>
+        <p class="para">I think social media itself is neutral. What decides its impact is how we use it. Pakistan now has around 94 million social media users, so it touches almost every family in some way.</p><p class="para">On the positive side, it gives ordinary people a voice, helps small businesses sell online and spreads useful knowledge very quickly. On the other side, misinformation and hate also spread quickly, and many young people spend hours comparing their lives with others. In my view, the real need is digital awareness: checking before sharing, respecting privacy and keeping a sensible limit on screen time.</p><p class="para">Some suggest banning certain apps. I don&#39;t think that is practical, and it would also stop the benefits. Better laws against fake news, along with awareness in schools and homes, seem more realistic to me. Social media is part of modern life, so learning to use it wisely is the best way forward.</p>
+        <p class="src-note ui">Fact source: DataReportal, Digital 2027: Pakistan</p>
       </article>
       
     </div>
   </section>
   
 
+  
+  <section class="know" id="know">
+    <article class="know-card">
+      <header class="know-top">
+        <div class="kicker ui">World Knowledge · War &amp; Conflict<span>Topic 1 of 29</span></div>
+        <h2>Russia and Ukraine: how the war really started</h2>
+        <p class="hook">Ukraine once held the world&#39;s third-largest nuclear arsenal. It gave every warhead away in 1994 in return for promises that its borders would be respected.</p>
+      </header>
+      <div class="know-grid">
+        <figure class="kmap" id="kmap" data-focus="804" data-other="643,112">
+          <svg role="img" aria-label="Map: Ukraine"></svg>
+          <div class="loading ui">Loading map…</div>
+          <figcaption class="legend ui"><span><i style="background:var(--accent)"></i>Ukraine</span><span><i style="background:var(--gold)"></i>Russia and Belarus (invasion launched from here)</span><span class="bnote">Borders are approximate and do not show an official position on disputed areas.</span></figcaption>
+        </figure>
+        <div class="knums"><div class="kn"><b>92%</b><span>voted for Ukraine&#39;s independence in 1991</span></div><div class="kn"><b>~1,900</b><span>nuclear warheads Ukraine gave up</span></div><div class="kn"><b>141</b><span>countries at the UN demanded Russia withdraw (2022)</span></div><div class="kn"><b>~1/5</b><span>of Ukraine under Russian control (2026)</span></div></div>
+      </div>
+      <div class="kbody"><p>When the Soviet Union broke up in 1991, Ukraine became an independent country. In a referendum on 1 December 1991, about 92 percent of voters chose independence. Ukraine also inherited around 1,900 Soviet strategic nuclear warheads. In the 1994 Budapest Memorandum, Russia, the United States and Britain promised to respect Ukraine&#39;s borders, and Ukraine sent all the weapons to Russia to be destroyed.</p><p>For the next twenty years Ukraine was pulled between Europe and Russia. In November 2013, President Viktor Yanukovych dropped a planned agreement with the European Union under pressure from Moscow. Huge protests, known as the Maidan, followed, and in February 2014 he fled to Russia after deadly clashes in Kyiv. Within weeks, Russian soldiers without badges took control of Crimea, and Russia annexed it in March 2014 after a referendum that most countries do not recognise. In the eastern Donbas region, armed groups backed by Russia fought Ukrainian forces, and about 14,000 people were killed by 2021. Peace deals signed in Minsk never worked.</p><p>On 24 February 2022, Russia launched a full-scale invasion from the north, east and south. President Putin called it a &#39;special military operation&#39; and said he wanted to protect Russian speakers and stop NATO from growing. Ukraine and most of the world called it a war of aggression, and 141 countries at the UN demanded that Russia withdraw. Russian forces failed to capture Kyiv and pulled back from the north by April 2022, and Ukraine later retook Kharkiv region and the city of Kherson. Since then the war has become a slow, bloody fight of drones, artillery and trenches.</p></div>
+      <div class="now"><b class="ui">Where it stands now</b>As of late December 2026 the war is still going on. Russia controls roughly a fifth of Ukraine. US-led talks continue, with Russia demanding that Ukraine leave the Donbas region. Both sides separately agreed to a short holiday ceasefire from 31 December 2026 to 2 January 2027.</div>
+      <div class="tl-wrap"><div class="klab ui">Timeline</div>
+        <div class="tl"><div class="ev"><b class="ui">1991</b><span class="ui">Ukraine votes for independence as the USSR breaks up</span></div><div class="ev"><b class="ui">1994</b><span class="ui">Budapest Memorandum: Ukraine gives up nuclear weapons</span></div><div class="ev"><b class="ui">Feb 2014</b><span class="ui">Maidan protests; President Yanukovych flees</span></div><div class="ev"><b class="ui">Mar 2014</b><span class="ui">Russia annexes Crimea</span></div><div class="ev"><b class="ui">2014–21</b><span class="ui">War in Donbas; Minsk peace deals fail</span></div><div class="ev"><b class="ui">24 Feb 2022</b><span class="ui">Russia launches full-scale invasion</span></div><div class="ev"><b class="ui">Nov 2022</b><span class="ui">Ukraine retakes the city of Kherson</span></div><div class="ev"><b class="ui">Dec 2026</b><span class="ui">Talks continue; short New Year ceasefire agreed</span></div></div>
+      </div>
+      <div class="mf">
+        <div class="m"><b class="ui">What many people believe</b><p>The war started in 2022.</p></div>
+        <div class="f"><b class="ui">What the record shows</b><p>Fighting began in 2014, when Russia took Crimea and armed conflict started in Donbas. February 2022 was when it became a full-scale invasion.</p></div>
+      </div>
+      <div class="views"><div><b class="ui">Russia says</b>NATO&#39;s growth towards its borders threatened its security, and it had to protect Russian speakers in Ukraine.</div><div><b class="ui">Ukraine and most of the world say</b>Ukraine is a sovereign country that has the right to choose its own allies, and the invasion broke the UN Charter.</div></div>
+      <div class="pk"><span class="flag ui">PK</span><div><b class="ui">The Pakistan connection</b>Prime Minister Imran Khan was in Moscow meeting President Putin on 24 February 2022, the very day the invasion began. Pakistan abstained in the UN vote and called for dialogue. The war also pushed up world prices of wheat and fuel, which made Pakistan&#39;s import bill much heavier.</div></div>
+      <div class="quiz" data-answer="1">
+        <div class="klab ui">Quick check</div>
+        <p class="q">In which year did Russia annex Crimea?</p>
+        <div class="opts"><button type="button" data-i="0">2008</button><button type="button" data-i="1">2014</button><button type="button" data-i="2">2022</button></div>
+        <p class="res ui"></p>
+      </div>
+      <div class="ksrc">Sources: UN General Assembly resolution ES-11/1 (2 March 2022) · Budapest Memorandum, UN Treaty Series (1994) · UN Human Rights Office (OHCHR) casualty reports 2014–2021 · Institute for the Study of War, December 2026</div>
+    </article>
+  </section>
+  
+
   <nav class="chips ui" id="chips">
     <button class="chip on" data-cat="all">All</button>
-    <button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button><button class="chip" data-cat="Politics">Politics</button>
+    <button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Diplomacy">Diplomacy</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Health">Health</button><button class="chip" data-cat="Society">Society</button><button class="chip" data-cat="Law &amp; Courts">Law &amp; Courts</button>
     <button class="chip" data-cat="World">World</button>
     <button class="chip" data-cat="Opinion">Opinion</button>
   </nav>
@@ -253,7 +353,13 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       
         <div class="mon">December 2026</div>
         <a class="ed on" href="index.html">
-          <div class="d">Today<span>17 stories</span></div>
+          <div class="d">Today<span>14 stories</span></div>
+          <div class="h">Security Forces Kill 11 Terrorists in Khuzdar Operation</div>
+        </a>
+      
+        
+        <a class="ed" href="archive/2026-12-30.html">
+          <div class="d">Wed 30 Dec<span>17 stories</span></div>
           <div class="h">Security forces kill six terrorists in Balochistan and K-P</div>
         </a>
       
@@ -352,20 +458,20 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       <div id="pakistan"></div>
       
       <article class="story lead" id="s1" data-cat="Security">
-        <div class="pic "><img src="https://i.tribune.com.pk/media/images/wana-security-forces1784424110-0/wana-security-forces1784424110-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/North-Waziristan-operation1641409609-01678910666-0/North-Waziristan-operation1641409609-01678910666-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">1</span>Top story · Security
             <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
-          <h2>Security forces kill six terrorists in Balochistan and K-P</h2>
-          <p class="sum">Security forces killed six militants from the groups Fitna al‑Hindustan and Fitna al‑Khawarij in separate operations on Wednesday. In Balochistan, three Fitna al‑Hindustan fighters were killed in an intelligence‑based raid in Chandia, Sibi district, part of the Radd‑ul‑Fitna‑3 campaign, and a large weapons cache was seized. In Khyber‑Pakhtunkhwa, three Fitna al‑Khawarij (TTP) members were killed in an operation in Pandi Khel, Dera Ismail Khan, under the Azm‑e‑Istehkam drive. Officials said the attacks show a continued push to eliminate terrorism in both provinces.</p>
-<ul class="pts"><li>3 militants killed in Chandia, Sibi district</li><li>3 militants killed in Pandi Khel, Dera Ismail Khan</li><li>Weapons cache recovered in Balochistan operation</li></ul>
-<p class="why">Why it matters: The killings demonstrate Pakistan&#39;s intensified effort to dismantle terrorist networks linked to India and the TTP, aiming to improve security in volatile regions.</p>
+          <h2>Security Forces Kill 11 Terrorists in Khuzdar Operation</h2>
+          <p class="sum">On Thursday, security forces carried out an intelligence‑based raid in the Goru area of Khuzdar, Balochistan, killing 11 members of the Fitna al‑Hindustan group and rescuing three civilians who had been abducted. The operation also recovered a 60‑kilogram improvised explosive device. President Asif Ali Zardari praised the raid as proof of an effective strategy against foreign‑backed militants, while Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi commended the forces for their professionalism and vowed to continue the fight against terrorism. The raid is part of a broader clearance effort to eliminate remaining militants in the province.</p>
+<ul class="pts"><li>11 terrorists killed, 3 civilians rescued</li><li>60‑kg IED recovered</li><li>Operation Radd‑ul‑Fitna 3 in Khuzdar</li></ul>
+<p class="why">Why it matters: The successful raid shows Pakistan’s resolve to combat cross‑border terrorism and improve security in Balochistan.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://tribune.com.pk/story/2648102/security-forces-kill-six-terrorists-in-separate-operations-in-balochistan-k-p-security-sources" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/697007-security-forces-kill-six-india-backed-terrorists-in-balochistan-kp-operations-sources" target="_blank" rel="noopener">Geo News</a><a href="https://www.dawn.com/news/2054605/terrorist-hideouts-destroyed-in-lakki-search-operation" target="_blank" rel="noopener">Dawn</a>
-  <span class="combined">3 reports combined</span>
-  <span>· 12:00 PM</span>
+  <a href="https://www.dawn.com/news/2054964/security-forces-kill-11-terrorists-during-intelligence-based-operation-in-balochistans-khuzdar-state-media" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648260/security-forces-kill-11-terrorists-in-khuzdar-ibo-security-sources" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.brecorder.com/news/40456159/security-forces-kill-11-terrorists-in-khuzdar-state-media" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.geo.tv/latest/697141-11-terrorists-killed-three-abducted-civilians-recovered-in-balochistan-ibo-security-sources" target="_blank" rel="noopener">Geo News</a><a href="https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">5 reports combined</span>
+  <span>· 12:05 PM</span>
 </div>
         </div>
       </article>
@@ -374,172 +480,115 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
       
       <article class="story row" id="s2" data-cat="Diplomacy">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/29213945ab851ac.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/311041570aa0e87.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Diplomacy</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">2</span>Diplomacy
-            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Pakistan urges restraint as UN debates US strikes on Cuba</h2>
-          <p class="sum">Pakistan called for “utmost restraint” during a United Nations Security Council emergency meeting on Tuesday about recent US strikes on Cuba. The US, under President Trump, said it hit a naval shipyard in Havana, accusing Cuba’s drone program of threatening US security. Cuba responded by cutting diplomatic ties with Washington and protesting outside the US embassy. Russia and China, who requested the meeting, condemned the US action and warned of wider regional fallout. Pakistan’s UN ambassador Syed Haider Shah urged dialogue and diplomatic channels, echoing the UN Secretary‑General’s plea to avoid further military escalation.</p>
-<ul class="pts"><li>US struck a naval shipyard in Havana</li><li>Pakistan urged restraint at UN Security Council</li><li>Russia and China condemned US action</li></ul>
-<p class="why">Why it matters: Pakistan’s stance highlights the push for diplomatic solutions and reflects broader concerns about escalating US‑Cuba tensions affecting regional stability.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054537/pakistan-calls-for-utmost-restraint-as-unsc-meets-on-us-strikes-on-cuba" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648063/us-takes-heat-at-unsc-over-strikes-on-cuba" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.dawn.com/news/2054744/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648096/trump-hails-extremely-good-cuba-talks-as-world-warns-against-more-strikes" target="_blank" rel="noopener">Express Tribune</a><a href="https://tribune.com.pk/story/2648070/trump-faces-scrutiny-over-cuba-strikes" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">5 reports combined</span>
-  <span>· 10:45 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s3" data-cat="Economy">
-        <div class="pic "><img src="https://i.brecorder.com/large/2024/05/66369eda2e6ee.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">3</span>Economy
-            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Saudi cabinet approves draft Pakistan‑GCC free trade agreement</h2>
-          <p class="sum">Saudi Arabia’s cabinet approved the signing of a draft free trade agreement (FTA) between Pakistan and the Gulf Cooperation Council, moving the pact toward finalisation. The Special Investment Facilitation Council said the agreement will give Pakistani products preferential access to GCC markets, especially textiles, agriculture and pharmaceuticals, and aims to boost exports, attract investment and create regional supply chains. In 2026, Pakistan exported about $687 million to Saudi Arabia but imported $4.06 billion, creating a $3.37 billion trade deficit. The FTA is seen as a step to balance trade and deepen economic ties with the Gulf region.</p>
-<ul class="pts"><li>Saudi cabinet approved draft Pakistan‑GCC FTA</li><li>Pakistan’s 2026 exports to Saudi Arabia $687 million</li><li>Trade deficit with Saudi Arabia about $3.37 billion</li></ul>
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Pakistan Aims to Boost Trade with Belgium and EU</h2>
+          <p class="sum">Pakistan’s Commerce Minister Jam Kamal Khan told newly appointed ambassador‑designate Nabeel Munir that the country should deepen its trade ties with the European Union, especially Belgium, to improve market access and diversify exports. He highlighted the EU as a major export destination and called for stronger business‑to‑business links, more investment cooperation, and greater institutional connections between Pakistani and European firms. The minister expressed confidence that Munir’s diplomatic work will help expand Pakistani product presence in Belgium and strengthen overall economic partnership with the EU.</p>
+<ul class="pts"><li>Minister urges deeper EU market access</li><li>Focus on expanding trade with Belgium</li><li>Goal: diversify Pakistan’s exports</li></ul>
 
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.brecorder.com/news/40455992/saudi-arabia-authorises-signing-of-pakistan-gcc-free-trade-agreement" target="_blank" rel="noopener">Business Recorder</a>
+  <a href="https://www.brecorder.com/news/40456151/pakistan-seeks-stronger-trade-investment-links-with-belgium-eu" target="_blank" rel="noopener">Business Recorder</a>
   
   <span>· 10:43 AM</span>
 </div>
         </div>
       </article>
       
+      <article class="story row" id="s3" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/3109485237cf725.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Pakistan Stock Exchange Gains Over 400 Points</h2>
+          <p class="sum">The Pakistan Stock Exchange opened strong on Thursday, with the KSE‑100 index rising 415 points (0.25%) to 167,476.54 as investors bought shares in auto assemblers, banks, oil and gas firms, and power companies. Major stocks such as ARL, HUBCO, OGDC, and UBL traded in the green. The rally follows a flat close the previous day after a brief surge from lower power tariffs faded. Global markets were mixed, with concerns over inflation and potential rate hikes, while oil prices rose near $86 a barrel, supporting energy‑related stocks.</p>
+<ul class="pts"><li>KSE‑100 up 415 points to 167,476.54</li><li>Buying in auto, banking, oil, power sectors</li><li>Oil price near $86 per barrel</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456144/psx-buying-at-equities-kse-100-up-over-400-points" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 9:49 AM</span>
+</div>
+        </div>
+      </article>
+      
       <article class="story row" id="s4" data-cat="Economy">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/30030610bc4c0db.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+        <div class="pic "><img src="https://i.dawn.com/large/2025/10/68e721ad5d940.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">4</span>Economy
-            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Power tariff cut to Rs25.20 per unit from 2027</h2>
-          <p class="sum">Prime Minister Shehbaz Sharif announced on Tuesday a new electricity tariff of Rs25.20 per unit for large, medium and small industries, effective 1 January 2027. The rate is almost half the current Rs36.82 and down from Rs49.19 when his government took office in 2024. He said the cut fulfills a long‑standing demand of manufacturers and will lower production costs, boost exports and create jobs. The PM thanked the deputy prime minister, defence chief and other ministers for helping design the package and urged factories to adopt new technology, run extra shifts and invest profits in workers and research. The move is presented as a milestone for export‑led growth and economic revival.</p>
-<ul class="pts"><li>Tariff falls to Rs25.20/kWh from Jan 1 2027</li><li>Previous rate was Rs36.82, 49.19 in 2024</li><li>PM urges tech upgrades and extra shifts</li><li>Bill recovery claimed at 98%</li></ul>
-<p class="why">Why it matters: Lower electricity costs aim to make Pakistani manufacturers more competitive and spur job creation.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054726/industry-to-get-power-boost-for-many-years-pm" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054727/industrialists-laud-tariff-cut-as-power-package-announced" target="_blank" rel="noopener">Dawn</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 9:59 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s5" data-cat="Climate &amp; Weather">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/08/250903451113f0f.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">5</span>Climate &amp; Weather
-            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Punjab EPA demolishes 1,607 brick kilns in 2026</h2>
-          <p class="sum">The Punjab Environmental Protection Agency reported on Tuesday that it demolished 1,607 brick kilns during 2026 as part of its anti‑smog campaign. The agency carried out 100,540 inspections, sealed 1,480 units, filed 1,461 FIRs and imposed fines of Rs239 million. The drive targets conventional kilns that violate the 2023 Smog Prevention Rules and pushes for the adoption of induced‑draught zigzag technology, which cuts fuel use and emissions. EPA Secretary Silwat Saeed said enforcement must continue year‑round to improve air quality, noting the total demolished kilns have reached 4,363 over the last three years.</p>
-<ul class="pts"><li>1,607 kilns demolished in 2026</li><li>100,540 inspections conducted</li><li>Fines total Rs239 million</li><li>Cumulative demolitions 4,363 over three years</li></ul>
-<p class="why">Why it matters: Removing polluting kilns reduces air pollution and health risks, supporting cleaner air in Punjab.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054635/punjab-environmental-protection-agency-demolished-1607-brick-kilns-in-2026" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648084/1607-brick-kilns-demolished-this-year" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 10:10 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s6" data-cat="Security">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/11/07002505635e294.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">6</span>Security
-            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
-          <h2>Pakistan forms task force to combat AI‑driven cyber attacks</h2>
-          <p class="sum">Pakistan&#39;s IT ministry announced on Wednesday the creation of a new cybersecurity task force, chaired by the IT minister, to counter rising AI‑enabled cyber threats. The task force will oversee a three‑tier ecosystem comprising the National Security Operations Centre, sectoral CERTs and organisational SOCs, enabling continuous monitoring and coordinated response for critical infrastructure and the financial sector. It includes senior officials from the cabinet, State Bank, PVARA, PTA, National CERT and the defence ministry. The first meeting is set for 30 December 2026. The move follows recent reports of bank and digital wallet disruptions and aims to protect the country&#39;s digital economy.</p>
-<ul class="pts"><li>Task force chaired by IT minister</li><li>Three‑tier ecosystem: NSOC, CERTs, SOCs</li><li>First meeting on 30 Dec 2026</li><li>Includes State Bank governor and defence rep</li></ul>
-<p class="why">Why it matters: Strengthening cyber defenses safeguards financial services and national digital infrastructure against faster, AI‑powered attacks.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.brecorder.com/news/40455987/after-banking-disruptions-pakistan-sets-up-task-force-to-fight-ai-attacks" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.dawn.com/news/2054752/central-bank-says-customers-funds-bank-deposits-remain-safe-amid-reports-of-cyberattacks" target="_blank" rel="noopener">Dawn</a><a href="https://www.brecorder.com/news/40456004/sbp-says-deposits-safe-amid-cyberattack-surge" target="_blank" rel="noopener">Business Recorder</a><a href="https://www.dawn.com/news/2054604/state-minister-assures-bank-deposits-secure-amid-cyberattack-reports-digital-wallet-disruptions" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648103/pm-shehbaz-forms-cybersecurity-task-force-amid-rising-ai-enabled-cyber-threats" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">5 reports combined</span>
-  <span>· 12:20 PM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s7" data-cat="Security">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/11/11180958dbf9aa4.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">7</span>Security
             <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>ARDC vows to restore peace in KP terrorism-hit districts</h2>
-          <p class="sum">The Area Representative and Development Council (ARDC) held its first meeting on Tuesday, chaired by Engineer Shaukatullah, to tackle terrorism and boost development in 12 districts of Khyber Pakhtunkhwa where about 70% of Pakistan&#39;s terrorist incidents occur. Attendees included senior officials such as Vice Chairman Malik Khan Marjan and Additional Chief Secretary Muhammad Yahya Akhunzada. The council pledged to unite all stakeholders, improve governance, enforce accountability, and accelerate public‑service delivery. It will keep meeting until terrorism is eliminated, and will act against any government employee who neglects duties. Representatives also presented local development proposals for discussion.</p>
-<ul class="pts"><li>12 districts account for ~70% of terrorist incidents</li><li>First ARDC meeting held on Tuesday</li><li>Council aims to eliminate terrorism and improve governance</li></ul>
-<p class="why">Why it matters: Coordinated action in the most violence‑prone districts could reduce attacks and improve public services in Khyber Pakhtunkhwa.</p>
+          <h2>Government Announces Major Power Tariff Cut for Industry</h2>
+          <p class="sum">On Dec 29, 2026 the prime minister announced a reduction of the average industry-wide power tariff from 13.2 cents to nine cents per unit, effective Jan 1, 2027. The ceremony was attended by senior officials including the defence chief and foreign minister. This follows nine similar tariff‑cut announcements in the past decade, the most recent before this being Dec 29, 2015 when tariffs fell from 13.4 to 10.5 cents. Earlier cuts also occurred in Oct 2018 and Nov 2020. The government says lower tariffs will spur industrial production, technology upgrades, job creation and export growth, but critics note tariffs often rise again later.</p>
+<ul class="pts"><li>Tariff cut to nine cents per unit effective Jan 1, 2027</li><li>Previous cut on Dec 29, 2015 lowered tariffs to 10.5 cents</li><li>Nine tariff‑cut announcements in the last ten years</li><li>Oct 2018 cut export‑industry rate to 7.5 cents</li></ul>
+<p class="why">Why it matters: Lower electricity costs aim to boost industrial output and employment, but repeated cuts raise questions about policy consistency.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054609/ardc-vows-to-restore-peace-in-terrorism-hit-districts-in-kp" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://www.dawn.com/news/2054906/cutting-power-tariffs" target="_blank" rel="noopener">Dawn</a>
   
-  <span>· 9:56 AM</span>
+  <span>· 9:09 AM</span>
 </div>
         </div>
       </article>
       
-      <article class="story row" id="s8" data-cat="Politics">
-        <div class="pic "><img src="https://i.dawn.com/large/2023/04/19085329f4eec05.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+      <article class="story row" id="s5" data-cat="Health">
+        <div class="pic "><img src="https://i.dawn.com/large/2025/10/22102959696dc03.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Health</span></div>
 
         <div class="in">
-          <div class="top ui"><span class="num">8</span>Politics
+          <div class="top ui"><span class="num">5</span>Health
             <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>PPP seeks input on empowered local government and finance commission</h2>
-          <p class="sum">The ruling Pakistan Peoples Party (PPP) in Sindh is intensifying talks with other parties to design an empowered local government system and reactivate the Provincial Finance Commission (PFC). After a meeting chaired by Bilawal Bhutto‑Zardari, the party directed the Sindh government to strengthen local councils and allocate financial resources more fairly. Senior leaders, including Nasir Hussain Shah, are contacting nationalist and other parties for proposals before formal engagement. Jamaat‑i‑Islami Karachi also responded, urging genuine devolution of powers and resources to Karachi as an empowered megacity, with full control over civic agencies. The effort aims to address calls for new provinces and improve local governance.</p>
-<ul class="pts"><li>PPP plans to reactivate Provincial Finance Commission</li><li>Bilawal Bhutto‑Zardari leads consultation drive</li><li>Jamaat‑i‑Islami seeks empowered megacity status for Karachi</li></ul>
-<p class="why">Why it matters: Strengthening local government and finance distribution could reshape power dynamics and address long‑standing governance issues in Sindh.</p>
+          <h2>Health Ministry Starts Free Hepatitis C Screening in Bhara Kahu</h2>
+          <p class="sum">The Ministry of Health launched a community‑based Hepatitis C elimination drive in Bhara Kahu under the Prime Minister’s national programme. The initiative focuses on free screening, public awareness and early treatment, with Akbar Niazi Teaching Hospital leading private‑sector participation. Federal Health Minister Syed Mustafa Kamal, Parliamentary Affairs Minister Tariq Fazal Chaudhary and programme director Dr Zia Ullah Khan Dawar attended the ceremony. Officials highlighted the need for public‑private collaboration and bringing diagnostic services closer to residents. The campaign aims to increase early detection, provide timely treatment and move the country toward eliminating Hepatitis C.</p>
+<ul class="pts"><li>Free community screening launched in Bhara Kahu</li><li>Akbar Niazi Teaching Hospital is lead private partner</li><li>Federal Health Minister Mustafa Kamal attended launch</li><li>Goal: early detection and treatment to eliminate Hepatitis C</li></ul>
+<p class="why">Why it matters: Expanding free screening and treatment can reduce Hepatitis C infections and improve public health nationwide.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054656/ppp-intensifies-consultations-with-parties-on-devolution-of-powers" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054713/devolve-not-divide" target="_blank" rel="noopener">Dawn</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 9:36 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s9" data-cat="Economy">
-        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">9</span>Economy
-            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>State Bank governor sees modest growth, warns of investment gap</h2>
-          <p class="sum">State Bank of Pakistan Governor Jameel Ahmed expressed cautious optimism, projecting about 4% economic growth this year after a 3.7% rebound from a contraction. He highlighted a sharp fall in the current‑account deficit to $400 million and remittances near $45 billion, supporting the modest expansion. However, Ahmed warned that to achieve sustained 6% growth, Pakistan must raise investment from 14.4% of GDP to over 20%, improve the business climate, and shift from consumption to manufacturing and exports. He noted rising imports will outpace export growth, and reliance on remittances cannot fund higher growth long‑term.</p>
-<ul class="pts"><li>Gov. projects ~4% growth this year</li><li>Current‑account deficit fell to $400 million</li><li>Investment at 14.4% of GDP, needs &gt;20%</li></ul>
-<p class="why">Why it matters: Without higher investment and a better business environment, Pakistan may struggle to sustain the growth needed for job creation and economic stability.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054708/economic-optimism" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://www.dawn.com/news/2054846/health-ministry-launches-free-hepatitis-c-screening-treatment-drive-in-bhara-kahu" target="_blank" rel="noopener">Dawn</a>
   
-  <span>· 10:05 AM</span>
+  <span>· 10:31 AM</span>
 </div>
         </div>
       </article>
       
-      <article class="story row" id="s10" data-cat="Economy">
-        <div class="pic "><img src="https://i.dawn.com/large/2025/09/68d0ad88b3c24.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+      <article class="story row" id="s6" data-cat="Society">
+        <div class="pic "><img src="https://i.dawn.com/large/2021/06/60b6dfce28c53.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Society</span></div>
 
         <div class="in">
-          <div class="top ui"><span class="num">10</span>Economy
+          <div class="top ui"><span class="num">6</span>Society
             <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
-          <h2>Pakistan Faces IMF Exit Without Deep Reforms</h2>
-          <p class="sum">Pakistan’s economy has steadied under an IMF programme that ends in October 2027, but the country still lacks fundamental reforms. Export growth is hampered by low productivity, costly energy, high taxes, policy uncertainty and an uncompetitive exchange rate, leaving foreign‑exchange earnings weak. While the IMF’s numeric targets can be met by raising taxes or cutting development spending, structural problems such as circular debt and energy costs remain. Without addressing these issues, Pakistan may need another IMF programme to attract external financing, and walking away could leave it still dependent on the Fund for stability and borrowing.</p>
-<ul class="pts"><li>IMF programme expires October 2027</li><li>Exports constrained by low productivity and high energy costs</li><li>Tax‑to‑GDP ratio could rise by squeezing existing taxpayers</li><li>Growth of 5‑6% may not prevent balance‑of‑payments crisis</li></ul>
-<p class="why">Why it matters: Continued reliance on the IMF could limit Pakistan’s economic independence and affect regional financial stability.</p>
+          <h2>Peshawar Commissioner Orders Action on Illegal Housing Societies</h2>
+          <p class="sum">Peshawar Division Commissioner Khalid Mehmood ordered strict legal action against illegal housing societies on Wednesday. He instructed the revenue department to transfer plots reserved for public amenities to the Capital Metropolitan Government and Peshawar Development Authority across Peshawar, Charsadda, Nowshera and other districts. The Environmental Protection Agency and irrigation department were told not to issue NOCs to societies that owe dues or lack legal clearance. Deputy commissioners must hold committee meetings within a week and report back. A follow‑up review meeting is set for 15 days later to assess progress. The move aims to protect citizens’ rights, preserve agricultural land and ensure basic amenities in urban development.</p>
+<ul class="pts"><li>Commissioner Khalid Mehmood ordered legal action on illegal societies</li><li>Plots for public amenities to be transferred to local bodies</li><li>No NOCs for societies with unpaid dues or legal gaps</li><li>Review meeting scheduled in 15 days</li></ul>
+<p class="why">Why it matters: Enforcing housing regulations protects residents, safeguards land and supports planned urban growth.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054712/graduating-from-the-imf" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://www.dawn.com/news/2054834/action-ordered-against-illegal-housing-societies-in-peshawar" target="_blank" rel="noopener">Dawn</a>
   
-  <span>· 10:10 AM</span>
+  <span>· 9:53 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Law &amp; Courts">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/05/16090727faf7fd1.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Law &amp; Courts</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Law &amp; Courts
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>High Court Halts Peshawar DC&#39;s One-Month CNG Ban</h2>
+          <p class="sum">The Peshawar High Court suspended a deputy commissioner order that would have closed all CNG stations in the district for one month. The bench of Justices Babar Sattar and Syed Muddaser Ameer issued notices to the energy ministry secretary, the Khyber Pakhtunkhwa chief secretary and the deputy commissioner, asking for comments within two weeks on a petition filed by Gas Syndicate‑IV CNG and Economic Fuels CNG. The petition argues the December 24 order, issued under Section 144, is arbitrary, discriminatory and unconstitutional, and also challenges the winter 2026‑27 gas load management plan. The court stayed the order until the next hearing date, which will be set later.</p>
+<ul class="pts"><li>Order was to ban CNG stations for one month</li><li>Petition filed by two CNG companies</li><li>Court stayed the order pending comments</li><li>Hearing date to be fixed later</li></ul>
+<p class="why">Why it matters: The suspension keeps CNG stations operating, protecting jobs and fuel access for thousands of families in Peshawar.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054835/high-court-suspends-peshawar-dcs-cng-ban-order" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:39 AM</span>
 </div>
         </div>
       </article>
@@ -548,56 +597,56 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       
       <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
       
-      <article class="story row" id="s11" data-cat="World">
-        <div class="pic "><img src="https://i.tribune.com.pk/media/images/image-21798561079-0/image-21798561079-0.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+      <article class="story row" id="s8" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/3103154641e8b67.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
 
         <div class="in">
-          <div class="top ui"><span class="num">11</span>World</div>
-          <h2>Trump Announces 1,400‑Prisoner Swap Between Russia and Ukraine</h2>
-          <p class="sum">U.S. President Donald Trump said Russia and Ukraine will exchange 1,400 prisoners of war in Belarus on December 30‑31, calling it the war’s largest swap. The deal, negotiated by his team in Abu Dhabi, aims to return the detainees home before the New Year. Trump also announced a New Year ceasefire starting at 12:01 a.m. Moscow time on December 31 and thanked Belarusian President Alexander Lukashenko, Russian President Vladimir Putin and Ukrainian President Volodymyr Zelenskyy for their roles. The announcement came as Zelensky warned of a possible Russian missile attack before the truce.</p>
-<ul class="pts"><li>1,400 prisoners to be exchanged</li><li>Swap scheduled for Dec 30‑31 in Belarus</li><li>New Year ceasefire to begin Dec 31, 12:01 am Moscow time</li><li>Zelensky warned of imminent Russian missile attack</li></ul>
-<p class="why">Why it matters: The exchange could ease humanitarian suffering and test diplomatic efforts amid ongoing conflict.</p>
+          <div class="top ui"><span class="num">8</span>World</div>
+          <h2>Russia and Ukraine Trade Strikes Before New Year Truce</h2>
+          <p class="sum">On Wednesday, Russia and Ukraine each blamed the other for deadly attacks just hours before a U.S.-brokered New Year ceasefire was to begin. Russian officials said a Ukrainian strike hit a food shop and police station in Lgov, Kursk region, killing ten people, including eight civilians and two police officers. Ukraine reported a missile attack in Kyiv’s suburbs that killed one person and wounded another, while a blackout in Kryvyi Rig left 223 miners trapped, later rescued. Both sides also exchanged 350 prisoners of war each under a U.S.-mediated agreement that could eventually involve 3,404 detainees. Russia launched over 50 missiles and about 350 drones at Ukrainian infrastructure the night before.</p>
+<ul class="pts"><li>Russia says Ukrainian strike killed 10 in Lgov</li><li>Ukraine reports one dead in Kyiv suburb attack</li><li>350 POWs exchanged each side</li><li>223 miners rescued after blackout in Kryvyi Rig</li></ul>
+<p class="why">Why it matters: The attacks threaten the fragile ceasefire and highlight the ongoing humanitarian toll as both sides prepare for a new year of conflict.</p>
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054696/trump-says-russia-ukraine-to-swap-1400-prisoners" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648018/trump-says-russia-ukraine-to-exchange-1400-prisoners-of-war-ahead-of-new-year" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 9:24 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s12" data-cat="World">
-        <div class="pic "><img src="https://i.tribune.com.pk/media/images/image_2023-07-28_17_55_041690548968-0/image_2023-07-28_17_55_041690548968-0.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">12</span>World</div>
-          <h2>Seven Naga Victims Killed in Manipur Ethnic Violence</h2>
-          <p class="sum">Gunmen ambushed a group of Naga community members, including student leaders, in Manipur’s Kamjong district on Monday, killing seven and injuring two, police said. The attack adds to more than 250 deaths since ethnic clashes began in 2023, originally between Hindu Meitei and Christian Kuki groups but now involving the Christian Naga community. Security forces have launched a search for the attackers. The violence follows recent killings of Kuki individuals and accusations that Naga separatists are responsible, highlighting ongoing instability despite efforts by Prime Minister Narendra Modi’s government to restore peace in the border state.</p>
-<ul class="pts"><li>Seven Naga individuals killed in Kamjong</li><li>Over 250 people killed in Manipur since 2023</li><li>Violence now involves Meitei, Kuki and Naga groups</li><li>Security forces searching for attackers</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054695/seven-killed-as-ethnic-violence-flares-in-manipur" target="_blank" rel="noopener">Dawn</a><a href="https://tribune.com.pk/story/2648001/seven-killed-as-ethnic-violence-flares-in-indias-manipur" target="_blank" rel="noopener">Express Tribune</a>
-  <span class="combined">2 reports combined</span>
-  <span>· 4:30 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row" id="s13" data-cat="World">
-        <div class="pic "><img src="https://i.tribune.com.pk/media/images/trumpr1767728115-0/trumpr1767728115-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">13</span>World</div>
-          <h2>US attack on Cuba raises legal questions</h2>
-          <p class="sum">President Donald Trump said the US military struck Cuba to destroy drones, missiles and torpedoes he claimed threatened Americans and shipping. He linked the attack to Cuba’s alleged espionage role and a &#34;sophisticated&#34; weapons program, and said it aimed to free the Cuban people from communism. Cuba’s president denied any offensive weapons and called the strike a violation of international law. UN officials said the attack broke the UN Charter, which only allows force with Security Council approval or self‑defence. Legal experts note that only Congress can declare war, though presidents have sometimes acted without its consent.</p>
-<ul class="pts"><li>Trump claimed Cuba threatened US shipping with drones and torpedoes</li><li>Cuba denied offensive weapons and called the strike illegal</li><li>UN said the attack violated the UN Charter</li></ul>
-<p class="why">Why it matters: The legality of the strike affects US‑Cuba relations and sets a precedent for unilateral military action.</p>
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://tribune.com.pk/story/2647965/is-the-us-attack-on-cuba-legal" target="_blank" rel="noopener">Express Tribune</a>
+  <a href="https://www.dawn.com/news/2054918/russia-ukraine-exchange-deadly-strikes-hours-before-truce" target="_blank" rel="noopener">Dawn</a>
   
-  <span>· 7:12 AM</span>
+  <span>· 7:01 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/30185032d2168a2.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>World</div>
+          <h2>US Reconsiders Military Aid to Israel After 2026 War</h2>
+          <p class="sum">In 2026 the United States and Israel fought together against Iran, spending billions on joint operations. By the end of the year, Washington began questioning its nearly $4 billion annual military aid to Israel. President Donald Trump announced plans to end the funding, and many Democratic lawmakers pushed to restrict weapons transfers after criticism of Israel’s Gaza campaign and concerns over U.S. involvement in the Middle East. The war’s first six days cost the U.S. at least $11.3 billion, and an emergency $151.8 million weapons sale was approved without congressional review. Despite opposition, attempts to cut $3.3 billion of aid in a spending bill failed.</p>
+<ul class="pts"><li>US‑Israel war cost US at least $11.3 bn in first six days</li><li>Trump plans to end $4 bn annual aid to Israel</li><li>Democrats sought to block $151.8 m weapons sale</li><li>$3.3 bn aid cut proposal defeated 314‑104</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054790/2026-the-year-us-support-for-israel-came-under-scrutiny" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 8:22 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/untitled-design-21798095171-0/untitled-design-21798095171-0.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>World</div>
+          <h2>Seven Tankers Catch Fire After Hitting Mines in Strait of Hormuz</h2>
+          <p class="sum">Iran&#39;s army said seven tankers caught fire after striking naval mines in the Strait of Hormuz after 11:30 pm on Wednesday. Earlier, a separate tanker also burned after hitting a mine, bringing the total to six incidents in the past 24 hours. The navy warned that safe passage through the eastern and western parts of the strait remains under direct Iranian supervision and requires prior coordination. Iran also announced that all airports damaged in recent US and Israeli attacks have resumed operations, using temporary control towers where needed. Reuters could not verify the tanker reports independently.</p>
+<ul class="pts"><li>Seven tankers burned after mine hits after 11:30 pm Wednesday</li><li>Total incidents in 24 hours rose to six</li><li>Iran says all damaged airports are now operating</li></ul>
+<p class="why">Why it matters: The incidents threaten a key global oil route and show Iran’s control over maritime traffic while it restores war‑damaged infrastructure.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2648261/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 6:12 AM</span>
 </div>
         </div>
       </article>
@@ -607,78 +656,78 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
       
       <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
       
+      <article class="story row op" id="s11" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/3010114968b1029.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>Opinion</div>
+          <h2>Industrial Tariff Cut: Who Pays the Price?</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan’s prime minister Shehbaz Sharif announced a 50 % cut to the industrial electricity tariff, lowering it to Rs 25.20 (9 cents) per unit. While the reduction eases costs for manufacturers, the piece warns that the financing plan—using commercial‑bank loans—could create long‑term financial burdens. The government claims future fuel price drops will offset the loan repayments, but the editorial questions whether the savings now will outweigh the debt later and who ultimately bears the cost. It calls for scrutiny of the financing model and its sustainability.</p>
+<ul class="pts"><li>Tariff cut reduces price to Rs 25.20 per unit</li><li>Financing relies on commercial‑bank loans</li><li>Government expects future fuel price drops to offset costs</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054902/industrial-tariff" target="_blank" rel="noopener">Dawn</a><a href="https://www.dawn.com/news/2054717/situationer-industrial-tariff-cut-at-whose-cost" target="_blank" rel="noopener">Dawn</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 9:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s12" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>Opinion</div>
+          <h2>Cashless Push Raises Cybersecurity Concerns</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial highlights the risks of Pakistan’s push toward a cashless economy after multiple digital payment services experienced outages. The State Bank assured deposits are safe, but customers faced difficulties withdrawing and transferring money. Authorities say institutions took precautions against heightened cyber threats, though no single attack has been confirmed. The piece notes similar cyber challenges in China, Europe, and India, and urges the government to disclose safeguards, test results, and how it will keep essential services running if defenses fail. It calls for transparency on the cybersecurity drill findings and the task force’s actions.</p>
+<ul class="pts"><li>Digital payment outages affected users nationwide</li><li>State Bank says deposits are safe despite disruptions</li><li>Other countries also facing coordinated cyber threats</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054900/going-cashless" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:07 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s13" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/31021944bdcf638.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>Opinion</div>
+          <h2>Plan to overcome university woes</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that Pakistan’s newer public universities must adopt a new model to become academically strong, financially sustainable and globally competitive despite limited public funds. These institutions, created after 2000, rely heavily on government grants and tuition and lack endowments, alumni networks and industry ties. The writer suggests they should mobilise existing assets—faculty, labs, land, technology and students—to generate income through market‑driven problem solving and entrepreneurship, while also fostering innovation that turns research into commercial products. Transparent management and diversified revenue sources are presented as essential steps forward.</p>
+<ul class="pts"><li>New public universities depend on grants and fees</li><li>They lack endowments and strong alumni networks</li><li>Proposed income from market‑driven solutions and entrepreneurship</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054895/plan-to-overcome-university-woes" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 7:06 AM</span>
+</div>
+        </div>
+      </article>
+      
       <article class="story row op" id="s14" data-cat="Opinion">
         <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
 
         <div class="in">
           <div class="top ui"><span class="num">14</span>Opinion</div>
-          <h2>Press freedom under threat in Pakistan</h2>
-          <div class="writer ui"><span class="av">E</span>Editorial</div>
-          <p class="sum">The Editorial argues that closing Al Jazeera’s Islamabad bureau is a clear act of censorship that harms press freedom in Pakistan. It notes the Committee to Protect Journalists’ criticism and the broader pattern of journalist arrests and legal pressures across South Asia. The piece says the government’s use of terrorism language to justify the raid is excessive, especially since Al Jazeera is a foreign news outlet. It calls for greater tolerance, warning that such crackdowns push independent journalism toward extinction and drive the public to unreliable sources.</p>
-<ul class="pts"><li>CPJ calls the bureau closure censorship</li><li>Pakistan’s press freedom ranking is falling</li><li>Government cites terrorism to justify the raid</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054706/press-freedom" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:29 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s15" data-cat="Opinion">
-        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">15</span>Opinion</div>
-          <h2>Calls for stronger response to bank cyber‑fraud</h2>
+          <h2>Sea warfare</h2>
           <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
-          <p class="sum">The newspaper editorial warns that bank customers nationwide face growing losses from AI‑driven cyber fraud, account hacking and scams, often without timely alerts or help. It urges the Federal Investigation Agency and the National Cyber Crime Investigation Agency to set up a 24‑hour four‑digit helpline for victims and to ensure banks act quickly on complaints. The piece also recommends harsh legal penalties for fraudsters, insurance or compensation for customers, and strict action against complicit bank staff to restore confidence in the banking system.</p>
-<ul class="pts"><li>Victims often lack SMS alerts and face busy helplines</li><li>Authors demand a 24‑hour national cyber‑fraud helpline</li><li>Calls for harsh punishments and customer compensation</li></ul>
+          <p class="sum">The writer argues that recent missile launches by India and Pakistan highlight the critical role of time in modern sea warfare, where detection and response occur in seconds. He notes that India’s conventional‑under‑nuclear doctrine relies on correctly reading signals, but Pakistan’s ambiguous posture aims to make this gamble risky. The writer points out that shallow‑range submarine missiles give India a new maritime option, and stresses that in the nuclear era, deterrence depends on each side accurately knowing the other’s actions—something especially difficult at sea.</p>
+<ul class="pts"><li>Missile launches expose seconds‑long decision windows</li><li>Pakistan’s ambiguity challenges India’s signal‑reading doctrine</li><li>Shallow‑range submarine missiles add a maritime option for India</li></ul>
 
           <div class="src ui">
   <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054720/banks-and-cyberfraud" target="_blank" rel="noopener">Dawn</a>
+  <a href="https://www.dawn.com/news/2054894/sea-warfare" target="_blank" rel="noopener">Dawn</a>
   
-  <span>· 4:29 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s16" data-cat="Opinion">
-        <div class="pic "><img src="https://i.dawn.com/large/2026/12/300245543919323.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">16</span>Opinion</div>
-          <h2>Iran’s New ‘Hormuz’ Identity and Shifting US Stance</h2>
-          <div class="writer ui"><span class="av">M</span>Muhammad Ali Siddiqi</div>
-          <p class="sum">The writer argues that Iran is no longer the Shah’s or Khomeini’s Iran but a new ‘Hormuz Iran’ willing to negotiate with the United States. He praises President Masoud Pezeshkian and Foreign Minister Abbas Araghchi for offering talks and notes the humor in Iranian claims about using Starlink for attacks, which SpaceX denied. He cites UN Secretary‑General António Guterres warning that an attack on Iran would spark regional conflict, raise oil prices, and destabilise the West Bank. The piece suggests that recent US rhetoric, especially from Donald Trump, shows a shift toward less threatening language toward Iran.</p>
-<ul class="pts"><li>Iran offers talks to US</li><li>UN warns attack would spark regional war</li><li>SpaceX denies Starlink attack claim</li><li>US rhetoric becoming less threatening</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054711/hormuz-iran" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:29 AM</span>
-</div>
-        </div>
-      </article>
-      
-      <article class="story row op" id="s17" data-cat="Opinion">
-        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
-
-        <div class="in">
-          <div class="top ui"><span class="num">17</span>Opinion</div>
-          <h2>Call for Global Action to End Sudan’s War</h2>
-          <div class="writer ui"><span class="av">E</span>Editorial</div>
-          <p class="sum">The writer argues that Sudan’s civil war, now in its fourth year, has caused massive civilian suffering, with nearly 175,000 children treated for severe malnutrition in the first half of 2024. He blames the power struggle between the army and the Rapid Support Forces for tens of thousands of deaths and millions of displacements, and warns the conflict could spread regionally. The piece urges all external actors to stop supplying arms, money, and logistics, and calls on African, Arab, and Muslim states, as well as the AU, Arab League, and OIC, to push for a monitored ceasefire, fund community kitchens, and ensure civilian representation in any political settlement.</p>
-<ul class="pts"><li>175,000 children treated for malnutrition</li><li>War caused tens of thousands of deaths</li><li>External actors must halt arms support</li><li>Urgent need for monitored ceasefire</li></ul>
-
-          <div class="src ui">
-  <span>Full story:</span>
-  <a href="https://www.dawn.com/news/2054707/sudans-agony" target="_blank" rel="noopener">Dawn</a>
-  
-  <span>· 4:29 AM</span>
+  <span>· 7:06 AM</span>
 </div>
         </div>
       </article>
@@ -691,14 +740,14 @@ footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:3
         <h3 class="ui">In 60 seconds</h3>
         <div class="brief">
           <div class="grp ui">Pakistan</div>
-          <a href="#s1"><b>1</b>Security forces kill six terrorists in Balochistan and K-P</a><a href="#s2"><b>2</b>Pakistan urges restraint as UN debates US strikes on Cuba</a><a href="#s3"><b>3</b>Saudi cabinet approves draft Pakistan‑GCC free trade agreement</a><a href="#s4"><b>4</b>Power tariff cut to Rs25.20 per unit from 2027</a><a href="#s5"><b>5</b>Punjab EPA demolishes 1,607 brick kilns in 2026</a><a href="#s6"><b>6</b>Pakistan forms task force to combat AI‑driven cyber attacks</a><a href="#s7"><b>7</b>ARDC vows to restore peace in KP terrorism-hit districts</a><a href="#s8"><b>8</b>PPP seeks input on empowered local government and finance commission</a><a href="#s9"><b>9</b>State Bank governor sees modest growth, warns of investment gap</a><a href="#s10"><b>10</b>Pakistan Faces IMF Exit Without Deep Reforms</a>
-          <div class="grp ui">World</div><a href="#s11"><b>11</b>Trump Announces 1,400‑Prisoner Swap Between Russia and Ukraine</a><a href="#s12"><b>12</b>Seven Naga Victims Killed in Manipur Ethnic Violence</a><a href="#s13"><b>13</b>US attack on Cuba raises legal questions</a>
-          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Press freedom under threat in Pakistan</a><a href="#s15"><b>15</b>Calls for stronger response to bank cyber‑fraud</a><a href="#s16"><b>16</b>Iran’s New ‘Hormuz’ Identity and Shifting US Stance</a><a href="#s17"><b>17</b>Call for Global Action to End Sudan’s War</a>
+          <a href="#s1"><b>1</b>Security Forces Kill 11 Terrorists in Khuzdar Operation</a><a href="#s2"><b>2</b>Pakistan Aims to Boost Trade with Belgium and EU</a><a href="#s3"><b>3</b>Pakistan Stock Exchange Gains Over 400 Points</a><a href="#s4"><b>4</b>Government Announces Major Power Tariff Cut for Industry</a><a href="#s5"><b>5</b>Health Ministry Starts Free Hepatitis C Screening in Bhara Kahu</a><a href="#s6"><b>6</b>Peshawar Commissioner Orders Action on Illegal Housing Societies</a><a href="#s7"><b>7</b>High Court Halts Peshawar DC&#39;s One-Month CNG Ban</a>
+          <div class="grp ui">World</div><a href="#s8"><b>8</b>Russia and Ukraine Trade Strikes Before New Year Truce</a><a href="#s9"><b>9</b>US Reconsiders Military Aid to Israel After 2026 War</a><a href="#s10"><b>10</b>Seven Tankers Catch Fire After Hitting Mines in Strait of Hormuz</a>
+          <div class="grp ui">Opinion</div><a href="#s11"><b>11</b>Industrial Tariff Cut: Who Pays the Price?</a><a href="#s12"><b>12</b>Cashless Push Raises Cybersecurity Concerns</a><a href="#s13"><b>13</b>Plan to overcome university woes</a><a href="#s14"><b>14</b>Sea warfare</a>
         </div>
       </div>
       <div class="panel how">
         <h3>How this paper is made</h3>
-        Every morning an AI agent reads <b>214</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:56 PM PKT.<br><br>
+        Every morning an AI agent reads <b>211</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 12:28 PM PKT.<br><br>
         AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
       </div>
     </aside>
@@ -730,6 +779,48 @@ function past(open){document.body.classList.toggle('past-open',open)}
 addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
 const prog=document.getElementById('prog'),top_=document.getElementById('totop');
 addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+<script>
+(function(){
+  const q=document.querySelector('.quiz');
+  if(q){q.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||q.dataset.done)return;
+    const a=+q.dataset.answer,btns=q.querySelectorAll('button');q.dataset.done=1;
+    btns[a].classList.add('right');if(+b.dataset.i!==a)b.classList.add('wrong');
+    q.querySelector('.res').textContent=+b.dataset.i===a?'Correct, well done.':'Not quite. The right answer is highlighted.';});}
+  const fig=document.getElementById('kmap');if(!fig)return;
+  const ids=s=>s?s.split(',').map(x=>String(+x)):[];
+  const focus=new Set(ids(fig.dataset.focus)),other=new Set(ids(fig.dataset.other));
+  function fail(){fig.querySelector('.loading').textContent='Map needs an internet connection';}
+  function load(src){return new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});}
+  load('https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js')
+  .then(()=>load('https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js'))
+  .then(()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json').then(r=>r.json()))
+  .then(world=>{
+    const all=topojson.feature(world,world.objects.countries).features;
+    const ru=all.find(f=>+f.id===643),ua=all.find(f=>+f.id===804);
+    if(ru&&ua&&ru.geometry.type==='MultiPolygon'){const keep=[],move=[];
+      ru.geometry.coordinates.forEach(pl=>{const [x,y]=d3.geoCentroid({type:'Polygon',coordinates:pl});(x>32&&x<37&&y>44&&y<46.5?move:keep).push(pl)});
+      if(move.length){ru.geometry.coordinates=keep;ua.geometry={type:'MultiPolygon',coordinates:(ua.geometry.type==='Polygon'?[ua.geometry.coordinates]:ua.geometry.coordinates).concat(move)};}}
+    const svg=d3.select(fig).select('svg'),W=fig.clientWidth-20,H=300;
+    svg.attr('viewBox',`0 0 ${W} ${H}`);
+    const pick=all.filter(f=>focus.has(String(+f.id)));
+    const fc={type:'FeatureCollection',features:pick.length?pick:all};
+    const c=d3.geoCentroid(fc);
+    const proj=d3.geoNaturalEarth1().rotate([-c[0],0]);
+    proj.fitExtent([[12,12],[W-12,H-12]],fc);
+    const worldScale=d3.geoNaturalEarth1().rotate([-c[0],0]).fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'}).scale();
+    const zoom=pick.length>8?0.92:pick.length>1?0.6:0.42;
+    const sc=Math.max(proj.scale()*zoom,worldScale);
+    const [cx,cy]=proj(c);proj.scale(sc);
+    const [nx,ny]=proj(c);const t=proj.translate();proj.translate([t[0]+(W/2-nx),t[1]+(H/2-ny)]);
+    if(sc===worldScale)proj.fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'});
+    const path=d3.geoPath(proj);
+    svg.selectAll('path.c').data(all).join('path')
+      .attr('class',f=>'land c'+(focus.has(String(+f.id))?' focus':other.has(String(+f.id))?' other':''))
+      .attr('d',path);
+    fig.querySelector('.loading').remove();
+  }).catch(fail);
+})();
 </script>
 </body>
 </html>

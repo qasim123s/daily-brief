@@ -1,0 +1,582 @@
+{
+  "date": "2026-12-31",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 211,
+    "unique": 175,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 14,
+    "read_min": 9
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "6035",
+    "book": 78,
+    "in_book": 65,
+    "chapter": "Good Manners and Form (Al-Adab)",
+    "text": "Narrated Masruq: We were sitting with `Abdullah bin `Amr who was narrating to us (Hadith): He said, \"Allah's Messenger (ﷺ) was neither a Fahish nor a Mutafahhish, and he used to say, 'The best among you are the best in character (having good manners).\"",
+    "url": "https://sunnah.com/bukhari:6035",
+    "reference": "Sahih al-Bukhari 6035",
+    "in_book_ref": "Book 78, Hadith 65"
+  },
+  "issb": {
+    "lecturette": {
+      "title": "Is a rich friend better than a poor friend?",
+      "fact": "A Harvard study that has followed people since 1938 found that good relationships, not wealth or fame, keep people happier and healthier.",
+      "fact_source": "Harvard Study of Adult Development",
+      "talk": [
+        "I don't think money decides how good a friend is. When I think about the people who have really supported me, what mattered was their time, honesty and good advice.",
+        "Friendship based on money depends on circumstances, while friendship based on character lasts. A friend with good values, whatever his income, can help you become a better person. A long-running Harvard study that has followed people since 1938 found that good relationships, not wealth or fame, are what keep people happier and healthier over their lives.",
+        "So I would choose friends by their character. The friend who stays with you in difficult times is the one worth valuing, whatever his background."
+      ],
+      "number": 4,
+      "total": 20
+    },
+    "gd": {
+      "title": "Social media and its impact on society",
+      "fact": "Pakistan had about 94.1 million social media user identities in October 2026, around 36 percent of the population.",
+      "fact_source": "DataReportal, Digital 2027: Pakistan",
+      "talk": [
+        "I think social media itself is neutral. What decides its impact is how we use it. Pakistan now has around 94 million social media users, so it touches almost every family in some way.",
+        "On the positive side, it gives ordinary people a voice, helps small businesses sell online and spreads useful knowledge very quickly. On the other side, misinformation and hate also spread quickly, and many young people spend hours comparing their lives with others. In my view, the real need is digital awareness: checking before sharing, respecting privacy and keeping a sensible limit on screen time.",
+        "Some suggest banning certain apps. I don't think that is practical, and it would also stop the benefits. Better laws against fake news, along with awareness in schools and homes, seem more realistic to me. Social media is part of modern life, so learning to use it wisely is the best way forward."
+      ],
+      "number": 4,
+      "total": 26
+    }
+  },
+  "know": {
+    "title": "Russia and Ukraine: how the war really started",
+    "category": "War & Conflict",
+    "hook": "Ukraine once held the world's third-largest nuclear arsenal. It gave every warhead away in 1994 in return for promises that its borders would be respected.",
+    "story": [
+      "When the Soviet Union broke up in 1991, Ukraine became an independent country. In a referendum on 1 December 1991, about 92 percent of voters chose independence. Ukraine also inherited around 1,900 Soviet strategic nuclear warheads. In the 1994 Budapest Memorandum, Russia, the United States and Britain promised to respect Ukraine's borders, and Ukraine sent all the weapons to Russia to be destroyed.",
+      "For the next twenty years Ukraine was pulled between Europe and Russia. In November 2013, President Viktor Yanukovych dropped a planned agreement with the European Union under pressure from Moscow. Huge protests, known as the Maidan, followed, and in February 2014 he fled to Russia after deadly clashes in Kyiv. Within weeks, Russian soldiers without badges took control of Crimea, and Russia annexed it in March 2014 after a referendum that most countries do not recognise. In the eastern Donbas region, armed groups backed by Russia fought Ukrainian forces, and about 14,000 people were killed by 2021. Peace deals signed in Minsk never worked.",
+      "On 24 February 2022, Russia launched a full-scale invasion from the north, east and south. President Putin called it a 'special military operation' and said he wanted to protect Russian speakers and stop NATO from growing. Ukraine and most of the world called it a war of aggression, and 141 countries at the UN demanded that Russia withdraw. Russian forces failed to capture Kyiv and pulled back from the north by April 2022, and Ukraine later retook Kharkiv region and the city of Kherson. Since then the war has become a slow, bloody fight of drones, artillery and trenches."
+    ],
+    "now": "As of late December 2026 the war is still going on. Russia controls roughly a fifth of Ukraine. US-led talks continue, with Russia demanding that Ukraine leave the Donbas region. Both sides separately agreed to a short holiday ceasefire from 31 December 2026 to 2 January 2027.",
+    "timeline": [
+      {
+        "y": "1991",
+        "t": "Ukraine votes for independence as the USSR breaks up"
+      },
+      {
+        "y": "1994",
+        "t": "Budapest Memorandum: Ukraine gives up nuclear weapons"
+      },
+      {
+        "y": "Feb 2014",
+        "t": "Maidan protests; President Yanukovych flees"
+      },
+      {
+        "y": "Mar 2014",
+        "t": "Russia annexes Crimea"
+      },
+      {
+        "y": "2014–21",
+        "t": "War in Donbas; Minsk peace deals fail"
+      },
+      {
+        "y": "24 Feb 2022",
+        "t": "Russia launches full-scale invasion"
+      },
+      {
+        "y": "Nov 2022",
+        "t": "Ukraine retakes the city of Kherson"
+      },
+      {
+        "y": "Dec 2026",
+        "t": "Talks continue; short New Year ceasefire agreed"
+      }
+    ],
+    "numbers": [
+      {
+        "n": "92%",
+        "l": "voted for Ukraine's independence in 1991"
+      },
+      {
+        "n": "~1,900",
+        "l": "nuclear warheads Ukraine gave up"
+      },
+      {
+        "n": "141",
+        "l": "countries at the UN demanded Russia withdraw (2022)"
+      },
+      {
+        "n": "~1/5",
+        "l": "of Ukraine under Russian control (2026)"
+      }
+    ],
+    "map": {
+      "focus": [
+        "804"
+      ],
+      "other": [
+        "643",
+        "112"
+      ],
+      "focus_label": "Ukraine",
+      "other_label": "Russia and Belarus (invasion launched from here)"
+    },
+    "myth": {
+      "claim": "The war started in 2022.",
+      "fact": "Fighting began in 2014, when Russia took Crimea and armed conflict started in Donbas. February 2022 was when it became a full-scale invasion."
+    },
+    "views": [
+      {
+        "who": "Russia says",
+        "text": "NATO's growth towards its borders threatened its security, and it had to protect Russian speakers in Ukraine."
+      },
+      {
+        "who": "Ukraine and most of the world say",
+        "text": "Ukraine is a sovereign country that has the right to choose its own allies, and the invasion broke the UN Charter."
+      }
+    ],
+    "pakistan": "Prime Minister Imran Khan was in Moscow meeting President Putin on 24 February 2022, the very day the invasion began. Pakistan abstained in the UN vote and called for dialogue. The war also pushed up world prices of wheat and fuel, which made Pakistan's import bill much heavier.",
+    "quiz": {
+      "q": "In which year did Russia annex Crimea?",
+      "options": [
+        "2008",
+        "2014",
+        "2022"
+      ],
+      "answer": 1
+    },
+    "sources": [
+      "UN General Assembly resolution ES-11/1 (2 March 2022)",
+      "Budapest Memorandum, UN Treaty Series (1994)",
+      "UN Human Rights Office (OHCHR) casualty reports 2014–2021",
+      "Institute for the Study of War, December 2026"
+    ],
+    "number": 1,
+    "total": 29
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "Security Forces Kill 11 Terrorists in Khuzdar Operation",
+      "summary": "On Thursday, security forces carried out an intelligence‑based raid in the Goru area of Khuzdar, Balochistan, killing 11 members of the Fitna al‑Hindustan group and rescuing three civilians who had been abducted. The operation also recovered a 60‑kilogram improvised explosive device. President Asif Ali Zardari praised the raid as proof of an effective strategy against foreign‑backed militants, while Prime Minister Shehbaz Sharif and Interior Minister Mohsin Naqvi commended the forces for their professionalism and vowed to continue the fight against terrorism. The raid is part of a broader clearance effort to eliminate remaining militants in the province.",
+      "points": [
+        "11 terrorists killed, 3 civilians rescued",
+        "60‑kg IED recovered",
+        "Operation Radd‑ul‑Fitna 3 in Khuzdar"
+      ],
+      "why": "Why it matters: The successful raid shows Pakistan’s resolve to combat cross‑border terrorism and improve security in Balochistan.",
+      "image": "https://i.tribune.com.pk/media/images/North-Waziristan-operation1641409609-01678910666-0/North-Waziristan-operation1641409609-01678910666-0.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054964/security-forces-kill-11-terrorists-during-intelligence-based-operation-in-balochistans-khuzdar-state-media"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648260/security-forces-kill-11-terrorists-in-khuzdar-ibo-security-sources"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456159/security-forces-kill-11-terrorists-in-khuzdar-state-media"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697141-11-terrorists-killed-three-abducted-civilians-recovered-in-balochistan-ibo-security-sources"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054926/record-number-of-terrorists-killed-in-security-ops-in-2026-ispr"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 5,
+      "writer": "Khalid Mehmood",
+      "published": "2026-12-31T07:05:00+00:00",
+      "time": "12:05 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 7,
+      "headline": "Pakistan Aims to Boost Trade with Belgium and EU",
+      "summary": "Pakistan’s Commerce Minister Jam Kamal Khan told newly appointed ambassador‑designate Nabeel Munir that the country should deepen its trade ties with the European Union, especially Belgium, to improve market access and diversify exports. He highlighted the EU as a major export destination and called for stronger business‑to‑business links, more investment cooperation, and greater institutional connections between Pakistani and European firms. The minister expressed confidence that Munir’s diplomatic work will help expand Pakistani product presence in Belgium and strengthen overall economic partnership with the EU.",
+      "points": [
+        "Minister urges deeper EU market access",
+        "Focus on expanding trade with Belgium",
+        "Goal: diversify Pakistan’s exports"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2026/12/311041570aa0e87.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456151/pakistan-seeks-stronger-trade-investment-links-with-belgium-eu"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-31T05:43:16+00:00",
+      "time": "10:43 AM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Pakistan Stock Exchange Gains Over 400 Points",
+      "summary": "The Pakistan Stock Exchange opened strong on Thursday, with the KSE‑100 index rising 415 points (0.25%) to 167,476.54 as investors bought shares in auto assemblers, banks, oil and gas firms, and power companies. Major stocks such as ARL, HUBCO, OGDC, and UBL traded in the green. The rally follows a flat close the previous day after a brief surge from lower power tariffs faded. Global markets were mixed, with concerns over inflation and potential rate hikes, while oil prices rose near $86 a barrel, supporting energy‑related stocks.",
+      "points": [
+        "KSE‑100 up 415 points to 167,476.54",
+        "Buying in auto, banking, oil, power sectors",
+        "Oil price near $86 per barrel"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2026/12/3109485237cf725.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456144/psx-buying-at-equities-kse-100-up-over-400-points"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2026-12-31T04:49:36+00:00",
+      "time": "9:49 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Government Announces Major Power Tariff Cut for Industry",
+      "summary": "On Dec 29, 2026 the prime minister announced a reduction of the average industry-wide power tariff from 13.2 cents to nine cents per unit, effective Jan 1, 2027. The ceremony was attended by senior officials including the defence chief and foreign minister. This follows nine similar tariff‑cut announcements in the past decade, the most recent before this being Dec 29, 2015 when tariffs fell from 13.4 to 10.5 cents. Earlier cuts also occurred in Oct 2018 and Nov 2020. The government says lower tariffs will spur industrial production, technology upgrades, job creation and export growth, but critics note tariffs often rise again later.",
+      "points": [
+        "Tariff cut to nine cents per unit effective Jan 1, 2027",
+        "Previous cut on Dec 29, 2015 lowered tariffs to 10.5 cents",
+        "Nine tariff‑cut announcements in the last ten years",
+        "Oct 2018 cut export‑industry rate to 7.5 cents"
+      ],
+      "why": "Why it matters: Lower electricity costs aim to boost industrial output and employment, but repeated cuts raise questions about policy consistency.",
+      "image": "https://i.dawn.com/large/2025/10/68e721ad5d940.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054906/cutting-power-tariffs"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khurram Husain",
+      "published": "2026-12-31T04:09:37+00:00",
+      "time": "9:09 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Health",
+      "importance": 6,
+      "headline": "Health Ministry Starts Free Hepatitis C Screening in Bhara Kahu",
+      "summary": "The Ministry of Health launched a community‑based Hepatitis C elimination drive in Bhara Kahu under the Prime Minister’s national programme. The initiative focuses on free screening, public awareness and early treatment, with Akbar Niazi Teaching Hospital leading private‑sector participation. Federal Health Minister Syed Mustafa Kamal, Parliamentary Affairs Minister Tariq Fazal Chaudhary and programme director Dr Zia Ullah Khan Dawar attended the ceremony. Officials highlighted the need for public‑private collaboration and bringing diagnostic services closer to residents. The campaign aims to increase early detection, provide timely treatment and move the country toward eliminating Hepatitis C.",
+      "points": [
+        "Free community screening launched in Bhara Kahu",
+        "Akbar Niazi Teaching Hospital is lead private partner",
+        "Federal Health Minister Mustafa Kamal attended launch",
+        "Goal: early detection and treatment to eliminate Hepatitis C"
+      ],
+      "why": "Why it matters: Expanding free screening and treatment can reduce Hepatitis C infections and improve public health nationwide.",
+      "image": "https://i.dawn.com/large/2025/10/22102959696dc03.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054846/health-ministry-launches-free-hepatitis-c-screening-treatment-drive-in-bhara-kahu"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Ikram Junaidi",
+      "published": "2026-12-31T05:31:05+00:00",
+      "time": "10:31 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Peshawar Commissioner Orders Action on Illegal Housing Societies",
+      "summary": "Peshawar Division Commissioner Khalid Mehmood ordered strict legal action against illegal housing societies on Wednesday. He instructed the revenue department to transfer plots reserved for public amenities to the Capital Metropolitan Government and Peshawar Development Authority across Peshawar, Charsadda, Nowshera and other districts. The Environmental Protection Agency and irrigation department were told not to issue NOCs to societies that owe dues or lack legal clearance. Deputy commissioners must hold committee meetings within a week and report back. A follow‑up review meeting is set for 15 days later to assess progress. The move aims to protect citizens’ rights, preserve agricultural land and ensure basic amenities in urban development.",
+      "points": [
+        "Commissioner Khalid Mehmood ordered legal action on illegal societies",
+        "Plots for public amenities to be transferred to local bodies",
+        "No NOCs for societies with unpaid dues or legal gaps",
+        "Review meeting scheduled in 15 days"
+      ],
+      "why": "Why it matters: Enforcing housing regulations protects residents, safeguards land and supports planned urban growth.",
+      "image": "https://i.dawn.com/large/2021/06/60b6dfce28c53.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054834/action-ordered-against-illegal-housing-societies-in-peshawar"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-31T04:53:11+00:00",
+      "time": "9:53 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Law & Courts",
+      "importance": 6,
+      "headline": "High Court Halts Peshawar DC's One-Month CNG Ban",
+      "summary": "The Peshawar High Court suspended a deputy commissioner order that would have closed all CNG stations in the district for one month. The bench of Justices Babar Sattar and Syed Muddaser Ameer issued notices to the energy ministry secretary, the Khyber Pakhtunkhwa chief secretary and the deputy commissioner, asking for comments within two weeks on a petition filed by Gas Syndicate‑IV CNG and Economic Fuels CNG. The petition argues the December 24 order, issued under Section 144, is arbitrary, discriminatory and unconstitutional, and also challenges the winter 2026‑27 gas load management plan. The court stayed the order until the next hearing date, which will be set later.",
+      "points": [
+        "Order was to ban CNG stations for one month",
+        "Petition filed by two CNG companies",
+        "Court stayed the order pending comments",
+        "Hearing date to be fixed later"
+      ],
+      "why": "Why it matters: The suspension keeps CNG stations operating, protecting jobs and fuel access for thousands of families in Peshawar.",
+      "image": "https://i.dawn.com/large/2026/05/16090727faf7fd1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054835/high-court-suspends-peshawar-dcs-cng-ban-order"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Bureau Report",
+      "published": "2026-12-31T04:39:17+00:00",
+      "time": "9:39 AM",
+      "n": 7
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Russia and Ukraine Trade Strikes Before New Year Truce",
+      "summary": "On Wednesday, Russia and Ukraine each blamed the other for deadly attacks just hours before a U.S.-brokered New Year ceasefire was to begin. Russian officials said a Ukrainian strike hit a food shop and police station in Lgov, Kursk region, killing ten people, including eight civilians and two police officers. Ukraine reported a missile attack in Kyiv’s suburbs that killed one person and wounded another, while a blackout in Kryvyi Rig left 223 miners trapped, later rescued. Both sides also exchanged 350 prisoners of war each under a U.S.-mediated agreement that could eventually involve 3,404 detainees. Russia launched over 50 missiles and about 350 drones at Ukrainian infrastructure the night before.",
+      "points": [
+        "Russia says Ukrainian strike killed 10 in Lgov",
+        "Ukraine reports one dead in Kyiv suburb attack",
+        "350 POWs exchanged each side",
+        "223 miners rescued after blackout in Kryvyi Rig"
+      ],
+      "why": "Why it matters: The attacks threaten the fragile ceasefire and highlight the ongoing humanitarian toll as both sides prepare for a new year of conflict.",
+      "image": "https://i.dawn.com/large/2026/12/3103154641e8b67.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054918/russia-ukraine-exchange-deadly-strikes-hours-before-truce"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-31T02:01:50+00:00",
+      "time": "7:01 AM",
+      "n": 8
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "US Reconsiders Military Aid to Israel After 2026 War",
+      "summary": "In 2026 the United States and Israel fought together against Iran, spending billions on joint operations. By the end of the year, Washington began questioning its nearly $4 billion annual military aid to Israel. President Donald Trump announced plans to end the funding, and many Democratic lawmakers pushed to restrict weapons transfers after criticism of Israel’s Gaza campaign and concerns over U.S. involvement in the Middle East. The war’s first six days cost the U.S. at least $11.3 billion, and an emergency $151.8 million weapons sale was approved without congressional review. Despite opposition, attempts to cut $3.3 billion of aid in a spending bill failed.",
+      "points": [
+        "US‑Israel war cost US at least $11.3 bn in first six days",
+        "Trump plans to end $4 bn annual aid to Israel",
+        "Democrats sought to block $151.8 m weapons sale",
+        "$3.3 bn aid cut proposal defeated 314‑104"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/30185032d2168a2.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054790/2026-the-year-us-support-for-israel-came-under-scrutiny"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Anadolu Agency",
+      "published": "2026-12-30T15:22:12+00:00",
+      "time": "8:22 PM",
+      "n": 9
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "Seven Tankers Catch Fire After Hitting Mines in Strait of Hormuz",
+      "summary": "Iran's army said seven tankers caught fire after striking naval mines in the Strait of Hormuz after 11:30 pm on Wednesday. Earlier, a separate tanker also burned after hitting a mine, bringing the total to six incidents in the past 24 hours. The navy warned that safe passage through the eastern and western parts of the strait remains under direct Iranian supervision and requires prior coordination. Iran also announced that all airports damaged in recent US and Israeli attacks have resumed operations, using temporary control towers where needed. Reuters could not verify the tanker reports independently.",
+      "points": [
+        "Seven tankers burned after mine hits after 11:30 pm Wednesday",
+        "Total incidents in 24 hours rose to six",
+        "Iran says all damaged airports are now operating"
+      ],
+      "why": "Why it matters: The incidents threaten a key global oil route and show Iran’s control over maritime traffic while it restores war‑damaged infrastructure.",
+      "image": "https://i.tribune.com.pk/media/images/untitled-design-21798095171-0/untitled-design-21798095171-0.png",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648261/iran-says-seven-tankers-caught-fire-after-hitting-naval-mines-in-strait-of-hormuz"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-31T01:12:25+00:00",
+      "time": "6:12 AM",
+      "n": 10
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Industrial Tariff Cut: Who Pays the Price?",
+      "summary": "The editorial argues that Pakistan’s prime minister Shehbaz Sharif announced a 50 % cut to the industrial electricity tariff, lowering it to Rs 25.20 (9 cents) per unit. While the reduction eases costs for manufacturers, the piece warns that the financing plan—using commercial‑bank loans—could create long‑term financial burdens. The government claims future fuel price drops will offset the loan repayments, but the editorial questions whether the savings now will outweigh the debt later and who ultimately bears the cost. It calls for scrutiny of the financing model and its sustainability.",
+      "points": [
+        "Tariff cut reduces price to Rs 25.20 per unit",
+        "Financing relies on commercial‑bank loans",
+        "Government expects future fuel price drops to offset costs"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/3010114968b1029.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054902/industrial-tariff"
+        },
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054717/situationer-industrial-tariff-cut-at-whose-cost"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Editorial",
+      "published": "2026-12-31T04:57:38+00:00",
+      "time": "9:57 AM",
+      "n": 11
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Cashless Push Raises Cybersecurity Concerns",
+      "summary": "The editorial highlights the risks of Pakistan’s push toward a cashless economy after multiple digital payment services experienced outages. The State Bank assured deposits are safe, but customers faced difficulties withdrawing and transferring money. Authorities say institutions took precautions against heightened cyber threats, though no single attack has been confirmed. The piece notes similar cyber challenges in China, Europe, and India, and urges the government to disclose safeguards, test results, and how it will keep essential services running if defenses fail. It calls for transparency on the cybersecurity drill findings and the task force’s actions.",
+      "points": [
+        "Digital payment outages affected users nationwide",
+        "State Bank says deposits are safe despite disruptions",
+        "Other countries also facing coordinated cyber threats"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054900/going-cashless"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2026-12-31T02:07:22+00:00",
+      "time": "7:07 AM",
+      "n": 12
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Plan to overcome university woes",
+      "summary": "The writer argues that Pakistan’s newer public universities must adopt a new model to become academically strong, financially sustainable and globally competitive despite limited public funds. These institutions, created after 2000, rely heavily on government grants and tuition and lack endowments, alumni networks and industry ties. The writer suggests they should mobilise existing assets—faculty, labs, land, technology and students—to generate income through market‑driven problem solving and entrepreneurship, while also fostering innovation that turns research into commercial products. Transparent management and diversified revenue sources are presented as essential steps forward.",
+      "points": [
+        "New public universities depend on grants and fees",
+        "They lack endowments and strong alumni networks",
+        "Proposed income from market‑driven solutions and entrepreneurship"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/31021944bdcf638.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054895/plan-to-overcome-university-woes"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-31T02:06:03+00:00",
+      "time": "7:06 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Sea warfare",
+      "summary": "The writer argues that recent missile launches by India and Pakistan highlight the critical role of time in modern sea warfare, where detection and response occur in seconds. He notes that India’s conventional‑under‑nuclear doctrine relies on correctly reading signals, but Pakistan’s ambiguous posture aims to make this gamble risky. The writer points out that shallow‑range submarine missiles give India a new maritime option, and stresses that in the nuclear era, deterrence depends on each side accurately knowing the other’s actions—something especially difficult at sea.",
+      "points": [
+        "Missile launches expose seconds‑long decision windows",
+        "Pakistan’s ambiguity challenges India’s signal‑reading doctrine",
+        "Shallow‑range submarine missiles add a maritime option for India"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054894/sea-warfare"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2026-12-31T02:06:03+00:00",
+      "time": "7:06 AM",
+      "n": 14
+    }
+  ]
+}
