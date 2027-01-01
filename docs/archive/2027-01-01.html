@@ -1,0 +1,889 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Daily Brief — Friday, 01 January 2027</title>
+<meta name="description" content="Pakistan&#39;s important news, clear and complete">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;0,6..72,700;1,6..72,400&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f5f2ea;--card:#fffdf8;--ink:#1c1b19;--soft:#47443d;--muted:#857f70;--rule:#e2dbca;--accent:#0f7a46;--accent-bg:#e4f1e8;--gold:#9a6b12;--gold-bg:#fbf4e3;--red:#b42318;--red-bg:#fdecea;--land:#e6e0d2;--shadow:0 1px 2px rgba(0,0,0,.04),0 8px 28px rgba(0,0,0,.06);--fs:18px}
+[data-theme=dark]{--bg:#111210;--card:#1a1b18;--ink:#ecebe5;--soft:#c8c4b9;--muted:#8f897c;--rule:#2d2e2a;--accent:#4cc489;--accent-bg:#1b3226;--gold:#e0b55c;--gold-bg:#2a2416;--red:#f97066;--red-bg:#2c1a18;--land:#2f302b;--shadow:none}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 var(--fs)/1.65 Newsreader,Georgia,serif;-webkit-font-smoothing:antialiased}
+a{color:inherit}
+.ui{font-family:Inter,system-ui,sans-serif}
+.wrap{max-width:1180px;margin:0 auto;padding:0 20px}
+.wrap.wide{max-width:1440px}
+
+/* top bar */
+.bar{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(14px);border-bottom:1px solid var(--rule)}
+.bar .wrap{display:flex;align-items:center;justify-content:space-between;gap:12px;height:56px}
+.brand{font:700 20px Newsreader,serif;text-decoration:none;white-space:nowrap}
+.brand b{color:var(--accent)}
+.nav{display:flex;gap:4px}
+.nav a{font:600 14px Inter,sans-serif;text-decoration:none;color:var(--soft);padding:7px 12px;border-radius:8px}
+.nav a:hover{background:var(--card);color:var(--ink)}
+.tools{display:flex;gap:6px}
+.btn,.sel{font:600 13px Inter,sans-serif;background:var(--card);color:var(--ink);border:1px solid var(--rule);border-radius:8px;height:34px;padding:0 11px;cursor:pointer}
+.progress{position:absolute;left:0;bottom:-1px;height:2px;background:var(--accent);width:0}
+
+/* hero */
+.hero{padding:40px 0 18px;text-align:center}
+.hero .date{font:600 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font:700 clamp(42px,7vw,72px)/1 Newsreader,serif;margin:12px 0 10px;letter-spacing:-.02em}
+.hero p{margin:0;color:var(--soft);font-style:italic}
+.facts{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:18px}
+.pill{font:600 13px Inter,sans-serif;background:var(--card);border:1px solid var(--rule);border-radius:99px;padding:6px 14px;color:var(--soft)}
+.pill b{color:var(--ink)}
+select.pill{height:auto;cursor:pointer}
+
+/* hadith */
+.hadith{max-width:860px;margin:22px auto 6px;background:var(--gold-bg);border:1px solid color-mix(in srgb,var(--gold) 30%,transparent);border-radius:16px;padding:22px 28px 20px;text-align:center;position:relative}
+.hadith .lbl{font:700 11px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--gold)}
+.hadith blockquote{margin:10px 0 12px;font-size:calc(var(--fs) + 1px);line-height:1.6;font-style:italic}
+.hadith .ref{font:600 13px Inter,sans-serif;color:var(--soft)}
+.hadith .ref a{color:var(--gold);text-decoration:none;border-bottom:1px solid currentColor;margin-left:6px}
+
+.chips{display:flex;gap:8px;flex-wrap:wrap;justify-content:center;padding:22px 0 24px}
+.chip{font:600 13px Inter,sans-serif;background:transparent;border:1px solid var(--rule);border-radius:99px;padding:7px 15px;cursor:pointer;color:var(--soft);transition:.15s}
+.chip:hover{border-color:var(--ink)}
+.chip.on{background:var(--ink);border-color:var(--ink);color:var(--bg)}
+
+.layout{display:grid;grid-template-columns:230px minmax(0,1fr) 300px;gap:30px;align-items:start}
+
+/* past editions (left) */
+#past{position:sticky;top:76px;max-height:calc(100vh - 92px);overflow:auto;scrollbar-width:thin;padding-right:4px}
+#past h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:0 0 10px;display:flex;justify-content:space-between;align-items:center}
+#past .close{display:none;background:none;border:0;color:var(--muted);font:700 22px Inter,sans-serif;cursor:pointer}
+#past .mon{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:16px 0 6px}
+#past .mon:first-of-type{margin-top:0}
+.ed{display:block;text-decoration:none;padding:10px 12px;border-radius:10px;border:1px solid transparent;margin-bottom:4px}
+.ed:hover{background:var(--card);border-color:var(--rule)}
+.ed.on{background:var(--card);border-color:var(--accent);box-shadow:var(--shadow)}
+.ed .d{font:700 13px Inter,sans-serif;display:flex;justify-content:space-between;gap:6px}
+.ed .d span{font-weight:500;color:var(--muted)}
+.ed .h{font-size:14.5px;line-height:1.35;color:var(--soft);margin-top:3px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.pastbtn{display:none}
+.scrim{display:none}
+
+/* World Knowledge */
+.know{max-width:1180px;margin:30px auto 6px}
+.know-card{background:var(--card);border:1px solid var(--rule);border-radius:18px;box-shadow:var(--shadow);overflow:hidden}
+.know-top{padding:26px 30px 18px;background:linear-gradient(135deg,var(--accent-bg),transparent 70%)}
+.know .kicker{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.know .kicker span{color:var(--muted);letter-spacing:.04em}
+.know h2{font:700 clamp(26px,3.2vw,36px)/1.15 Newsreader,serif;margin:10px 0 12px}
+.know .hook{margin:0;font:italic 500 calc(var(--fs) + 2px)/1.5 Newsreader,serif;color:var(--soft);border-left:4px solid var(--gold);padding-left:14px}
+.know-grid{display:grid;grid-template-columns:1.5fr 1fr;gap:18px;padding:0 30px}
+.kmap{margin:0;background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:10px;min-height:260px;position:relative}
+.kmap svg{width:100%;height:300px;display:block}
+.kmap .land{fill:var(--land);stroke:var(--card);stroke-width:.5}
+.kmap .focus{fill:var(--accent)}
+.kmap .other{fill:var(--gold);opacity:.85}
+.kmap .sphere{fill:none}
+.kmap .loading{position:absolute;inset:0;display:grid;place-items:center;font:500 13px Inter,sans-serif;color:var(--muted)}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;margin-top:8px;font:500 12.5px Inter,sans-serif;color:var(--soft)}
+.legend .bnote{flex-basis:100%;font-size:11.5px;color:var(--muted)}
+.legend i{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:6px;vertical-align:-1px}
+.knums{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-content:start}
+.kn{background:var(--bg);border:1px solid var(--rule);border-radius:14px;padding:14px 14px 12px}
+.kn b{display:block;font:700 clamp(22px,2.4vw,30px)/1.1 Newsreader,serif;color:var(--accent)}
+.kn:nth-child(2) b,.kn:nth-child(3) b{color:var(--gold)}
+.kn span{display:block;margin-top:6px;font:500 13px/1.4 Inter,sans-serif;color:var(--soft)}
+.kbody{padding:22px 30px 6px;max-width:860px}
+.kbody p{margin:0 0 15px;line-height:1.72}
+.kbody p:first-child:first-letter{float:left;font:700 54px/0.9 Newsreader,serif;padding:6px 8px 0 0;color:var(--accent)}
+.klab{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);margin:0 0 10px}
+.now{margin:4px 30px 18px;padding:14px 16px;border-radius:12px;background:var(--gold-bg);line-height:1.55;border-left:4px solid var(--gold)}
+.now b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--gold);margin-bottom:4px}
+.tl-wrap{padding:6px 30px 10px}
+.tl{display:flex;overflow-x:auto;padding:8px 2px 14px;scroll-snap-type:x proximity;gap:0}
+.tl .ev{flex:0 0 170px;scroll-snap-align:start;position:relative;padding:30px 14px 0 0}
+.tl .ev:before{content:"";position:absolute;left:0;right:0;top:11px;height:2px;background:var(--rule)}
+.tl .ev:after{content:"";position:absolute;left:0;top:5px;width:14px;height:14px;border-radius:50%;background:var(--card);border:3px solid var(--accent)}
+.tl .ev:last-child:after{background:var(--accent)}
+.tl .ev b{display:block;font:700 13px Inter,sans-serif;color:var(--accent);margin-bottom:4px}
+.tl .ev span{font:500 13.5px/1.45 Inter,sans-serif;color:var(--soft)}
+.mf{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:6px 30px 8px}
+.mf div{border-radius:14px;padding:16px 18px;line-height:1.55}
+.mf .m{background:var(--red-bg)}
+.mf .f{background:var(--accent-bg)}
+.mf b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;margin-bottom:6px}
+.mf .m b{color:var(--red)}.mf .f b{color:var(--accent)}
+.mf .m p{margin:0;text-decoration:line-through;text-decoration-color:color-mix(in srgb,var(--red) 55%,transparent);text-decoration-thickness:1.5px}
+.mf .f p{margin:0}
+.views{display:grid;grid-template-columns:1fr 1fr;gap:14px;padding:10px 30px 6px}
+.views div{border:1px solid var(--rule);border-radius:14px;padding:14px 16px;line-height:1.55}
+.views b{display:block;font:700 12px Inter,sans-serif;color:var(--muted);margin-bottom:4px}
+.pk{margin:14px 30px 6px;padding:16px 18px;border-radius:14px;border:1px solid var(--rule);line-height:1.6;display:flex;gap:14px;align-items:flex-start}
+.pk .flag{flex:0 0 auto;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:var(--accent);color:#fff;font:700 13px Inter,sans-serif}
+.pk b{display:block;font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin-bottom:3px}
+.quiz{margin:16px 30px 8px;padding:18px;border-radius:14px;background:var(--bg);border:1px dashed var(--rule)}
+.quiz .q{font:600 calc(var(--fs) + 1px)/1.4 Newsreader,serif;margin:0 0 12px}
+.quiz .opts{display:flex;flex-wrap:wrap;gap:8px}
+.quiz button{font:600 14px Inter,sans-serif;padding:9px 16px;border-radius:999px;border:1px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.quiz button:hover{border-color:var(--accent)}
+.quiz button.right{background:var(--accent);border-color:var(--accent);color:#fff}
+.quiz button.wrong{background:var(--red-bg);border-color:var(--red);color:var(--red)}
+.quiz .res{margin:10px 0 0;font:600 14px Inter,sans-serif;min-height:1em}
+.ksrc{padding:8px 30px 24px;font:500 12.5px/1.6 Inter,sans-serif;color:var(--muted)}
+@media(max-width:860px){.know-grid,.mf,.views{grid-template-columns:1fr}.know-top,.know-grid,.kbody,.tl-wrap,.mf,.views,.ksrc{padding-left:18px;padding-right:18px}.now,.pk,.quiz{margin-left:18px;margin-right:18px}}
+/* ISSB corner */
+.issb{max-width:1180px;margin:26px auto 4px}
+.issb-head{display:flex;align-items:baseline;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:14px;text-align:center}
+.issb-head b{font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
+.issb-head span{font:500 13px Inter,sans-serif;color:var(--muted)}
+.issb-grid{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.talk{background:var(--card);border:1px solid var(--rule);border-radius:16px;box-shadow:var(--shadow);padding:22px 26px 20px;border-top:4px solid var(--accent)}
+.talk.gd{border-top-color:var(--gold)}
+.talk .kind{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);display:flex;justify-content:space-between}
+.talk.gd .kind{color:var(--gold)}
+.talk .kind span{color:var(--muted);letter-spacing:.04em;font-weight:600}
+.talk h2{font:700 25px/1.2 Newsreader,serif;margin:8px 0 12px}
+.talk .lab{font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin:14px 0 4px}
+.talk .open{margin:0;font-style:italic;font-size:calc(var(--fs) + 1px);line-height:1.55}
+.talk ol{margin:4px 0 0;padding:0;list-style:none;counter-reset:p}
+.talk ol li{counter-increment:p;position:relative;padding:6px 0 6px 34px;line-height:1.5;border-top:1px dashed var(--rule)}
+.talk ol li:first-child{border-top:0}
+.talk ol li:before{content:counter(p);position:absolute;left:0;top:7px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font:700 12px Inter,sans-serif;background:var(--accent-bg);color:var(--accent)}
+.talk.gd ol li:before{background:var(--gold-bg);color:var(--gold)}
+.talk ol li b{display:block}
+.talk .fact{margin:14px 0 0;padding:12px 14px;border-radius:10px;background:var(--accent-bg);line-height:1.5;font-size:calc(var(--fs) - 1px)}
+.talk.gd .fact{background:var(--gold-bg)}
+.talk .fact small{display:block;font:500 12px Inter,sans-serif;color:var(--muted);margin-top:4px}
+.talk .other{margin:0;line-height:1.55}
+.talk .close-line{margin:0;font-weight:600;line-height:1.5}
+.talk .para{margin:0 0 14px;line-height:1.7}
+.talk .para:first-of-type{font-size:calc(var(--fs) + 1px)}
+.talk .src-note{margin:4px 0 0;padding-top:10px;border-top:1px dashed var(--rule);font-size:12.5px;color:var(--muted)}
+.sec{display:flex;align-items:center;gap:14px;margin:34px 0 16px;font:800 13px Inter,sans-serif;letter-spacing:.16em;text-transform:uppercase}
+.sec:after{content:"";flex:1;height:1px;background:var(--rule)}
+.sec span{color:var(--accent)}
+
+/* stories */
+.story{background:var(--card);border:1px solid var(--rule);border-radius:14px;box-shadow:var(--shadow);margin-bottom:18px;overflow:hidden;transition:transform .15s,box-shadow .15s}
+.story:hover{transform:translateY(-2px)}
+.row{display:grid;grid-template-columns:240px minmax(0,1fr)}
+.in{padding:22px 26px 20px}
+.pic{position:relative;background:linear-gradient(135deg,var(--accent-bg),var(--gold-bg));min-height:100%}
+.pic img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.pic .ph{display:none}
+.pic.noimg{display:grid;place-items:center}
+.pic.noimg .ph{display:block;font:700 12px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);opacity:.7}
+.lead .pic{aspect-ratio:16/8;min-height:0}
+.lead .in{padding:26px 32px 26px}
+.top{display:flex;align-items:center;gap:10px;font:700 11px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--accent);margin-bottom:6px}
+.num{display:inline-grid;place-items:center;min-width:24px;height:24px;border-radius:50%;background:var(--accent-bg);font-size:12px;letter-spacing:0}
+.dots{display:inline-flex;gap:3px;margin-left:auto}
+.dots i{width:6px;height:6px;border-radius:50%;background:var(--rule)}
+.dots i.on{background:var(--accent)}
+.story h2{font:700 24px/1.22 Newsreader,serif;margin:0 0 10px;letter-spacing:-.01em}
+.lead h2{font-size:clamp(30px,4vw,40px);line-height:1.12}
+.sum{margin:0}
+.lead .sum{font-size:calc(var(--fs) + 1px)}
+ul.pts{list-style:none;padding:0;margin:12px 0 0}
+ul.pts li{position:relative;padding:2px 0 2px 20px;color:var(--soft);font-size:calc(var(--fs) - 1px);line-height:1.5}
+ul.pts li:before{content:"";position:absolute;left:4px;top:.72em;width:7px;height:7px;border-radius:2px;background:var(--accent)}
+.why{margin:12px 0 0;padding:10px 14px;background:var(--accent-bg);border-radius:8px;font-size:calc(var(--fs) - 1px);line-height:1.5}
+.src{margin-top:14px;padding-top:12px;border-top:1px dashed var(--rule);font-size:13px;color:var(--muted);display:flex;gap:4px 12px;flex-wrap:wrap;align-items:center}
+.src a{color:var(--muted);text-decoration:none;border-bottom:1px solid var(--rule)}
+.src a:hover{color:var(--accent);border-color:var(--accent)}
+.combined{background:var(--accent-bg);color:var(--accent);border-radius:99px;padding:2px 9px;font-weight:600}
+
+/* opinion */
+.op .top{color:var(--gold)}
+.op .num{background:var(--gold-bg)}
+.writer{display:flex;align-items:center;gap:10px;margin:2px 0 10px;font:600 14px Inter,sans-serif;color:var(--soft)}
+.av{width:30px;height:30px;border-radius:50%;display:grid;place-items:center;background:var(--gold-bg);color:var(--gold);font-weight:700;font-size:13px}
+.op ul.pts li:before{background:var(--gold);border-radius:50%}
+.op .sum{font-style:italic}
+
+/* sidebar */
+aside.side{position:sticky;top:76px}
+.panel{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:18px 20px;margin-bottom:18px;box-shadow:var(--shadow)}
+.panel h3{font:700 12px Inter,sans-serif;letter-spacing:.12em;text-transform:uppercase;margin:0 0 10px;color:var(--muted)}
+.brief{margin:0;padding:0;list-style:none}
+.brief .grp{font:700 11px Inter,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:12px 0 2px}
+.brief .grp:first-child{margin-top:0}
+.brief a{display:flex;gap:10px;padding:7px 0;border-bottom:1px solid var(--rule);text-decoration:none;font-size:15px;line-height:1.35}
+.brief a:hover{color:var(--accent)}
+.brief a b{font:700 12px Inter,sans-serif;color:var(--accent);min-width:16px;padding-top:2px}
+.how{font:13px/1.55 Inter,sans-serif;color:var(--muted)}
+.how b{color:var(--ink)}
+.totop{position:fixed;right:18px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--rule);background:var(--card);color:var(--ink);font:700 18px Inter,sans-serif;cursor:pointer;box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.2s}
+.totop.show{opacity:1;pointer-events:auto}
+footer{text-align:center;font:13px Inter,sans-serif;color:var(--muted);padding:30px 0 50px}
+.hide{display:none!important}
+
+@media(max-width:1199px){
+  .layout{grid-template-columns:minmax(0,1fr) 300px}
+  .pastbtn{display:inline-block}
+  #past{position:fixed;top:0;left:0;bottom:0;width:min(320px,86vw);max-height:none;z-index:70;background:var(--bg);padding:18px 16px;border-right:1px solid var(--rule);transform:translateX(-105%);transition:transform .25s;box-shadow:0 0 40px rgba(0,0,0,.2)}
+  #past .close{display:block}
+  body.past-open #past{transform:none}
+  body.past-open .scrim{display:block;position:fixed;inset:0;background:rgba(0,0,0,.35);z-index:65}
+}
+@media(max-width:980px){.layout{grid-template-columns:1fr}aside.side{position:static}.nav{display:none}.issb-grid{grid-template-columns:1fr}}
+@media(max-width:640px){
+  .row{grid-template-columns:1fr}.row .pic{aspect-ratio:16/9;min-height:0}
+  .in,.lead .in{padding:18px 18px 16px}.story h2{font-size:22px}
+  .talk{padding:18px 18px 16px}.talk h2{font-size:22px}
+  .hadith{padding:18px 18px 16px}.hadith blockquote{font-size:calc(var(--fs) - 1px);line-height:1.55}
+  .chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;scrollbar-width:none;margin:0 -20px;padding:18px 20px 20px}
+  .chips::-webkit-scrollbar{display:none}.chip{flex:none}
+  .brand{font-size:18px}.btn{padding:0 9px;height:32px}.tools{gap:4px}
+}
+@media print{.bar,.chips,aside,.totop{display:none}.layout{grid-template-columns:1fr}.story{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="bar ui">
+  <div class="wrap">
+    <a class="brand" href="../index.html">The Daily <b>Brief</b></a>
+    <nav class="nav">
+      <a href="#issb">ISSB</a><a href="#know">Know</a><a href="#pakistan">Pakistan</a><a href="#world">World</a><a href="#opinion">Opinion</a>
+    </nav>
+    <div class="tools">
+      <button class="btn pastbtn" onclick="past(true)" aria-label="Past days">Past days</button>
+      <button class="btn" onclick="size(-1)" title="Smaller text" aria-label="Smaller text">A−</button>
+      <button class="btn" onclick="size(1)" title="Bigger text" aria-label="Bigger text">A+</button>
+      <button class="btn" onclick="theme()" id="themeBtn">Dark</button>
+    </div>
+  </div>
+  <div class="progress" id="prog"></div>
+</div>
+
+<div class="wrap">
+  <header class="hero">
+    <div class="date">Friday, 01 January 2027</div>
+    <h1>The Daily Brief</h1>
+    <p>Pakistan&#39;s important news, clear and complete</p>
+    <div class="facts">
+      <span class="pill"><b>17</b> stories</span>
+      <span class="pill"><b>10</b> min read</span>
+      <span class="pill">from <b>209</b> articles</span>
+    </div>
+  </header>
+
+  
+  <section class="hadith">
+    <div class="lbl ui">Hadith of the day</div>
+    <blockquote>Narrated &#39;Umar bin Al-Khattab: Allah&#39;s Messenger (ﷺ) said, &#34;The reward of deeds depends upon the intention and every person will get the reward according to what he has intended. So whoever emigrated for Allah and His Apostle, then his emigration was for Allah and His Apostle. And whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.&#34;</blockquote>
+    <div class="ref">Sahih al-Bukhari 54 · Book 2, Hadith 47<a href="https://sunnah.com/bukhari:54" target="_blank" rel="noopener">View on sunnah.com</a></div>
+  </section>
+  
+
+  
+  <section class="issb" id="issb">
+    <div class="issb-head"><b class="ui">ISSB Corner</b><span class="ui">Today's lecturette and group discussion. Read it once, then explain it in your own words.</span></div>
+    <div class="issb-grid">
+      
+      <article class="talk">
+        <div class="kind ui">Lecturette · 3-minute talk<span>Topic 5 of 20</span></div>
+        <h2>Social media reduces physical activities</h2>
+        <p class="para">I think this is true for many people, especially the young. Time is limited, and the hours we spend on screens often come from time we used to spend outdoors, playing or walking.</p><p class="para">Less activity can affect fitness, sleep and even mood. The World Health Organization says 31 percent of adults and 80 percent of adolescents worldwide do not get enough physical activity, which shows how common this has become. At the same time, I don&#39;t think social media is the only cause, and it can also be used positively, for example to follow fitness programmes or join sports groups.</p><p class="para">So my view is that we don&#39;t need to give up social media. We just need to protect some time each day for physical activity, because a healthy body helps us study, work and serve better.</p>
+        <p class="src-note ui">Fact source: World Health Organization, 2024</p>
+      </article>
+      
+      <article class="talk gd">
+        <div class="kind ui">Group discussion<span>Topic 5 of 26</span></div>
+        <h2>Co-education</h2>
+        <p class="para">In my view, co-education can work well, especially at university level, but it should not be forced on every school or every family. The right answer depends on age, environment and the comfort of parents.</p><p class="para">Learning together can build confidence and mutual respect, which helps later in professional life where men and women work side by side. In rural areas, one good mixed school may also be the only practical way to give girls an education. At the same time, many parents prefer separate schools, especially for teenagers, and I think their wishes deserve respect.</p><p class="para">For me, the bigger issue is that around 13 million girls in Pakistan are still out of school. Whether classrooms are mixed or separate, the real goal should be that every girl and boy gets a good education in a setting their family trusts.</p>
+        <p class="src-note ui">Fact source: Pakistan Institute of Education report, February 2026</p>
+      </article>
+      
+    </div>
+  </section>
+  
+
+  
+  <section class="know" id="know">
+    <article class="know-card">
+      <header class="know-top">
+        <div class="kicker ui">World Knowledge · World Organisations<span>Topic 2 of 29</span></div>
+        <h2>The G10: the group of ten that has eleven members</h2>
+        <p class="hook">The Group of Ten has eleven members. Switzerland joined in 1964, but nobody ever changed the name.</p>
+      </header>
+      <div class="know-grid">
+        <figure class="kmap" id="kmap" data-focus="056,124,250,276,380,392,528,752,756,826,840" data-other="">
+          <svg role="img" aria-label="Map: G10 members"></svg>
+          <div class="loading ui">Loading map…</div>
+          <figcaption class="legend ui"><span><i style="background:var(--accent)"></i>G10 members</span><span class="bnote">Borders are approximate and do not show an official position on disputed areas.</span></figcaption>
+        </figure>
+        <div class="knums"><div class="kn"><b>11</b><span>members in the Group of Ten</span></div><div class="kn"><b>1962</b><span>year the G10 was formed</span></div><div class="kn"><b>1974</b><span>Basel Committee on banking created</span></div><div class="kn"><b>7 of 11</b><span>G10 members are also in the G7</span></div></div>
+      </div>
+      <div class="kbody"><p>In 1962, ten rich industrial countries made a deal with the International Monetary Fund. If the IMF ever ran short of money during a crisis, they would lend it extra funds. This deal was called the General Arrangements to Borrow, and the countries that signed it became known as the Group of Ten, or G10: Belgium, Canada, France, Italy, Japan, the Netherlands, Sweden, the United Kingdom, the United States and West Germany.</p><p>Switzerland joined in 1964, which is why the G10 has eleven members. Interestingly, Switzerland was not even a member of the IMF at the time. It only joined the IMF in 1992. The G10 became a key forum where finance ministers and central bank governors of the richest economies sorted out money problems. In December 1971, after the US stopped exchanging dollars for gold, G10 ministers met at the Smithsonian Institution in Washington and agreed new exchange rates for their currencies.</p><p>The G10&#39;s most lasting work came from its central banks. In 1974, after the sudden collapse of a German bank called Herstatt shook world markets, G10 central bank governors created the Basel Committee on Banking Supervision. This committee writes the Basel rules, which tell banks how much of their own money they must keep as a safety cushion. Today these rules are used by banks in almost every country, even though the G7 and G20 now get more attention in the news.</p></div>
+      
+      <div class="tl-wrap"><div class="klab ui">Timeline</div>
+        <div class="tl"><div class="ev"><b class="ui">1962</b><span class="ui">G10 formed through the General Arrangements to Borrow</span></div><div class="ev"><b class="ui">1964</b><span class="ui">Switzerland joins, making eleven members</span></div><div class="ev"><b class="ui">1971</b><span class="ui">Smithsonian Agreement sets new exchange rates</span></div><div class="ev"><b class="ui">1974</b><span class="ui">G10 central banks create the Basel Committee</span></div><div class="ev"><b class="ui">1988</b><span class="ui">First Basel rules (Basel I) for bank capital</span></div><div class="ev"><b class="ui">1992</b><span class="ui">Switzerland finally joins the IMF</span></div></div>
+      </div>
+      <div class="mf">
+        <div class="m"><b class="ui">What many people believe</b><p>The G10 and the G7 are the same club.</p></div>
+        <div class="f"><b class="ui">What the record shows</b><p>All seven G7 countries are in the G10, but the G10 also includes Belgium, the Netherlands, Sweden and Switzerland. The G10 deals mainly with money and banking, while the G7 is a political summit of leaders.</p></div>
+      </div>
+      
+      <div class="pk"><span class="flag ui">PK</span><div><b class="ui">The Pakistan connection</b>The State Bank of Pakistan uses the Basel rules, first written by G10 central banks, to decide how much capital Pakistani banks must hold. So a club Pakistan is not part of still shapes how safe your bank account is.</div></div>
+      <div class="quiz" data-answer="0">
+        <div class="klab ui">Quick check</div>
+        <p class="q">Which country joined the G10 in 1964?</p>
+        <div class="opts"><button type="button" data-i="0">Switzerland</button><button type="button" data-i="1">Spain</button><button type="button" data-i="2">Australia</button></div>
+        <p class="res ui"></p>
+      </div>
+      <div class="ksrc">Sources: IMF factsheet: General Arrangements to Borrow · Bank for International Settlements: history of the Basel Committee · IMF member list (Switzerland joined 1992)</div>
+    </article>
+  </section>
+  
+
+  <nav class="chips ui" id="chips">
+    <button class="chip on" data-cat="all">All</button>
+    <button class="chip" data-cat="Politics">Politics</button><button class="chip" data-cat="Security">Security</button><button class="chip" data-cat="Economy">Economy</button><button class="chip" data-cat="Climate &amp; Weather">Climate &amp; Weather</button>
+    <button class="chip" data-cat="World">World</button>
+    <button class="chip" data-cat="Opinion">Opinion</button>
+  </nav>
+
+</div>
+<div class="wrap wide">
+  <div class="layout">
+    <aside id="past" class="ui" aria-label="Past editions">
+      <h3>Past days <button class="close" onclick="past(false)" aria-label="Close">×</button></h3>
+      
+      
+        <div class="mon">January 2027</div>
+        <a class="ed on" href="../index.html">
+          <div class="d">Today<span>17 stories</span></div>
+          <div class="h">Pakistan Rejects India&#39;s NIA Terror Allegations</div>
+        </a>
+      
+        <div class="mon">December 2026</div>
+        <a class="ed" href="../archive/2026-12-31.html">
+          <div class="d">Thu 31 Dec<span>13 stories</span></div>
+          <div class="h">Security Forces Kill 11 Terrorists in Khuzdar</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-30.html">
+          <div class="d">Wed 30 Dec<span>17 stories</span></div>
+          <div class="h">Security forces kill six terrorists in Balochistan and K-P</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-29.html">
+          <div class="d">Tue 29 Dec<span>17 stories</span></div>
+          <div class="h">Food Prices Rise in Pakistan as Wheat Costs Stay High</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-28.html">
+          <div class="d">Mon 28 Dec<span>17 stories</span></div>
+          <div class="h">SBP chief says Pakistan ready for sustained growth</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-27.html">
+          <div class="d">Sun 27 Dec<span>15 stories</span></div>
+          <div class="h">549 Killed in 1,740 Terror Incidents in KP, 2026</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-26.html">
+          <div class="d">Sat 26 Dec<span>17 stories</span></div>
+          <div class="h">Sindh Marks Quaid’s 150th Birth Anniversary with Ceremonies and Pledges</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-25.html">
+          <div class="d">Fri 25 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz honors Jinnah on 150th birth anniversary</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-24.html">
+          <div class="d">Thu 24 Dec<span>15 stories</span></div>
+          <div class="h">US and China Extend Trade Truce Amid Chip Tensions</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-23.html">
+          <div class="d">Wed 23 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan rejects India&#39;s unilateral changes to Kashmir delimitation</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-22.html">
+          <div class="d">Tue 22 Dec<span>17 stories</span></div>
+          <div class="h">Oman delegation to visit Pakistan in January for trade talks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-21.html">
+          <div class="d">Mon 21 Dec<span>17 stories</span></div>
+          <div class="h">PM Shehbaz Sharif visits Oman for business forum</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-20.html">
+          <div class="d">Sun 20 Dec<span>15 stories</span></div>
+          <div class="h">Pakistan Secures $6.3bn in Loans in First Five Months</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-19.html">
+          <div class="d">Sat 19 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan Sets Five New IMF Benchmarks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-18.html">
+          <div class="d">Fri 18 Dec<span>15 stories</span></div>
+          <div class="h">Oil Prices Set for 5% Weekly Rise Amid Middle East Tanker Attacks</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-17.html">
+          <div class="d">Thu 17 Dec<span>16 stories</span></div>
+          <div class="h">ECP says no extra certificates needed for Punjab local polls</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-16.html">
+          <div class="d">Wed 16 Dec<span>17 stories</span></div>
+          <div class="h">Pakistan receives $1.2bn IMF disbursement</div>
+        </a>
+      
+        
+        <a class="ed" href="../archive/2026-12-14.html">
+          <div class="d">Mon 14 Dec<span>13 stories</span></div>
+          <div class="h">Two polio workers killed in K-P attack, another injured in Bannu drone strike</div>
+        </a>
+      
+    </aside>
+    <main>
+      <div id="pakistan"></div>
+      
+      <article class="story lead" id="s1" data-cat="Politics">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/mofa1791018425-0/mofa1791018425-0.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">1</span>Top story · Politics
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>Pakistan Rejects India&#39;s NIA Terror Allegations</h2>
+          <p class="sum">Pakistan’s Foreign Office on Dec. 31, 2026 called the accusations in India’s National Investigation Agency year‑end report &#34;baseless and politically motivated.&#34; The NIA report blamed Pakistan for several terror cases in India, including the April 22, 2025 attack in Pahalgam that killed 26 people, but offered no evidence. Islamabad said India repeatedly blames Pakistan without proof to divert attention from its own actions in Jammu and Kashmir and domestic politics. The statement urged India to look inward and stop using anti‑Pakistan rhetoric for political gain.</p>
+<ul class="pts"><li>NIA report dated Dec. 31, 2026</li><li>Pahalgam attack killed 26 on Apr. 22, 2025</li><li>Pakistan says accusations lack evidence</li></ul>
+<p class="why">Why it matters: The dispute heightens India‑Pakistan tensions and influences regional security narratives.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2648324/pakistan-rejects-baseless-politically-motivated-accusations-made-in-indias-nia-report" target="_blank" rel="noopener">Express Tribune</a><a href="https://www.geo.tv/latest/697234-pakistan-rejects-baseless-politically-motivated-allegations-in-indias-nia-report" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">2 reports combined</span>
+  <span>· 10:49 PM</span>
+</div>
+        </div>
+      </article>
+      
+
+      <h3 class="sec ui" data-sec><span>Pakistan</span></h3>
+      
+      <article class="story row" id="s2" data-cat="Security">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/05/011654293589005.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Security</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">2</span>Security
+            <span class="dots" title="Importance 9/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i></span></div>
+          <h2>18 Pakistani Soldiers Killed in Balochistan Attack, 45 Terrorists Dead</h2>
+          <p class="sum">The Inter‑Services Public Relations said 18 soldiers died after terrorists attacked a security post near Noshki, Balochistan, on Thursday. In the clash, 23 terrorists were neutralised and a large ammunition cache recovered. Separately, security forces in Khyber Pakhtunkhwa carried out intelligence‑based operations that killed 22 terrorists, including a ringleader, while five soldiers were martyred. The military said the operations were part of the &#34;Azm‑i‑Istehkam&#34; counter‑terrorism campaign aimed at eliminating foreign‑sponsored terrorism.</p>
+<ul class="pts"><li>18 soldiers killed in Noshki attack</li><li>23 terrorists neutralised in Balochistan</li><li>22 terrorists killed in KP operations</li></ul>
+<p class="why">Why it matters: The incidents show ongoing militant threats on Pakistan’s western borders and the army’s intensified counter‑terrorism response.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr" target="_blank" rel="noopener">Dawn</a><a href="https://www.geo.tv/latest/697217-18-soldiers-martyred-23-terrorists-killed-in-balochistans-noshki-ispr" target="_blank" rel="noopener">Geo News</a><a href="https://www.geo.tv/latest/697162-five-soldiers-martyred-22-india-backed-terrorists-killed-in-kp-operations-ispr" target="_blank" rel="noopener">Geo News</a>
+  <span class="combined">3 reports combined</span>
+  <span>· 10:08 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s3" data-cat="Politics">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/04/15061105ab17c71.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">3</span>Politics
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Zardari and Sharif Call for Unity and Economic Progress in 2027</h2>
+          <p class="sum">President Asif Ali Zardari and Prime Minister Shehbaz Sharif each issued New Year messages on Friday urging national unity and economic growth for 2027. Zardari stressed dialogue, constitutional supremacy and reconciling differences to overcome challenges, citing peace, stability and prosperity as goals. He highlighted Pakistan’s diplomatic ties, including the Makkah Defence Pact with Saudi Arabia and the 75th anniversary of relations with China, and called for peaceful resolution of regional conflicts. Sharif echoed the call for unity and emphasized the need for responsible governance to boost the economy.</p>
+<ul class="pts"><li>Zardari urges unity and economic progress for 2027</li><li>Highlights Makkah Defence Pact with Saudi Arabia</li><li>Marks 75 years of Pakistan‑China diplomatic ties</li></ul>
+<p class="why">Why it matters: Unity and economic stability are seen as essential for Pakistan’s resilience amid domestic and regional challenges.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456328/president-zardari-pm-shehbaz-call-for-national-unity-economic-progress-in-2027" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:37 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s4" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2027/01/01100728274f59d.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">4</span>Economy
+            <span class="dots" title="Importance 8/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>PSX opens 2027 with KSE-100 up nearly 500 points</h2>
+          <p class="sum">The Pakistan Stock Exchange began trading in 2027 on a positive note, with the KSE-100 index rising about 470 points to 168,724.74 by midday on Friday. Buying was seen in autos, banks, oil and gas, and power firms, and major stocks such as HUBCO, MARI, OGDC, PPL, PSO, MCB, NBP and UBL closed in the green. The previous day, the index had ended 2026 higher by 1,194 points, helped by year‑end portfolio rebalancing. Globally, US markets fell, with the Dow, S&amp;P 500 and Nasdaq all posting losses, ending the year with modest gains after AI‑related uncertainty and tighter monetary policy.</p>
+<ul class="pts"><li>KSE-100 up 470 points to 168,724.74</li><li>Index rose 0.28% by 12:04 pm Friday</li><li>Major sectors: autos, banks, oil‑gas, power</li><li>US indexes closed lower, smallest annual gains since 2022</li></ul>
+<p class="why">Why it matters: The rise shows investor confidence in Pakistan’s market despite global volatility, influencing capital flows and portfolio decisions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456305/psx-equities-start-2027-on-positive-note-kse-100-gains-nearly-500-points" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:12 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s5" data-cat="Economy">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/01/01075801c6f8204.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">5</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>Tax evasion of Rs75bn blamed on non‑integrated FBR system</h2>
+          <p class="sum">A senior Punjab official told Dawn that Rs75 billion in tax evasion on property deals occurred because the Federal Board of Revenue’s (FBR) system was not integrated earlier. Punjab, the only province with a digitised system, says the lack of integration allowed loopholes, especially higher advance income tax rates for non‑filers (11.5%). The official suggested FBR could recover the shortfall by reviewing tax returns. Punjab’s Board of Revenue senior member Nabeel Javed said the province’s digital reforms now ensure advance tax is paid on every property transaction and can help FBR recover the evaded amount.</p>
+<ul class="pts"><li>Rs75 billion tax loss linked to FBR system gap</li><li>Advance tax: 2.75% for filers, 11.5% for non‑filers</li><li>Punjab digitised tax process, Khyber Pakhtunkhwa follows</li><li>FBR can recover loss by auditing returns</li></ul>
+<p class="why">Why it matters: Recovering the evaded tax could boost government revenue and improve fairness in the real‑estate market.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055077/non-integration-of-fbr-system-blamed-for-rs75bn-tax-evasion" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:07 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s6" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2026/12/31141309e75d7fd.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">6</span>Economy
+            <span class="dots" title="Importance 7/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i></span></div>
+          <h2>AI‑driven cyber threats expose Pakistan banks’ weaknesses</h2>
+          <p class="sum">Cybersecurity expert Syed Abdul Qadir warned that AI‑powered attacks are revealing serious flaws in Pakistan’s banking sector, including reliance on foreign technology, outdated legacy systems and third‑party vendors. He said AI makes attacks faster, cheaper and harder to detect, while geopolitical tensions and organized crime increase risk. The sector also faces supply‑chain exposure, insider threats and weak access controls. Recent reports of customers struggling to access accounts highlight the growing danger. Qadir stressed that digital security is now a national‑security issue and called for stronger, coordinated defenses.</p>
+<ul class="pts"><li>AI makes cyber attacks quicker, cheaper, more sophisticated</li><li>Dependence on imported tech and legacy systems increases risk</li><li>Recent banking outages reported amid global cyber incidents</li><li>Expert calls for coordinated national cybersecurity strategy</li></ul>
+<p class="why">Why it matters: Weak cyber defenses could jeopardise financial stability, economic security and national sovereignty.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456172/ai-driven-cyber-threats-expose-pakistans-banking-sector-vulnerabilities-expert-warns" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:02 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s7" data-cat="Climate &amp; Weather">
+        <div class="pic "><img src="https://i.brecorder.com/large/2027/01/011206326680da3.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Climate &amp; Weather</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">7</span>Climate &amp; Weather
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>NDMA alerts rain, snow, landslides and avalanches Jan 2-4</h2>
+          <p class="sum">The National Disaster Management Authority issued a weather alert for Jan 2‑4, warning rain, thunderstorms, strong winds and snowfall across many districts in Balochistan, Khyber Pakhtunkhwa, Gilgit‑Baltistan and Azad Jammu‑Kashmir. Heavy rain could trigger landslides and avalanches, especially in the mountainous areas of Diamer, Astore, Gilgit and Rondo. The agency listed vulnerable spots on the Jaglot‑Skardu Road and Karakoram Highway where debris flows may block traffic. Snowfall may also affect local roads, transport and power supplies. The NDMA urged the public and tourists to take precautions and avoid unnecessary travel.</p>
+<ul class="pts"><li>Rain and snow forecast for Jan 2‑4 in 30+ districts</li><li>Landslide and avalanche risk on key highway sections</li><li>Potential road closures and power disruptions</li></ul>
+<p class="why">Why it matters: The weather could disrupt travel, cut off supplies and endanger lives in remote mountain regions.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456322/ndma-warns-of-landslides-avalanches-as-rain-snowfall-forecast-from-tomorrow" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 12:07 PM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s8" data-cat="Economy">
+        <div class="pic "><img src="https://i.brecorder.com/large/2025/10/68eeb6e3e9fa8.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Economy</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">8</span>Economy
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Ghandhara Tyre pauses motorcycle tyre production</h2>
+          <p class="sum">Ghandhara Tyre &amp; Rubber Company announced it has stopped motorcycle tyre manufacturing from Jan 1, 2027, to revamp its plant. The suspension was disclosed in a stock‑exchange filing. The company, which also makes automobile tyres, is using the downtime to upgrade the facility and expand its product range, including new SUV/crossover tyre sizes. It recently earned Gulf Standardisation Organisation certification for exports to six GCC countries and U.S. DOT certification for the United States, indicating a focus on growing overseas sales once production resumes.</p>
+<ul class="pts"><li>Production halted Jan 1, 2027 for plant revamp</li><li>Company seeks new SUV tyre sizes and export growth</li><li>Recent GSO and DOT certifications enable GCC and U.S. sales</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.brecorder.com/news/40456315/ghandhara-tyre-halts-motorcycle-tyre-production" target="_blank" rel="noopener">Business Recorder</a>
+  
+  <span>· 11:21 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s9" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/08/27224005c3c2fe5.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">9</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Punjab lawmakers demand elected input on local fund use</h2>
+          <p class="sum">A Punjab Assembly committee, led by Pir Muhammad Ashraf Rasool, questioned the practice of deputy and assistant commissioners allocating large local‑government funds without elected officials’ consent. The issue arose after a report that Rs 1.75 billion from District Council Multan was transferred to the highways department, bypassing public input. Committee members asked who decided on projects, what criteria were used, and how needs were assessed without local governments, which have been absent since 2021. They called for any future local‑government schemes to require formal input from elected representatives until elected bodies are restored.</p>
+<ul class="pts"><li>Rs 1.75 bn transferred from Multan council to highways dept</li><li>Committee demands elected officials’ approval for fund use</li><li>Local elections last held in 2015; councils expired end‑2021</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055076/punjab-mpas-bid-to-bar-acs-dcs-from-sanctioning-uplift-funds-without-input" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:05 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s10" data-cat="Politics">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/05/25093648f99497a.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Politics</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">10</span>Politics
+            <span class="dots" title="Importance 6/10"><i class="on"></i><i class="on"></i><i class="on"></i><i class=""></i><i class=""></i></span></div>
+          <h2>Rawalpindi orders geo‑tagging of state land amid Islamabad expansion talks</h2>
+          <p class="sum">The Rawalpindi district administration told the Land Revenue Department to map all Punjab government land along the Rawalpindi‑Islamabad border. Deputy Commissioner Nadeem Nasir gave the order at a Thursday meeting, asking officials to identify and geo‑tag properties owned by the district council and municipal corporation, including a 212‑kanal site at Pirwadhai Bus Stand, and to clear illegal encroachments. The move aims to create an accurate digital record of state land boundaries and prevent land grabs. It follows federal cabinet announcements that Islamabad may become a separate administrative unit with expanded territory.</p>
+<ul class="pts"><li>212‑kanal Pirwadhai Bus Stand targeted for clearing</li><li>Deputy Commissioner Nadeem Nasir led the meeting</li><li>Geo‑tagging ordered for all district council and municipal lands</li></ul>
+<p class="why">Why it matters: Accurate land records help protect state property and clarify borders as Islamabad’s territory may be expanded.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055062/rawalpindi-moves-to-identify-state-land-amid-talk-of-islamabad-expansion" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:22 AM</span>
+</div>
+        </div>
+      </article>
+      
+
+      
+      <h3 class="sec ui" id="world" data-sec><span>World</span></h3>
+      
+      <article class="story row" id="s11" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/27075348579d209.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">11</span>World</div>
+          <h2>Russia and Ukraine blame each other for New Year ceasefire breaches</h2>
+          <p class="sum">On Thursday, Russia and Ukraine each accused the other of breaking the New Year ceasefire while completing the fourth stage of a large prisoner‑of‑war swap. Moscow said Kyiv carried out 420 violations, including drone strikes and artillery fire, since the truce began on Dec 31. Ukraine replied that a Russian drone hit a civilian vehicle in Kharkiv, killing the driver, and noted no comment on Moscow’s claim. The United States and United Arab Emirates mediated the exchange of 350 servicemen from each side, bringing the week’s total to 1,400 POWs. Ukraine’s ombudsman said 1,702 Ukrainians have returned so far and a further swap of about 500 is planned for Jan 7. Separate attacks in Russia’s Belgorod region killed five people, but it is unclear if they occurred after the truce started.</p>
+<ul class="pts"><li>350 servicemen swapped each side on Thursday</li><li>Ukraine reports 1,702 returnees from four swaps</li><li>Russia cites 420 alleged Ukrainian violations</li></ul>
+<p class="why">Why it matters: Ongoing accusations of ceasefire breaches threaten fragile peace efforts and the safety of civilians.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055154/russia-ukraine-trade-accusations-of-new-year-truce-violations" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 6:09 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s12" data-cat="World">
+        <div class="pic "><img src="https://i.dawn.com/large/2026/12/1715584437d6f1c.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">12</span>World</div>
+          <h2>Israel set to approve hundreds of new West Bank settlement homes</h2>
+          <p class="sum">Israel’s Higher Planning Council is expected to meet this week to approve 427 new settlement units in the occupied West Bank, including legalising an outpost near the Christian town of Beit Sahour. The plan continues the policy of Prime Minister Gadi Eisenkot’s coalition, which supports settlement growth while pledging to curb settler violence. International observers view the settlements as illegal and an obstacle to a two‑state solution, but Israel disputes this. Rights groups report over 60 settler‑related attacks per week, and Palestinian residents fear the new homes will increase pressure on their communities, especially Christians in Beit Sahour.</p>
+<ul class="pts"><li>427 new settlement units proposed</li><li>Outpost near Beit Sahour to be retroactively recognised</li><li>Council meeting scheduled this week</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2054912/israel-plans-to-step-up-settlement-expansion-in-west-bank" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 9:44 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row" id="s13" data-cat="World">
+        <div class="pic "><img src="https://i.tribune.com.pk/media/images/copy-of-untitled-2025-04-10t150007-1441744279211-0/copy-of-untitled-2025-04-10t150007-1441744279211-0.png" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">World</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">13</span>World</div>
+          <h2>War, Hacks and AI Top 2027 Geopolitical Risks</h2>
+          <p class="sum">Investors see war, cyber attacks and an AI shock as the biggest risks for 2027. The ongoing US‑Iran war pushed Brent crude to $118 a barrel in March and lifted US inflation to 4.2% in May, though both have eased to about $90 and 3.7% by November. A $6.3 billion Binance theft blamed on North Korean hackers added to market worries, and a US strike on Cuba highlighted further instability. Analysts say a geopolitical premium will stay in oil prices, and oil‑related stocks remain a hedge against possible energy shocks in 2027.</p>
+<ul class="pts"><li>US‑Iran war drove Brent to $118/barrel in March</li><li>US inflation peaked at 4.2% in May 2026</li><li>Binance theft cost $6.3 billion, linked to North Korea</li><li>Brent fell to near $90 by November 2026</li></ul>
+<p class="why">Why it matters: These shocks could raise inflation, disrupt oil markets and hurt investor returns.</p>
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://tribune.com.pk/story/2648290/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist" target="_blank" rel="noopener">Express Tribune</a>
+  
+  <span>· 10:42 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+
+      
+      <h3 class="sec ui" id="opinion" data-sec><span>Opinion</span></h3>
+      
+      <article class="story row op" id="s14" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">14</span>Opinion</div>
+          <h2>Dawn’s Legacy and Future Press Freedom</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Dawn’s departing editor Zaffar Abbas left a strong legacy of courageous, investigative journalism despite severe challenges. It credits Abbas for creating the Dawn Investigation Unit, which produced award‑winning exposés and upheld truth‑telling under pressure from the state and financial strains. The piece warns that ongoing government pressure and funding problems threaten press freedom across Pakistan, but suggests that the skills and resilience built under Abbas will help Dawn adapt to digital trends while keeping its core values. It calls for continued editorial resistance to protect honest reporting.</p>
+<ul class="pts"><li>Abbas founded Dawn Investigation Unit for deep investigative work</li><li>State pressure and financial woes threaten Pakistani media</li><li>Digital shift forces newspapers to evolve while keeping ethos</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055121/well-played" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s15" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">15</span>Opinion</div>
+          <h2>Urgent Need for Hepatitis C Screening in Pakistan</h2>
+          <div class="writer ui"><span class="av">E</span>Editorial</div>
+          <p class="sum">The editorial argues that Pakistan must expand free hepatitis C testing and treatment to curb the world’s highest case load. It notes that Pakistan holds about 20% of the global 47 million infections, yet a short oral regimen can cure over 95% of patients. The writer stresses that many people remain unaware they can be infected through reused syringes, not casual contact, and calls for public education in local languages, extended clinic hours, and strict enforcement against unsafe medical practices. Without these steps, cured patients risk re‑infection, undermining elimination goals.</p>
+<ul class="pts"><li>Pakistan has ~1 in 5 of global hepatitis C cases</li><li>Oral meds cure &gt;95% of infections</li><li>Reuse of syringes spreads the virus</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055120/hepatitis-awareness" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s16" data-cat="Opinion">
+        <div class="pic "><img src="https://i.dawn.com/large/2027/01/010416049857a9b.webp" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">16</span>Opinion</div>
+          <h2>2027 may settle the global path ahead</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that 2026 showed the Washington‑centred order shifting toward a more plural world, with China leading the change through trade, technology and diplomacy rather than military blocs. For Pakistan and the Global South, 2027 offers more choices but also sharper challenges because global institutions still reflect a 1945 design and are applied selectively. Beijing promotes sovereign equality, non‑interference and partnership, backed by President Xi’s four initiatives on development, security, civilisation and governance. The writer notes China’s role in manufacturing, batteries, EVs, solar power, high‑speed rail and AI, and its Belt and Road projects that have created jobs and power capacity, while calling for transparency and local ownership. Pakistan can balance ties with China, the US and others, using its role in the US‑Iran ceasefire and the China‑Pakistan Economic Corridor to boost industry, agriculture and mining in 2027.</p>
+<ul class="pts"><li>China leads in AI, EVs, solar and high‑speed rail</li><li>CPEC invested $25.9 billion, created 260,000 jobs</li><li>Global institutions still reflect 1945 design</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055114/2027-may-settle-the-global-path-ahead" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      <article class="story row op" id="s17" data-cat="Opinion">
+        <div class="pic "><img src="https://www.dawn.com/_img/social-default.jpg" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.parentNode.classList.add('noimg');this.remove()"><span class="ph">Opinion</span></div>
+
+        <div class="in">
+          <div class="top ui"><span class="num">17</span>Opinion</div>
+          <h2>A SHORTAGE OF TEACHERS</h2>
+          <div class="writer ui"><span class="av">F</span>From the Newspaper</div>
+          <p class="sum">The writer argues that a severe teacher shortage in Khyber Pakhtunkhwa is driving more children out of school. Thousands of posts from primary to higher secondary level remain vacant, leaving many classrooms with a 1:60 teacher‑student ratio. This makes effective teaching almost impossible and reduces enrolment. The writer says the government must give top priority to hiring teachers to improve education access. The piece also highlights a lack of public libraries in Lahore, forcing students to travel long distances, and notes severe educational neglect in Balochistan where schools lack basic facilities, keeping bright children from learning.</p>
+<ul class="pts"><li>Thousands of teaching posts vacant in KP</li><li>Teacher‑student ratio reaches 1:60</li><li>Public libraries scarce in Lahore</li></ul>
+
+          <div class="src ui">
+  <span>Full story:</span>
+  <a href="https://www.dawn.com/news/2055109/a-shortage-of-teachers" target="_blank" rel="noopener">Dawn</a>
+  
+  <span>· 5:57 AM</span>
+</div>
+        </div>
+      </article>
+      
+      
+    </main>
+
+    <aside class="side">
+      <div class="panel">
+        <h3 class="ui">In 60 seconds</h3>
+        <div class="brief">
+          <div class="grp ui">Pakistan</div>
+          <a href="#s1"><b>1</b>Pakistan Rejects India&#39;s NIA Terror Allegations</a><a href="#s2"><b>2</b>18 Pakistani Soldiers Killed in Balochistan Attack, 45 Terrorists Dead</a><a href="#s3"><b>3</b>Zardari and Sharif Call for Unity and Economic Progress in 2027</a><a href="#s4"><b>4</b>PSX opens 2027 with KSE-100 up nearly 500 points</a><a href="#s5"><b>5</b>Tax evasion of Rs75bn blamed on non‑integrated FBR system</a><a href="#s6"><b>6</b>AI‑driven cyber threats expose Pakistan banks’ weaknesses</a><a href="#s7"><b>7</b>NDMA alerts rain, snow, landslides and avalanches Jan 2-4</a><a href="#s8"><b>8</b>Ghandhara Tyre pauses motorcycle tyre production</a><a href="#s9"><b>9</b>Punjab lawmakers demand elected input on local fund use</a><a href="#s10"><b>10</b>Rawalpindi orders geo‑tagging of state land amid Islamabad expansion talks</a>
+          <div class="grp ui">World</div><a href="#s11"><b>11</b>Russia and Ukraine blame each other for New Year ceasefire breaches</a><a href="#s12"><b>12</b>Israel set to approve hundreds of new West Bank settlement homes</a><a href="#s13"><b>13</b>War, Hacks and AI Top 2027 Geopolitical Risks</a>
+          <div class="grp ui">Opinion</div><a href="#s14"><b>14</b>Dawn’s Legacy and Future Press Freedom</a><a href="#s15"><b>15</b>Urgent Need for Hepatitis C Screening in Pakistan</a><a href="#s16"><b>16</b>2027 may settle the global path ahead</a><a href="#s17"><b>17</b>A SHORTAGE OF TEACHERS</a>
+        </div>
+      </div>
+      <div class="panel how">
+        <h3>How this paper is made</h3>
+        Every morning an AI agent reads <b>209</b> articles from Business Recorder, Dawn, Express Tribune, Geo News. It skips unimportant items, combines reports about the same event, and writes each story in clear English. Edited by <b>Groq (openai/gpt-oss-120b)</b> · updated 1:21 PM PKT.<br><br>
+        AI summaries can contain mistakes. Open the full story before sharing. Photos and reporting belong to the original newspapers.
+      </div>
+    </aside>
+  </div>
+</div>
+<div class="wrap">
+  <footer class="ui">The Daily Brief · Published automatically every morning</footer>
+</div>
+<div class="scrim" onclick="past(false)"></div>
+<button class="totop" id="totop" onclick="scrollTo({top:0})" aria-label="Back to top">↑</button>
+
+<script>
+const root=document.documentElement;
+function store(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+function load(k){try{return localStorage.getItem(k)}catch(e){return null}}
+function paintTheme(){document.getElementById('themeBtn').textContent=root.dataset.theme==='dark'?'Light':'Dark'}
+function theme(){root.dataset.theme=root.dataset.theme==='dark'?'light':'dark';store('theme',root.dataset.theme);paintTheme()}
+function size(d){const cur=parseInt(getComputedStyle(root).getPropertyValue('--fs'))||18;const n=Math.min(24,Math.max(15,cur+d));root.style.setProperty('--fs',n+'px');store('fs',n)}
+root.dataset.theme=load('theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');paintTheme();
+if(load('fs'))root.style.setProperty('--fs',load('fs')+'px');
+document.getElementById('chips').addEventListener('click',e=>{
+  const b=e.target.closest('.chip');if(!b)return;
+  document.querySelectorAll('.chip').forEach(c=>c.classList.toggle('on',c===b));
+  const cat=b.dataset.cat;
+  document.querySelectorAll('main .story').forEach(s=>s.classList.toggle('hide',cat!=='all'&&s.dataset.cat!==cat));
+  document.querySelectorAll('[data-sec]').forEach(h=>h.classList.toggle('hide',cat!=='all'));
+});
+function past(open){document.body.classList.toggle('past-open',open)}
+addEventListener('keydown',e=>{if(e.key==='Escape')past(false)});
+const prog=document.getElementById('prog'),top_=document.getElementById('totop');
+addEventListener('scroll',()=>{const h=document.body.scrollHeight-innerHeight;prog.style.width=(h>0?scrollY/h*100:0)+'%';top_.classList.toggle('show',scrollY>900)},{passive:true});
+</script>
+<script>
+(function(){
+  const q=document.querySelector('.quiz');
+  if(q){q.addEventListener('click',e=>{const b=e.target.closest('button');if(!b||q.dataset.done)return;
+    const a=+q.dataset.answer,btns=q.querySelectorAll('button');q.dataset.done=1;
+    btns[a].classList.add('right');if(+b.dataset.i!==a)b.classList.add('wrong');
+    q.querySelector('.res').textContent=+b.dataset.i===a?'Correct, well done.':'Not quite. The right answer is highlighted.';});}
+  const fig=document.getElementById('kmap');if(!fig)return;
+  const ids=s=>s?s.split(',').map(x=>String(+x)):[];
+  const focus=new Set(ids(fig.dataset.focus)),other=new Set(ids(fig.dataset.other));
+  function fail(){fig.querySelector('.loading').textContent='Map needs an internet connection';}
+  function load(src){return new Promise((ok,no)=>{const sc=document.createElement('script');sc.src=src;sc.onload=ok;sc.onerror=no;document.head.appendChild(sc);});}
+  load('https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js')
+  .then(()=>load('https://cdn.jsdelivr.net/npm/topojson-client@3/dist/topojson-client.min.js'))
+  .then(()=>fetch('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-50m.json').then(r=>r.json()))
+  .then(world=>{
+    const all=topojson.feature(world,world.objects.countries).features;
+    const ru=all.find(f=>+f.id===643),ua=all.find(f=>+f.id===804);
+    if(ru&&ua&&ru.geometry.type==='MultiPolygon'){const keep=[],move=[];
+      ru.geometry.coordinates.forEach(pl=>{const [x,y]=d3.geoCentroid({type:'Polygon',coordinates:pl});(x>32&&x<37&&y>44&&y<46.5?move:keep).push(pl)});
+      if(move.length){ru.geometry.coordinates=keep;ua.geometry={type:'MultiPolygon',coordinates:(ua.geometry.type==='Polygon'?[ua.geometry.coordinates]:ua.geometry.coordinates).concat(move)};}}
+    const svg=d3.select(fig).select('svg'),W=fig.clientWidth-20,H=300;
+    svg.attr('viewBox',`0 0 ${W} ${H}`);
+    const pick=all.filter(f=>focus.has(String(+f.id)));
+    const fc={type:'FeatureCollection',features:pick.length?pick:all};
+    const c=d3.geoCentroid(fc);
+    const proj=d3.geoNaturalEarth1().rotate([-c[0],0]);
+    proj.fitExtent([[12,12],[W-12,H-12]],fc);
+    const worldScale=d3.geoNaturalEarth1().rotate([-c[0],0]).fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'}).scale();
+    const zoom=pick.length>8?0.92:pick.length>1?0.6:0.42;
+    const sc=Math.max(proj.scale()*zoom,worldScale);
+    const [cx,cy]=proj(c);proj.scale(sc);
+    const [nx,ny]=proj(c);const t=proj.translate();proj.translate([t[0]+(W/2-nx),t[1]+(H/2-ny)]);
+    if(sc===worldScale)proj.fitExtent([[6,6],[W-6,H-6]],{type:'Sphere'});
+    const path=d3.geoPath(proj);
+    svg.selectAll('path.c').data(all).join('path')
+      .attr('class',f=>'land c'+(focus.has(String(+f.id))?' focus':other.has(String(+f.id))?' other':''))
+      .attr('d',path);
+    fig.querySelector('.loading').remove();
+  }).catch(fail);
+})();
+</script>
+</body>
+</html>

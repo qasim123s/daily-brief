@@ -1,0 +1,642 @@
+{
+  "date": "2027-01-01",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 209,
+    "unique": 162,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih al-Bukhari",
+    "number": "54",
+    "book": 2,
+    "in_book": 47,
+    "chapter": "Belief",
+    "text": "Narrated 'Umar bin Al-Khattab: Allah's Messenger (ﷺ) said, \"The reward of deeds depends upon the intention and every person will get the reward according to what he has intended. So whoever emigrated for Allah and His Apostle, then his emigration was for Allah and His Apostle. And whoever emigrated for worldly benefits or for a woman to marry, his emigration was for what he emigrated for.\"",
+    "url": "https://sunnah.com/bukhari:54",
+    "reference": "Sahih al-Bukhari 54",
+    "in_book_ref": "Book 2, Hadith 47"
+  },
+  "issb": {
+    "lecturette": {
+      "title": "Social media reduces physical activities",
+      "fact": "The World Health Organization says 31 percent of adults and 80 percent of adolescents worldwide do not get enough physical activity.",
+      "fact_source": "World Health Organization, 2024",
+      "talk": [
+        "I think this is true for many people, especially the young. Time is limited, and the hours we spend on screens often come from time we used to spend outdoors, playing or walking.",
+        "Less activity can affect fitness, sleep and even mood. The World Health Organization says 31 percent of adults and 80 percent of adolescents worldwide do not get enough physical activity, which shows how common this has become. At the same time, I don't think social media is the only cause, and it can also be used positively, for example to follow fitness programmes or join sports groups.",
+        "So my view is that we don't need to give up social media. We just need to protect some time each day for physical activity, because a healthy body helps us study, work and serve better."
+      ],
+      "number": 5,
+      "total": 20
+    },
+    "gd": {
+      "title": "Co-education",
+      "fact": "Of about 26 million out-of-school children in Pakistan, around 13.4 million are girls.",
+      "fact_source": "Pakistan Institute of Education report, February 2026",
+      "talk": [
+        "In my view, co-education can work well, especially at university level, but it should not be forced on every school or every family. The right answer depends on age, environment and the comfort of parents.",
+        "Learning together can build confidence and mutual respect, which helps later in professional life where men and women work side by side. In rural areas, one good mixed school may also be the only practical way to give girls an education. At the same time, many parents prefer separate schools, especially for teenagers, and I think their wishes deserve respect.",
+        "For me, the bigger issue is that around 13 million girls in Pakistan are still out of school. Whether classrooms are mixed or separate, the real goal should be that every girl and boy gets a good education in a setting their family trusts."
+      ],
+      "number": 5,
+      "total": 26
+    }
+  },
+  "know": {
+    "title": "The G10: the group of ten that has eleven members",
+    "category": "World Organisations",
+    "hook": "The Group of Ten has eleven members. Switzerland joined in 1964, but nobody ever changed the name.",
+    "story": [
+      "In 1962, ten rich industrial countries made a deal with the International Monetary Fund. If the IMF ever ran short of money during a crisis, they would lend it extra funds. This deal was called the General Arrangements to Borrow, and the countries that signed it became known as the Group of Ten, or G10: Belgium, Canada, France, Italy, Japan, the Netherlands, Sweden, the United Kingdom, the United States and West Germany.",
+      "Switzerland joined in 1964, which is why the G10 has eleven members. Interestingly, Switzerland was not even a member of the IMF at the time. It only joined the IMF in 1992. The G10 became a key forum where finance ministers and central bank governors of the richest economies sorted out money problems. In December 1971, after the US stopped exchanging dollars for gold, G10 ministers met at the Smithsonian Institution in Washington and agreed new exchange rates for their currencies.",
+      "The G10's most lasting work came from its central banks. In 1974, after the sudden collapse of a German bank called Herstatt shook world markets, G10 central bank governors created the Basel Committee on Banking Supervision. This committee writes the Basel rules, which tell banks how much of their own money they must keep as a safety cushion. Today these rules are used by banks in almost every country, even though the G7 and G20 now get more attention in the news."
+    ],
+    "timeline": [
+      {
+        "y": "1962",
+        "t": "G10 formed through the General Arrangements to Borrow"
+      },
+      {
+        "y": "1964",
+        "t": "Switzerland joins, making eleven members"
+      },
+      {
+        "y": "1971",
+        "t": "Smithsonian Agreement sets new exchange rates"
+      },
+      {
+        "y": "1974",
+        "t": "G10 central banks create the Basel Committee"
+      },
+      {
+        "y": "1988",
+        "t": "First Basel rules (Basel I) for bank capital"
+      },
+      {
+        "y": "1992",
+        "t": "Switzerland finally joins the IMF"
+      }
+    ],
+    "numbers": [
+      {
+        "n": "11",
+        "l": "members in the Group of Ten"
+      },
+      {
+        "n": "1962",
+        "l": "year the G10 was formed"
+      },
+      {
+        "n": "1974",
+        "l": "Basel Committee on banking created"
+      },
+      {
+        "n": "7 of 11",
+        "l": "G10 members are also in the G7"
+      }
+    ],
+    "map": {
+      "focus": [
+        "056",
+        "124",
+        "250",
+        "276",
+        "380",
+        "392",
+        "528",
+        "752",
+        "756",
+        "826",
+        "840"
+      ],
+      "other": [],
+      "focus_label": "G10 members",
+      "other_label": ""
+    },
+    "myth": {
+      "claim": "The G10 and the G7 are the same club.",
+      "fact": "All seven G7 countries are in the G10, but the G10 also includes Belgium, the Netherlands, Sweden and Switzerland. The G10 deals mainly with money and banking, while the G7 is a political summit of leaders."
+    },
+    "pakistan": "The State Bank of Pakistan uses the Basel rules, first written by G10 central banks, to decide how much capital Pakistani banks must hold. So a club Pakistan is not part of still shapes how safe your bank account is.",
+    "quiz": {
+      "q": "Which country joined the G10 in 1964?",
+      "options": [
+        "Switzerland",
+        "Spain",
+        "Australia"
+      ],
+      "answer": 0
+    },
+    "sources": [
+      "IMF factsheet: General Arrangements to Borrow",
+      "Bank for International Settlements: history of the Basel Committee",
+      "IMF member list (Switzerland joined 1992)"
+    ],
+    "number": 2,
+    "total": 29
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 9,
+      "headline": "Pakistan Rejects India's NIA Terror Allegations",
+      "summary": "Pakistan’s Foreign Office on Dec. 31, 2026 called the accusations in India’s National Investigation Agency year‑end report \"baseless and politically motivated.\" The NIA report blamed Pakistan for several terror cases in India, including the April 22, 2025 attack in Pahalgam that killed 26 people, but offered no evidence. Islamabad said India repeatedly blames Pakistan without proof to divert attention from its own actions in Jammu and Kashmir and domestic politics. The statement urged India to look inward and stop using anti‑Pakistan rhetoric for political gain.",
+      "points": [
+        "NIA report dated Dec. 31, 2026",
+        "Pahalgam attack killed 26 on Apr. 22, 2025",
+        "Pakistan says accusations lack evidence"
+      ],
+      "why": "Why it matters: The dispute heightens India‑Pakistan tensions and influences regional security narratives.",
+      "image": "https://i.tribune.com.pk/media/images/mofa1791018425-0/mofa1791018425-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648324/pakistan-rejects-baseless-politically-motivated-accusations-made-in-indias-nia-report"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697234-pakistan-rejects-baseless-politically-motivated-allegations-in-indias-nia-report"
+        }
+      ],
+      "sources": [
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 2,
+      "writer": "",
+      "published": "2026-12-31T17:49:00+00:00",
+      "time": "10:49 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 9,
+      "headline": "18 Pakistani Soldiers Killed in Balochistan Attack, 45 Terrorists Dead",
+      "summary": "The Inter‑Services Public Relations said 18 soldiers died after terrorists attacked a security post near Noshki, Balochistan, on Thursday. In the clash, 23 terrorists were neutralised and a large ammunition cache recovered. Separately, security forces in Khyber Pakhtunkhwa carried out intelligence‑based operations that killed 22 terrorists, including a ringleader, while five soldiers were martyred. The military said the operations were part of the \"Azm‑i‑Istehkam\" counter‑terrorism campaign aimed at eliminating foreign‑sponsored terrorism.",
+      "points": [
+        "18 soldiers killed in Noshki attack",
+        "23 terrorists neutralised in Balochistan",
+        "22 terrorists killed in KP operations"
+      ],
+      "why": "Why it matters: The incidents show ongoing militant threats on Pakistan’s western borders and the army’s intensified counter‑terrorism response.",
+      "image": "https://i.dawn.com/large/2026/05/011654293589005.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054964/18-soldiers-martyred-in-noshki-attack-5-in-kp-operations-45-terrorists-killed-ispr"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697217-18-soldiers-martyred-23-terrorists-killed-in-balochistans-noshki-ispr"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697162-five-soldiers-martyred-22-india-backed-terrorists-killed-in-kp-operations-ispr"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2026-12-31T17:08:37+00:00",
+      "time": "10:08 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 8,
+      "headline": "Zardari and Sharif Call for Unity and Economic Progress in 2027",
+      "summary": "President Asif Ali Zardari and Prime Minister Shehbaz Sharif each issued New Year messages on Friday urging national unity and economic growth for 2027. Zardari stressed dialogue, constitutional supremacy and reconciling differences to overcome challenges, citing peace, stability and prosperity as goals. He highlighted Pakistan’s diplomatic ties, including the Makkah Defence Pact with Saudi Arabia and the 75th anniversary of relations with China, and called for peaceful resolution of regional conflicts. Sharif echoed the call for unity and emphasized the need for responsible governance to boost the economy.",
+      "points": [
+        "Zardari urges unity and economic progress for 2027",
+        "Highlights Makkah Defence Pact with Saudi Arabia",
+        "Marks 75 years of Pakistan‑China diplomatic ties"
+      ],
+      "why": "Why it matters: Unity and economic stability are seen as essential for Pakistan’s resilience amid domestic and regional challenges.",
+      "image": "https://i.brecorder.com/large/2026/04/15061105ab17c71.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456328/president-zardari-pm-shehbaz-call-for-national-unity-economic-progress-in-2027"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2027-01-01T07:37:03+00:00",
+      "time": "12:37 PM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "PSX opens 2027 with KSE-100 up nearly 500 points",
+      "summary": "The Pakistan Stock Exchange began trading in 2027 on a positive note, with the KSE-100 index rising about 470 points to 168,724.74 by midday on Friday. Buying was seen in autos, banks, oil and gas, and power firms, and major stocks such as HUBCO, MARI, OGDC, PPL, PSO, MCB, NBP and UBL closed in the green. The previous day, the index had ended 2026 higher by 1,194 points, helped by year‑end portfolio rebalancing. Globally, US markets fell, with the Dow, S&P 500 and Nasdaq all posting losses, ending the year with modest gains after AI‑related uncertainty and tighter monetary policy.",
+      "points": [
+        "KSE-100 up 470 points to 168,724.74",
+        "Index rose 0.28% by 12:04 pm Friday",
+        "Major sectors: autos, banks, oil‑gas, power",
+        "US indexes closed lower, smallest annual gains since 2022"
+      ],
+      "why": "Why it matters: The rise shows investor confidence in Pakistan’s market despite global volatility, influencing capital flows and portfolio decisions.",
+      "image": "https://i.brecorder.com/large/2027/01/01100728274f59d.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456305/psx-equities-start-2027-on-positive-note-kse-100-gains-nearly-500-points"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2027-01-01T07:12:16+00:00",
+      "time": "12:12 PM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Tax evasion of Rs75bn blamed on non‑integrated FBR system",
+      "summary": "A senior Punjab official told Dawn that Rs75 billion in tax evasion on property deals occurred because the Federal Board of Revenue’s (FBR) system was not integrated earlier. Punjab, the only province with a digitised system, says the lack of integration allowed loopholes, especially higher advance income tax rates for non‑filers (11.5%). The official suggested FBR could recover the shortfall by reviewing tax returns. Punjab’s Board of Revenue senior member Nabeel Javed said the province’s digital reforms now ensure advance tax is paid on every property transaction and can help FBR recover the evaded amount.",
+      "points": [
+        "Rs75 billion tax loss linked to FBR system gap",
+        "Advance tax: 2.75% for filers, 11.5% for non‑filers",
+        "Punjab digitised tax process, Khyber Pakhtunkhwa follows",
+        "FBR can recover loss by auditing returns"
+      ],
+      "why": "Why it matters: Recovering the evaded tax could boost government revenue and improve fairness in the real‑estate market.",
+      "image": "https://i.dawn.com/large/2026/01/01075801c6f8204.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055077/non-integration-of-fbr-system-blamed-for-rs75bn-tax-evasion"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Khalid Hasnain",
+      "published": "2027-01-01T04:07:32+00:00",
+      "time": "9:07 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "AI‑driven cyber threats expose Pakistan banks’ weaknesses",
+      "summary": "Cybersecurity expert Syed Abdul Qadir warned that AI‑powered attacks are revealing serious flaws in Pakistan’s banking sector, including reliance on foreign technology, outdated legacy systems and third‑party vendors. He said AI makes attacks faster, cheaper and harder to detect, while geopolitical tensions and organized crime increase risk. The sector also faces supply‑chain exposure, insider threats and weak access controls. Recent reports of customers struggling to access accounts highlight the growing danger. Qadir stressed that digital security is now a national‑security issue and called for stronger, coordinated defenses.",
+      "points": [
+        "AI makes cyber attacks quicker, cheaper, more sophisticated",
+        "Dependence on imported tech and legacy systems increases risk",
+        "Recent banking outages reported amid global cyber incidents",
+        "Expert calls for coordinated national cybersecurity strategy"
+      ],
+      "why": "Why it matters: Weak cyber defenses could jeopardise financial stability, economic security and national sovereignty.",
+      "image": "https://i.brecorder.com/large/2026/12/31141309e75d7fd.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456172/ai-driven-cyber-threats-expose-pakistans-banking-sector-vulnerabilities-expert-warns"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "Ali Ahmed",
+      "published": "2027-01-01T07:02:06+00:00",
+      "time": "12:02 PM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Climate & Weather",
+      "importance": 6,
+      "headline": "NDMA alerts rain, snow, landslides and avalanches Jan 2-4",
+      "summary": "The National Disaster Management Authority issued a weather alert for Jan 2‑4, warning rain, thunderstorms, strong winds and snowfall across many districts in Balochistan, Khyber Pakhtunkhwa, Gilgit‑Baltistan and Azad Jammu‑Kashmir. Heavy rain could trigger landslides and avalanches, especially in the mountainous areas of Diamer, Astore, Gilgit and Rondo. The agency listed vulnerable spots on the Jaglot‑Skardu Road and Karakoram Highway where debris flows may block traffic. Snowfall may also affect local roads, transport and power supplies. The NDMA urged the public and tourists to take precautions and avoid unnecessary travel.",
+      "points": [
+        "Rain and snow forecast for Jan 2‑4 in 30+ districts",
+        "Landslide and avalanche risk on key highway sections",
+        "Potential road closures and power disruptions"
+      ],
+      "why": "Why it matters: The weather could disrupt travel, cut off supplies and endanger lives in remote mountain regions.",
+      "image": "https://i.brecorder.com/large/2027/01/011206326680da3.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456322/ndma-warns-of-landslides-avalanches-as-rain-snowfall-forecast-from-tomorrow"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2027-01-01T07:07:56+00:00",
+      "time": "12:07 PM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Ghandhara Tyre pauses motorcycle tyre production",
+      "summary": "Ghandhara Tyre & Rubber Company announced it has stopped motorcycle tyre manufacturing from Jan 1, 2027, to revamp its plant. The suspension was disclosed in a stock‑exchange filing. The company, which also makes automobile tyres, is using the downtime to upgrade the facility and expand its product range, including new SUV/crossover tyre sizes. It recently earned Gulf Standardisation Organisation certification for exports to six GCC countries and U.S. DOT certification for the United States, indicating a focus on growing overseas sales once production resumes.",
+      "points": [
+        "Production halted Jan 1, 2027 for plant revamp",
+        "Company seeks new SUV tyre sizes and export growth",
+        "Recent GSO and DOT certifications enable GCC and U.S. sales"
+      ],
+      "why": "",
+      "image": "https://i.brecorder.com/large/2025/10/68eeb6e3e9fa8.jpg",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456315/ghandhara-tyre-halts-motorcycle-tyre-production"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2027-01-01T06:21:37+00:00",
+      "time": "11:21 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "Punjab lawmakers demand elected input on local fund use",
+      "summary": "A Punjab Assembly committee, led by Pir Muhammad Ashraf Rasool, questioned the practice of deputy and assistant commissioners allocating large local‑government funds without elected officials’ consent. The issue arose after a report that Rs 1.75 billion from District Council Multan was transferred to the highways department, bypassing public input. Committee members asked who decided on projects, what criteria were used, and how needs were assessed without local governments, which have been absent since 2021. They called for any future local‑government schemes to require formal input from elected representatives until elected bodies are restored.",
+      "points": [
+        "Rs 1.75 bn transferred from Multan council to highways dept",
+        "Committee demands elected officials’ approval for fund use",
+        "Local elections last held in 2015; councils expired end‑2021"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/08/27224005c3c2fe5.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055076/punjab-mpas-bid-to-bar-acs-dcs-from-sanctioning-uplift-funds-without-input"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Our Staff Reporter",
+      "published": "2027-01-01T04:05:07+00:00",
+      "time": "9:05 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "Rawalpindi orders geo‑tagging of state land amid Islamabad expansion talks",
+      "summary": "The Rawalpindi district administration told the Land Revenue Department to map all Punjab government land along the Rawalpindi‑Islamabad border. Deputy Commissioner Nadeem Nasir gave the order at a Thursday meeting, asking officials to identify and geo‑tag properties owned by the district council and municipal corporation, including a 212‑kanal site at Pirwadhai Bus Stand, and to clear illegal encroachments. The move aims to create an accurate digital record of state land boundaries and prevent land grabs. It follows federal cabinet announcements that Islamabad may become a separate administrative unit with expanded territory.",
+      "points": [
+        "212‑kanal Pirwadhai Bus Stand targeted for clearing",
+        "Deputy Commissioner Nadeem Nasir led the meeting",
+        "Geo‑tagging ordered for all district council and municipal lands"
+      ],
+      "why": "Why it matters: Accurate land records help protect state property and clarify borders as Islamabad’s territory may be expanded.",
+      "image": "https://i.dawn.com/large/2026/05/25093648f99497a.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055062/rawalpindi-moves-to-identify-state-land-amid-talk-of-islamabad-expansion"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Aamir Yasin",
+      "published": "2027-01-01T04:22:48+00:00",
+      "time": "9:22 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Russia and Ukraine blame each other for New Year ceasefire breaches",
+      "summary": "On Thursday, Russia and Ukraine each accused the other of breaking the New Year ceasefire while completing the fourth stage of a large prisoner‑of‑war swap. Moscow said Kyiv carried out 420 violations, including drone strikes and artillery fire, since the truce began on Dec 31. Ukraine replied that a Russian drone hit a civilian vehicle in Kharkiv, killing the driver, and noted no comment on Moscow’s claim. The United States and United Arab Emirates mediated the exchange of 350 servicemen from each side, bringing the week’s total to 1,400 POWs. Ukraine’s ombudsman said 1,702 Ukrainians have returned so far and a further swap of about 500 is planned for Jan 7. Separate attacks in Russia’s Belgorod region killed five people, but it is unclear if they occurred after the truce started.",
+      "points": [
+        "350 servicemen swapped each side on Thursday",
+        "Ukraine reports 1,702 returnees from four swaps",
+        "Russia cites 420 alleged Ukrainian violations"
+      ],
+      "why": "Why it matters: Ongoing accusations of ceasefire breaches threaten fragile peace efforts and the safety of civilians.",
+      "image": "https://i.dawn.com/large/2026/12/27075348579d209.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055154/russia-ukraine-trade-accusations-of-new-year-truce-violations"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2027-01-01T01:09:56+00:00",
+      "time": "6:09 AM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Israel set to approve hundreds of new West Bank settlement homes",
+      "summary": "Israel’s Higher Planning Council is expected to meet this week to approve 427 new settlement units in the occupied West Bank, including legalising an outpost near the Christian town of Beit Sahour. The plan continues the policy of Prime Minister Gadi Eisenkot’s coalition, which supports settlement growth while pledging to curb settler violence. International observers view the settlements as illegal and an obstacle to a two‑state solution, but Israel disputes this. Rights groups report over 60 settler‑related attacks per week, and Palestinian residents fear the new homes will increase pressure on their communities, especially Christians in Beit Sahour.",
+      "points": [
+        "427 new settlement units proposed",
+        "Outpost near Beit Sahour to be retroactively recognised",
+        "Council meeting scheduled this week"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2026/12/1715584437d6f1c.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2054912/israel-plans-to-step-up-settlement-expansion-in-west-bank"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-31T04:44:54+00:00",
+      "time": "9:44 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "War, Hacks and AI Top 2027 Geopolitical Risks",
+      "summary": "Investors see war, cyber attacks and an AI shock as the biggest risks for 2027. The ongoing US‑Iran war pushed Brent crude to $118 a barrel in March and lifted US inflation to 4.2% in May, though both have eased to about $90 and 3.7% by November. A $6.3 billion Binance theft blamed on North Korean hackers added to market worries, and a US strike on Cuba highlighted further instability. Analysts say a geopolitical premium will stay in oil prices, and oil‑related stocks remain a hedge against possible energy shocks in 2027.",
+      "points": [
+        "US‑Iran war drove Brent to $118/barrel in March",
+        "US inflation peaked at 4.2% in May 2026",
+        "Binance theft cost $6.3 billion, linked to North Korea",
+        "Brent fell to near $90 by November 2026"
+      ],
+      "why": "Why it matters: These shocks could raise inflation, disrupt oil markets and hurt investor returns.",
+      "image": "https://i.tribune.com.pk/media/images/copy-of-untitled-2025-04-10t150007-1441744279211-0/copy-of-untitled-2025-04-10t150007-1441744279211-0.png",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648290/wars-hacks-and-the-ai-race-top-investors-2027-geopolitical-risk-watchlist"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2026-12-31T05:42:04+00:00",
+      "time": "10:42 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Dawn’s Legacy and Future Press Freedom",
+      "summary": "The editorial argues that Dawn’s departing editor Zaffar Abbas left a strong legacy of courageous, investigative journalism despite severe challenges. It credits Abbas for creating the Dawn Investigation Unit, which produced award‑winning exposés and upheld truth‑telling under pressure from the state and financial strains. The piece warns that ongoing government pressure and funding problems threaten press freedom across Pakistan, but suggests that the skills and resilience built under Abbas will help Dawn adapt to digital trends while keeping its core values. It calls for continued editorial resistance to protect honest reporting.",
+      "points": [
+        "Abbas founded Dawn Investigation Unit for deep investigative work",
+        "State pressure and financial woes threaten Pakistani media",
+        "Digital shift forces newspapers to evolve while keeping ethos"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055121/well-played"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2027-01-01T00:57:12+00:00",
+      "time": "5:57 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Urgent Need for Hepatitis C Screening in Pakistan",
+      "summary": "The editorial argues that Pakistan must expand free hepatitis C testing and treatment to curb the world’s highest case load. It notes that Pakistan holds about 20% of the global 47 million infections, yet a short oral regimen can cure over 95% of patients. The writer stresses that many people remain unaware they can be infected through reused syringes, not casual contact, and calls for public education in local languages, extended clinic hours, and strict enforcement against unsafe medical practices. Without these steps, cured patients risk re‑infection, undermining elimination goals.",
+      "points": [
+        "Pakistan has ~1 in 5 of global hepatitis C cases",
+        "Oral meds cure >95% of infections",
+        "Reuse of syringes spreads the virus"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055120/hepatitis-awareness"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2027-01-01T00:57:12+00:00",
+      "time": "5:57 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "2027 may settle the global path ahead",
+      "summary": "The writer argues that 2026 showed the Washington‑centred order shifting toward a more plural world, with China leading the change through trade, technology and diplomacy rather than military blocs. For Pakistan and the Global South, 2027 offers more choices but also sharper challenges because global institutions still reflect a 1945 design and are applied selectively. Beijing promotes sovereign equality, non‑interference and partnership, backed by President Xi’s four initiatives on development, security, civilisation and governance. The writer notes China’s role in manufacturing, batteries, EVs, solar power, high‑speed rail and AI, and its Belt and Road projects that have created jobs and power capacity, while calling for transparency and local ownership. Pakistan can balance ties with China, the US and others, using its role in the US‑Iran ceasefire and the China‑Pakistan Economic Corridor to boost industry, agriculture and mining in 2027.",
+      "points": [
+        "China leads in AI, EVs, solar and high‑speed rail",
+        "CPEC invested $25.9 billion, created 260,000 jobs",
+        "Global institutions still reflect 1945 design"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2027/01/010416049857a9b.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055114/2027-may-settle-the-global-path-ahead"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2027-01-01T00:57:12+00:00",
+      "time": "5:57 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "A SHORTAGE OF TEACHERS",
+      "summary": "The writer argues that a severe teacher shortage in Khyber Pakhtunkhwa is driving more children out of school. Thousands of posts from primary to higher secondary level remain vacant, leaving many classrooms with a 1:60 teacher‑student ratio. This makes effective teaching almost impossible and reduces enrolment. The writer says the government must give top priority to hiring teachers to improve education access. The piece also highlights a lack of public libraries in Lahore, forcing students to travel long distances, and notes severe educational neglect in Balochistan where schools lack basic facilities, keeping bright children from learning.",
+      "points": [
+        "Thousands of teaching posts vacant in KP",
+        "Teacher‑student ratio reaches 1:60",
+        "Public libraries scarce in Lahore"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055109/a-shortage-of-teachers"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2027-01-01T00:57:12+00:00",
+      "time": "5:57 AM",
+      "n": 17
+    }
+  ]
+}
