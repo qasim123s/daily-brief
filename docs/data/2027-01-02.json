@@ -1,0 +1,658 @@
+{
+  "date": "2027-01-02",
+  "engine": "Groq (openai/gpt-oss-120b)",
+  "stats": {
+    "raw": 208,
+    "unique": 160,
+    "sources": [
+      "Business Recorder",
+      "Dawn",
+      "Express Tribune",
+      "Geo News"
+    ],
+    "chosen": 17,
+    "read_min": 10
+  },
+  "hadith": {
+    "collection": "Sahih Muslim",
+    "number": "2609b",
+    "book": 45,
+    "in_book": 141,
+    "chapter": "The Book of Virtue, Enjoining Good Manners, and Joining of the Ties of Kinship",
+    "text": "Abu Huraira reported: I heard Allah's Messenger (ﷺ) as saying: One is not strong because of one's wrestling skillfully. They said: Allah's Messenger, then who is strong? He said: He who controls his anger when he is in a fit of rage.",
+    "url": "https://sunnah.com/muslim:2609b",
+    "reference": "Sahih Muslim 2609b",
+    "in_book_ref": "Book 45, Hadith 141"
+  },
+  "issb": {
+    "lecturette": {
+      "title": "If I were the Army Chief for one day",
+      "fact": "Pakistan has been one of the largest contributors of troops to United Nations peacekeeping missions since 1960.",
+      "fact_source": "United Nations Peacekeeping",
+      "talk": [
+        "If I were Army Chief for one day, I know I could not change much in a single day. So I would use it to set a clear direction, mainly around the soldiers and their families.",
+        "First, I would review the welfare of the families of martyrs and of wounded soldiers, to make sure they receive full support. Second, I would give priority to modern training, especially in cyber security, technology and AI, because these are becoming as important as traditional skills. Third, I would strengthen the army's role in disaster relief and community service, which builds a strong bond with the people. Pakistan has been one of the largest contributors to United Nations peacekeeping since 1960, and I would want to build on that proud record.",
+        "A day is short, but a leader's priorities show quickly. Mine would be care for people, preparation for the future and the trust of the nation."
+      ],
+      "number": 6,
+      "total": 20
+    },
+    "gd": {
+      "title": "Corruption",
+      "fact": "Pakistan scored 28 out of 100 and ranked 136th out of 182 countries in the Corruption Perceptions Index 2025.",
+      "fact_source": "Transparency International, CPI 2025",
+      "talk": [
+        "I think corruption is one of the main reasons public money does not reach the people it is meant for. When funds for schools, hospitals and roads are misused, it is ordinary citizens who suffer most.",
+        "It also weakens merit. When positions are not given fairly, talented people lose hope and some even leave the country. Pakistan scored 28 out of 100 in the Corruption Perceptions Index 2025, ranking 136th out of 182 countries, so there is a lot of room to improve. In my view, technology can help a great deal: online payments, e-tendering and digital records reduce the chances for misuse.",
+        "Some see corruption only as a problem at the top. I think honesty in everyday matters is just as important. Strong institutions, quick and fair accountability, and a culture of integrity together can bring real change, and I believe Pakistan is capable of it."
+      ],
+      "number": 6,
+      "total": 26
+    }
+  },
+  "know": {
+    "title": "The UN Security Council: why five countries hold a veto",
+    "category": "World Organisations",
+    "hook": "One 'no' from just one of five countries can block a decision that the other fourteen members support.",
+    "story": [
+      "The United Nations was founded on 24 October 1945, after the Second World War. Its most powerful body is the Security Council, the only UN body whose decisions all member countries are legally bound to follow. It has 15 members: five permanent members, which are China, France, Russia, the United Kingdom and the United States, and ten members elected for two-year terms.",
+      "A decision needs at least nine votes, and none of the five permanent members can vote against it. That power to block is the veto. It was the price of getting the big powers to join, because the earlier League of Nations had failed partly when major countries stayed out or walked away. Russia, including the former Soviet Union, has used the veto most, followed by the United States. This is why the Council often cannot act on the conflicts where its big members have their own interests, such as Ukraine or Gaza.",
+      "There is one way around a blocked Council. Under the 1950 'Uniting for Peace' resolution, the General Assembly, where all 193 countries vote, can hold an emergency session. Its decisions are only recommendations, but they show what the world thinks. Many countries want reform. Brazil, Germany, India and Japan want permanent seats of their own, while a group led by Pakistan and Italy, called Uniting for Consensus, argues for more elected seats instead of new permanent ones."
+    ],
+    "timeline": [
+      {
+        "y": "1945",
+        "t": "UN Charter signed; Security Council created"
+      },
+      {
+        "y": "1950",
+        "t": "'Uniting for Peace' resolution passed"
+      },
+      {
+        "y": "1965",
+        "t": "Council grows from 11 to 15 members"
+      },
+      {
+        "y": "1971",
+        "t": "People's Republic of China takes China's seat"
+      },
+      {
+        "y": "1991",
+        "t": "Russia takes over the Soviet Union's seat"
+      },
+      {
+        "y": "2025–26",
+        "t": "Pakistan serves its eighth term on the Council"
+      }
+    ],
+    "numbers": [
+      {
+        "n": "15",
+        "l": "members on the Security Council"
+      },
+      {
+        "n": "5",
+        "l": "permanent members with a veto"
+      },
+      {
+        "n": "9",
+        "l": "votes needed to pass a decision"
+      },
+      {
+        "n": "8",
+        "l": "terms Pakistan has served on the Council"
+      }
+    ],
+    "map": {
+      "focus": [
+        "156",
+        "250",
+        "643",
+        "826",
+        "840"
+      ],
+      "other": [
+        "586"
+      ],
+      "focus_label": "Permanent members (veto)",
+      "other_label": "Pakistan (elected member 2025–26)"
+    },
+    "myth": {
+      "claim": "If a permanent member stays silent or abstains, that counts as a veto.",
+      "fact": "Only a 'no' vote blocks a decision. Since the 1940s, an abstention by a permanent member has not stopped a resolution from passing."
+    },
+    "pakistan": "Pakistan has been elected to the Security Council eight times, most recently for 2025 and 2026. It leads the Uniting for Consensus group, which opposes adding India or any other country as a new permanent member.",
+    "quiz": {
+      "q": "How many votes does a Security Council resolution need to pass?",
+      "options": [
+        "5",
+        "8",
+        "9"
+      ],
+      "answer": 2
+    },
+    "sources": [
+      "Charter of the United Nations, Articles 23 and 27",
+      "UN Security Council: veto list and membership records",
+      "UN General Assembly resolution 377 (Uniting for Peace, 1950)"
+    ],
+    "number": 3,
+    "total": 29
+  },
+  "stories": [
+    {
+      "section": "pakistan",
+      "category": "Diplomacy",
+      "importance": 9,
+      "headline": "Pakistan and India Exchange Nuclear and Prisoner Lists",
+      "summary": "On Friday, Pakistan and India swapped their annual lists of nuclear installations and prisoners, as required by agreements from 1988 and 2008. The nuclear list exchange was done at the Pakistani Foreign Ministry and the Indian External Affairs Ministry. Pakistan gave India a list of 252 Indian prisoners (197 fishermen, 55 civilians) and received a list of 487 Pakistani or suspected Pakistani prisoners (432 civilians, 55 fishermen). Pakistan asked India to release 85 prisoners who have finished their sentences. The exchanges are routine but keep both sides informed about sensitive sites and detainees.",
+      "points": [
+        "Pakistan handed over 252 Indian prisoners",
+        "India handed over 487 Pakistani prisoners",
+        "Both countries share nuclear site lists each January 1"
+      ],
+      "why": "Why it matters: The exchange maintains transparency on nuclear facilities and highlights ongoing humanitarian concerns over prisoner releases between the two nuclear rivals.",
+      "image": "https://i.dawn.com/large/2026/07/011537282b5043e.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055213/pakistan-india-exchange-lists-of-prisoners-nuclear-facilities-fo"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648515/pakistan-india-swap-prisoner-nuclear-lists"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697297-pakistan-india-exchange-nuclear-installations-prisoners-lists-fo"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2027-01-01T16:34:01+00:00",
+      "time": "9:34 PM",
+      "n": 1
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 8,
+      "headline": "Security Forces Kill Three Terrorists in Balochistan",
+      "summary": "Pakistani security forces killed three members of the Fitna al‑Hindustan group during an intelligence‑based operation in the Khad Kocha area of Mastung district, Balochistan, on Saturday. A large cache of weapons was seized. The operation follows similar raids that killed two terrorists in Kachhi district on Friday and 11 terrorists in Khuzdar district earlier in the week. The federal government has labeled all terrorist outfits in Balochistan as Fitna al‑Hindustan, accusing India of backing them. The recent actions are part of a broader campaign to curb rising terrorist attacks in the country.",
+      "points": [
+        "Three Fitna al‑Hindustan terrorists killed in Mastung",
+        "Weapons cache recovered",
+        "Follows recent killings of 2 and 11 terrorists in nearby districts"
+      ],
+      "why": "Why it matters: The strikes show Pakistan’s intensified effort to combat a growing terrorist threat linked to regional tensions.",
+      "image": "https://i.tribune.com.pk/media/images/wana-security-forces1784424110-0/wana-security-forces1784424110-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648543/security-forces-kill-three-terrorists-in-balochistans-mastung-district-state-media"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648517/forces-kill-two-terrorists-in-balochistan-op"
+        },
+        {
+          "source": "Geo News",
+          "url": "https://www.geo.tv/latest/697390-three-india-backed-terrorists-killed-in-balochistan-ibo-sources"
+        }
+      ],
+      "sources": [
+        "Express Tribune",
+        "Geo News"
+      ],
+      "parts": 3,
+      "writer": "",
+      "published": "2027-01-02T07:11:00+00:00",
+      "time": "12:11 PM",
+      "n": 2
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 8,
+      "headline": "Pakistan's Trade Deficit Swells to $22.8 Billion",
+      "summary": "Pakistan’s trade deficit widened by 18% to nearly $23 billion in the July‑December half of the fiscal year, driven by soaring imports that far outpace exports. Imports reached $40 billion, up 16% from a year earlier, while exports grew 13.2% to $17.2 billion. The gap is already exceeding the IMF’s revised forecasts and raises concerns about financing needs, especially as the IMF expects external financing to rise 56% next year. The government plans to import up to 2.5 million tonnes of wheat, adding pressure to the already strained external account.",
+      "points": [
+        "Deficit hit $22.8 billion, 18% rise",
+        "Imports $40 billion, 16% up YoY",
+        "Exports $17.2 billion, 13.2% up YoY"
+      ],
+      "why": "Why it matters: The widening deficit threatens Pakistan’s economic stability and could affect its IMF program and future financing.",
+      "image": "https://i.tribune.com.pk/media/images/321798838713-4/321798838713-4.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055330/trade-gap-widens-1827pc"
+        },
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648507/trade-deficit-widens-18-to-228b"
+        }
+      ],
+      "sources": [
+        "Dawn",
+        "Express Tribune"
+      ],
+      "parts": 2,
+      "writer": "Our Staff Reporter",
+      "published": "2027-01-02T03:03:07+00:00",
+      "time": "8:03 AM",
+      "n": 3
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Inflation climbs to 10% in Pakistan by year‑end 2026",
+      "summary": "Pakistan’s consumer price index rose to 10% in December 2026, up from 5.6% a year earlier, after a brief dip to single‑digit levels in early 2026. Inflation started the year at 5.8% and rose each month, reaching 7.3% by March and jumping to 10.9% in April. Average inflation for 2026 was 9.5%. The higher prices mean everyday goods stay costly for households, even though the rate is lower than the 20% peaks of previous years. The government has not announced new relief measures, so families must continue budgeting tightly.",
+      "points": [
+        "December 2026 CPI 10%",
+        "Average 2026 inflation 9.5%",
+        "Inflation rose from 5.8% in Jan to 10.9% in Apr"
+      ],
+      "why": "Why it matters: Rising inflation reduces purchasing power and keeps many Pakistani families under financial strain.",
+      "image": "https://i.brecorder.com/large/2024/06/07081222fbad7bf.gif",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456359/pakistans-inflation-in-2026-when-cost-of-living-refused-to-come-down"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "Rehan Ayub",
+      "published": "2027-01-02T03:48:39+00:00",
+      "time": "8:48 AM",
+      "n": 4
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 7,
+      "headline": "Pakistani startup funding falls 68% to five‑year low",
+      "summary": "Start‑up financing in Pakistan dropped sharply in 2026, with disclosed private‑equity deals totaling $11.8 million, a 68% decline from $36.9 million in 2025 and the lowest level in at least five years. Although the number of deals rose slightly to 17, most were small, with 14 disclosed deals and nine under $250,000. The median deal size fell to about $140,000, down from $1.15 million the year before, and no Series A or later rounds occurred. Funding for Pakistan‑linked startups abroad remained higher at $129.6 million across eight rounds. The slowdown reflects tighter capital availability for local tech firms.",
+      "points": [
+        "2026 disclosed funding $11.8 million",
+        "68% drop from 2025",
+        "Median deal size $140,000",
+        "No Series A rounds in 2026"
+      ],
+      "why": "Why it matters: The funding squeeze limits growth and innovation opportunities for Pakistani tech companies.",
+      "image": "https://i.brecorder.com/large/2027/01/02112954ceb0136.webp",
+      "links": [
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456448/pakistans-startup-funding-plunges-68-to-five-year-low-in-2026"
+        }
+      ],
+      "sources": [
+        "Business Recorder"
+      ],
+      "parts": 1,
+      "writer": "BR Web Desk",
+      "published": "2027-01-02T06:49:03+00:00",
+      "time": "11:49 AM",
+      "n": 5
+    },
+    {
+      "section": "pakistan",
+      "category": "Politics",
+      "importance": 6,
+      "headline": "ECP gives 437 lawmakers two weeks to file asset statements",
+      "summary": "The Election Commission of Pakistan issued a notice to 437 legislators who have not submitted their required asset and liability statements for the 2025‑26 fiscal year. The list, released on 16 January, includes high‑profile officials such as Chief Ministers, federal ministers and senior parliamentarians. Members have until 31 January to file, or risk having their seats cancelled under Section 137 of the Elections Act. The pending filings cover 192 Punjab Assembly members, 100 MNAs, 52 KP Assembly members, 50 Sindh Assembly members, 24 senators and 19 Balochistan legislators. The ECP has been sending reminders in recent weeks.",
+      "points": [
+        "437 lawmakers missed filing deadline",
+        "Deadline to submit by 31 January 2027",
+        "Includes chief ministers, federal ministers",
+        "192 Punjab, 100 MNA, 52 KP members"
+      ],
+      "why": "Why it matters: Failure to disclose assets could lead to disqualification, affecting parliamentary composition and public trust.",
+      "image": "https://i.brecorder.com/large/2023/12/656b98494cacb.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055232/ecp-issues-final-warning-after-437-lawmakers-including-ministers-miss-deadline-to-file-asset-statements"
+        },
+        {
+          "source": "Business Recorder",
+          "url": "https://www.brecorder.com/news/40456391/ecp-directs-437-lawmakers-to-submit-asset-statements"
+        }
+      ],
+      "sources": [
+        "Business Recorder",
+        "Dawn"
+      ],
+      "parts": 2,
+      "writer": "Iftikhar A. Khan",
+      "published": "2027-01-02T00:37:10+00:00",
+      "time": "5:37 AM",
+      "n": 6
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "KP, Punjab to Reactivate QR Permit Tracking Amid Flour Price Surge",
+      "summary": "The food departments of Khyber Pakhtunkhwa and Punjab agreed on Dec 30 in a Zoom meeting to reactivate a QR code‑based permit tracking system. The move will give KP real‑time visibility of flour movement from Punjab, aiming to curb soaring flour prices. Officials, including KP food secretary Sharif Hussain and Punjab food security secretary Dr Kiran Khurshid, discussed extra wheat supplies, permit sharing, and dealer movements. Punjab’s IT system will be linked so permit data is automatically shared. Passco said it allocated its full quota to KP, with payment for 50,000 metric tons still pending, after cutting Punjab’s share by 32,000 metric tons due to shortages.",
+      "points": [
+        "Zoom meeting on Dec 30 decided to reactivate QR permit system",
+        "KP will get real‑time visibility of flour movement",
+        "Passco allocated 100% quota to KP, 50,000 MT payment pending",
+        "Punjab’s wheat allocation cut by 32,000 MT due to shortages"
+      ],
+      "why": "Why it matters: Transparent tracking can help manage flour supplies and prices during the current shortage.",
+      "image": "https://i.dawn.com/large/2026/10/0807482694fecc1.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055293/amid-rising-flour-prices-kp-punjab-to-reactivate-digital-permit-tracking-system"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Manzoor Ali",
+      "published": "2027-01-02T05:45:51+00:00",
+      "time": "10:45 AM",
+      "n": 7
+    },
+    {
+      "section": "pakistan",
+      "category": "Economy",
+      "importance": 6,
+      "headline": "Punjab Approves Rs167bn Development Projects Including Transit and Shrimp Estates",
+      "summary": "The Provincial Development Working Party met on Friday and approved seven development schemes costing a total of Rs167.332 billion, plus three position papers. Key projects include the Mass Transit System in Gujranwala (Rs62.738 bn), a shrimp estate with value‑chain components at Rakh Ali Wali, Muzaffargarh (Rs53.211 bn), shrimp farms at the same site (Rs15.366 bn), an Aqua Business Hub in Sargodha (Rs16.784 bn), and shrimp estate in Chak 58‑NB, Sargodha (Rs13.207 bn). It also approved new courts in Faisalabad (Rs3.33 bn) and a judicial complex in Chiniot (Rs2.696 bn), and papers on a climate observatory and court automation.",
+      "points": [
+        "Total approved cost Rs167.332 bn for seven schemes",
+        "Mass Transit System Gujranwala Rs62.738 bn",
+        "Shrimp estate Muzaffargarh Rs53.211 bn",
+        "New courts Faisalabad Rs3.33 bn"
+      ],
+      "why": "Why it matters: The large investment aims to boost infrastructure, agriculture and judicial capacity, driving economic growth in Punjab.",
+      "image": "https://i.dawn.com/large/2019/06/5d048cbe75818.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055304/provincial-development-working-party-okays-over-rs167bn-uplift-schemes-in-punjab"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Our Staff Reporter",
+      "published": "2027-01-02T05:36:32+00:00",
+      "time": "10:36 AM",
+      "n": 8
+    },
+    {
+      "section": "pakistan",
+      "category": "Security",
+      "importance": 6,
+      "headline": "Tribal Elder Killed and Resident Abducted in South Waziristan Attack",
+      "summary": "A tribal elder and district coordination committee member, Malik Abidullah, was shot dead and another man, Rafiq, was injured in an attack by unidentified armed motorcyclists in the Doag area of Wana tehsil, Lower South Waziristan, on Friday. The victims were returning home after a funeral. Rafiq was taken to the District Headquarters Hospital in critical condition. In a separate incident, unidentified men abducted Mohammad Gul in the Kariz Kot area of Wana while he was traveling to Rustam Bazaar. Police have launched investigations into both attacks.",
+      "points": [
+        "Malik Abidullah, tribal elder, killed in Doag, Wana",
+        "Injured Rafiq in critical condition",
+        "Abduction of Mohammad Gul in Kariz Kot area",
+        "Police opened investigations into both incidents"
+      ],
+      "why": "Why it matters: The killings and abductions underscore rising insecurity and tribal tensions in South Waziristan.",
+      "image": "https://i.dawn.com/large/2026/01/02085114a040278.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055294/coordination-body-member-shot-dead-in-kps-south-waziristan"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2027-01-02T05:52:29+00:00",
+      "time": "10:52 AM",
+      "n": 9
+    },
+    {
+      "section": "pakistan",
+      "category": "Society",
+      "importance": 6,
+      "headline": "Stampede at New Year event in Peshawar kills 1, injures 9",
+      "summary": "A stampede broke out as people tried to enter a musical New Year celebration outside Arbab Niaz Cricket Stadium in Peshawar. One person died and nine were injured during the crush. The victims were taken to Lady Reading Hospital, where the injured received treatment and the body was received. The incident happened while crowds gathered for the event, and authorities are investigating the cause of the crowd surge.",
+      "points": [
+        "1 dead, 9 injured",
+        "Occurred outside Arbab Niaz Cricket Stadium",
+        "Victims taken to Lady Reading Hospital"
+      ],
+      "why": "Why it matters: It shows the need for better crowd control at public events to prevent fatalities.",
+      "image": "https://i.dawn.com/large/2020/09/5f61981703730.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055280/stampede-at-new-year-event-in-peshawar-kills-1-injures-9"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Bureau Report",
+      "published": "2027-01-02T05:56:32+00:00",
+      "time": "10:56 AM",
+      "n": 10
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 9,
+      "headline": "Israeli strikes in Gaza kill 20, highest daily toll under Eisenkot",
+      "summary": "Israeli air and artillery strikes in Gaza killed at least 20 people on Friday, the highest single‑day death toll since Gadi Eisenkot became Israel’s prime minister on December 10. The attacks hit a Gaza City home, killing a medic and his family, a vehicle in Deir al‑Balah and other southern sites. Eisenkot, who has softened some of Netanyahu’s rhetoric, says the strikes target Hamas and Hezbollah militants, though civilian casualties remain a concern. The Gaza death toll now exceeds 75,000 since the October 2023 war began, and the strikes may intensify as Eisenkot seeks to bolster his security credentials.",
+      "points": [
+        "20 killed, highest daily toll under Eisenkot",
+        "Strikes hit Gaza City home, Deir al‑Balah, south",
+        "Gaza death toll over 75,000 since Oct 2023"
+      ],
+      "why": "Why it matters: The rising civilian death toll could increase pressure on Israel’s new leadership and affect regional stability.",
+      "image": "https://i.tribune.com.pk/media/images/image-2027-01-01t194641-9271798814856-0/image-2027-01-01t194641-9271798814856-0.jpg",
+      "links": [
+        {
+          "source": "Express Tribune",
+          "url": "https://tribune.com.pk/story/2648456/israeli-strikes-kill-at-least-18-in-gaza-highest-daily-toll-under-eisenkot"
+        }
+      ],
+      "sources": [
+        "Express Tribune"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2027-01-01T09:46:06+00:00",
+      "time": "2:46 PM",
+      "n": 11
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 8,
+      "headline": "Saudi Arabia approves $67bn borrowing plan amid security pressures",
+      "summary": "Saudi Arabia’s finance minister approved a 2027 borrowing plan worth about 253 billion riyals ($67.4 bn) to cover a projected budget deficit of roughly 191 billion riyals and repay 62 billion riyals of maturing debt. The plan follows heightened security concerns after Iran‑aligned Houthi attacks on Riyadh, including strikes on the sovereign wealth fund, Aramco facilities, and the main airport. Saudi Arabia will raise funds through domestic and international bonds, sukuk and loans to diversify sources and keep debt sustainable. The borrowing supports Vision 2030 projects that have faced cost overruns and delays.",
+      "points": [
+        "Financing need: 253 bn riyals ($67.4 bn)",
+        "Budget deficit: 191 bn riyals",
+        "Debt repayment: 62 bn riyals due 2027",
+        "Houthi attacks increase security risks"
+      ],
+      "why": "Why it matters: The large borrowing reflects economic strain from security threats and will affect Saudi fiscal stability and Vision 2030 projects.",
+      "image": "https://i.dawn.com/large/2024/02/65cbe27a97fe5.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055342/saudi-arabia-approves-67bn-borrowing-plan"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "",
+      "published": "2027-01-02T02:57:40+00:00",
+      "time": "7:57 AM",
+      "n": 12
+    },
+    {
+      "section": "world",
+      "category": "World",
+      "importance": 7,
+      "headline": "Drone strike kills Al Jazeera cameraman in Sudan",
+      "summary": "A dawn drone attack on the Al‑Rabwa hotel in Gedaref, eastern Sudan, killed three people, including Al Jazeera cameraman Eltayib Hassan, and wounded dozens. The Sudanese army says the Rapid Support Forces launched nine drones after crossing from Ethiopia, targeting the hotel and possibly the Al Jazeera team. Rights group Emergency Lawyers blamed the RSF. The strike comes as border clashes intensify, displacing thousands; the UN warns that over 55,000 refugees and 150,000 internally displaced people are at risk. Al Jazeera has called for an independent investigation, while regional tensions risk further escalation.",
+      "points": [
+        "3 killed, including Al Jazeera cameraman",
+        "Dozens injured in hotel attack",
+        "RSF launched nine drones at dawn",
+        "UN warns 55,000 refugees and 150,000 IDPs at risk"
+      ],
+      "why": "Why it matters: The attack shows the war’s spread and threatens regional stability.",
+      "image": "https://i.dawn.com/large/2026/12/28105115a56cb85.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055155/drone-attack-kills-al-jazeera-staffer-two-others-in-sudan"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "News agencies",
+      "published": "2027-01-01T03:24:19+00:00",
+      "time": "8:24 AM",
+      "n": 13
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Narrow tax base hampers reform",
+      "summary": "The editorial argues that Pakistan’s income‑tax system relies on a very narrow salaried base, with only 1.9% of earners above Rs3.2 million paying 45.3% of salary tax while 76.1% pay just 5%. It notes that lowering the tax‑free threshold would add many taxpayers but raise revenue only modestly, and that the real revenue potential lies in better taxing non‑salaried income, which the tax authority has struggled to assess. The piece urges the government to consider a common rate schedule for all taxpayers and to broaden the base rather than rely on payroll taxes.",
+      "points": [
+        "Only 1.9% of earners pay 45.3% of salary tax",
+        "Lowering threshold adds taxpayers but raises revenue <10%",
+        "Non‑salaried income offers larger revenue gains"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055373/narrow-tax-base"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2027-01-02T03:02:36+00:00",
+      "time": "8:02 AM",
+      "n": 14
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "Deadly New Year celebrations in Karachi",
+      "summary": "The editorial contends that celebratory gunfire in Karachi during New Year’s Eve caused preventable deaths, with two boys killed and 24 injured. Despite a 45% rise in arrests, injuries have barely fallen, suggesting deterrence is ineffective. The writer criticizes the police for repeatedly promising tougher penalties without delivering convictions, and calls for publishing case outcomes and revoking gun licences of offenders. The piece warns that upcoming festive occasions will test police resolve and urges stricter licence controls to stop such tragedies.",
+      "points": [
+        "Two boys killed, 24 injured in New Year gunfire",
+        "Arrests rose 45% but injuries barely declined",
+        "Police have not published case outcomes or revoked licences"
+      ],
+      "why": "",
+      "image": "https://www.dawn.com/_img/social-default.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055372/deadly-celebrations"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Editorial",
+      "published": "2027-01-02T03:02:36+00:00",
+      "time": "8:02 AM",
+      "n": 15
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "RBOD project a disastrous failure",
+      "summary": "The writer argues that the Right Bank Outfall Drain (RBOD) has become a failed mega‑drainage scheme that has devastated the Manchhar Lake ecosystem over three decades. Designed to drain millions of acres in upper Sindh and Balochistan, the project released untreated, saline effluent despite feasibility studies that warned against it and recommended recycling, which was never implemented. The outfall now discharges toxic water into the lake, harming the environment and local livelihoods, while the original plan’s staged construction and water‑quality safeguards were ignored.",
+      "points": [
+        "Project began 2001‑02 with Rs14 billion budget",
+        "Feasibility study warned against untreated discharge",
+        "Recycling option was never used",
+        "Saline effluent still pollutes Manchhar Lake"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2025/08/689951a0f1e03.jpg",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055376/rbod-failure"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "Naseer Memon",
+      "published": "2027-01-02T03:01:37+00:00",
+      "time": "8:01 AM",
+      "n": 16
+    },
+    {
+      "section": "opinion",
+      "category": "Opinion",
+      "importance": 7,
+      "headline": "US attack on Cuba sets risky precedent",
+      "summary": "The writer argues that the United States’ recent military strike on Cuba repeats a pattern of using force against sovereign nations, raising serious questions about international law and the rules‑based order. The justification—citing Cuba’s ties to Russia, China and Iran—ignores the massive disparity in military size and spending, with the US fielding 1.3 million troops and a $900 billion budget versus Cuba’s 50,000 troops and tiny defence budget. The writer warns that this logic could be copied by China, Russia or regional powers to justify attacks on weaker neighbours, threatening global stability.",
+      "points": [
+        "US has ~1.3 million troops, $900 billion spend",
+        "Cuba’s forces about 50,000, tiny budget",
+        "Strike justified by alleged foreign ties",
+        "Risk of other powers using same pretext"
+      ],
+      "why": "",
+      "image": "https://i.dawn.com/large/2027/01/020345192669637.webp",
+      "links": [
+        {
+          "source": "Dawn",
+          "url": "https://www.dawn.com/news/2055367/us-again-setting-an-alarming-precedent"
+        }
+      ],
+      "sources": [
+        "Dawn"
+      ],
+      "parts": 1,
+      "writer": "From the Newspaper",
+      "published": "2027-01-02T03:01:20+00:00",
+      "time": "8:01 AM",
+      "n": 17
+    }
+  ]
+}
